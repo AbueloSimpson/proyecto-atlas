@@ -1,0 +1,97 @@
+{
+  "code": "GN",
+  "name": "Guinea",
+  "channels": [
+    {
+      "id": "AfrikInfoTV.gn",
+      "number": 4801000,
+      "name": "Afrik Info TV",
+      "logo": "https://i.imgur.com/hz2LOD8.jpeg",
+      "url": "https://kali.vdopanel.com:3119/hybrid/play.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "KalacTV.gn",
+      "number": 4801002,
+      "name": "Kalac TV",
+      "logo": "https://i.imgur.com/FgKJiHZ.png",
+      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "KabackTV.gn",
+      "number": 4801005,
+      "name": "Kaback TV",
+      "logo": "https://i.imgur.com/oIe98p4.png",
+      "url": "https://broadlio.com/hls/tv/kaback-tv.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CaviTV.gn",
+      "number": 4801006,
+      "name": "Cavi TV",
+      "logo": "https://i.imgur.com/kwXzUwd.png",
+      "url": "https://broadlio.com/hls/tv/cavi-tv.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "GMDTV.gn",
+      "number": 4801007,
+      "name": "GMD TV",
+      "logo": "https://i.imgur.com/RpBi6GM.png",
+      "url": "https://srv1964792.hstgr.cloud/tv/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "GuineeTV1.gn",
+      "number": 4801008,
+      "name": "Guinee TV1",
+      "logo": "https://i.imgur.com/X1AUjHr.png",
+      "url": "https://playtv4k.live/live/gtv1/index.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "IBMSoulTV.gn",
+      "number": 4801009,
+      "name": "IBM Soul TV",
+      "logo": "https://i.imgur.com/k8QBM5W.png",
+      "url": "https://playtv4k.live/live/ibmsoultv/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "code": "UY",
+  "name": "Uruguay",
+  "channels": [
+    {
+      "id": "CanalMas.uy",
+      "number": 16801003,
+      "name": "Canal Mas",
+      "logo": "https://i.imgur.com/gs1L1mW.png",
+      "url": "https://canalmasuruguay.com/hls/720p/index.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CanalALMA.uy",
+      "number": 16801004,
+      "name": "Canal ALMA",
+      "logo": "https://i.imgur.com/rB7iFUF.jpg",
+      "url": "https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "LaElegidaTelevision.uy",
+      "number": 16801006,
+      "name": "La Elegida Television",
+      "logo": "https://i.imgur.com/zdrbjDc.png",
+      "url": "https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MisionVidaTV.uy",
+      "number": 16801007,
+      "name": "Mision Vida TV",
+      "logo": "https://i.imgur.com/8JgBuTm.png",
+      "url": "https://5bf8041cb3fed.streamlock.net/zoefm/zoefm/playlist.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVUniversalUruguay.uy",
+      "number": 16801008,
+      "name": "TV Universal Uruguay",
+      "logo": "https://i.imgur.com/KD4aZ7W.jpeg",
+      "url": "https://stream.universal.org.uy/hls/0/stream.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CanalOncePlus.uy",
+      "number": 16801009,
+      "name": "Canal Once Plus",
+      "logo": "https://i.imgur.com/TYiMGUD.png",
+      "url": "https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Canal4.uy",
+      "number": 16801010,
+      "name": "Canal 4",
+      "logo": "https://i.imgur.com/E4gotbu.png",
+      "url": "http://186.33.57.100:8000/play/a2s8/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Show de la fe",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Bien con Lourdes",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Teledía Noticias",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "8AM",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Bien con Lourdes",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Vamo arriba",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Teledía",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Algo contigo",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T19:15:00.000Z"
+        },
+        {
+          "title": "Bien con Lourdes",
+          "start": "2026-10-22T19:15:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "Sopa de letras",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "Los 8 escalones",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T21:45:00.000Z"
+        },
+        {
+          "title": "Telenoche",
+          "start": "2026-10-22T21:45:00.000Z",
+          "stop": "2026-10-23T00:15:00.000Z"
+        },
+        {
+          "title": "Es mi sueño",
+          "start": "2026-10-23T00:15:00.000Z",
+          "stop": "2026-10-23T01:45:00.000Z"
+        },
+        {
+          "title": "Otro día perdido",
+          "start": "2026-10-23T01:45:00.000Z",
+          "stop": "2026-10-23T03:15:00.000Z"
+        },
+        {
+          "title": "Telenoche",
+          "start": "2026-10-23T03:15:00.000Z",
+          "stop": "2026-10-23T04:15:00.000Z"
+        },
+        {
+          "title": "El señor de la suerte",
+          "start": "2026-10-23T04:15:00.000Z",
+          "stop": "2026-10-23T04:45:00.000Z"
+        },
+        {
+          "title": "Programación Canal 4",
+          "start": "2026-10-23T04:45:00.000Z",
+          "stop": "2026-10-23T05:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "DSportsUruguayPremium.uy",
+      "number": 16801011,
+      "name": "DSports Uruguay Premium",
+      "logo": "https://i.imgur.com/d2ZVpVo.png",
+      "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

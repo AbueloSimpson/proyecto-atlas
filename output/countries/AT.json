@@ -1,0 +1,3235 @@
+{
+  "code": "AT",
+  "name": "Austria",
+  "channels": [
+    {
+      "id": "AntenneKaernten.at",
+      "number": 7901000,
+      "name": "Antenne Kaernten",
+      "logo": "https://i.imgur.com/nUKFDsb.jpeg",
+      "url": "https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AntenneSteiermark.at",
+      "number": 7901001,
+      "name": "Antenne Steiermark",
+      "logo": "https://i.imgur.com/qnappvd.jpeg",
+      "url": "https://60efd7a2b4d02.streamlock.net/a_steiermark/ngrp:livestream_all/playlist.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "FS1Salzburg.at",
+      "number": 7901004,
+      "name": "FS1 Salzburg",
+      "logo": "https://i.imgur.com/74gMaPK.png",
+      "url": "http://stream.fs1.tv:8080/hls/webstream.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "HitradioO3.at",
+      "number": 7901005,
+      "name": "Hitradio O3",
+      "logo": null,
+      "url": "https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/manifest.mpd",
+      "categories": [
+        "music"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "KITTV.at",
+      "number": 7901006,
+      "name": "KIT-TV",
+      "logo": "https://i.imgur.com/5rDo1Za.png",
+      "url": "https://everest.pa-hosting.de:3591/live/joseflive.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Kronehit.at",
+      "number": 7901007,
+      "name": "Kronehit",
+      "logo": "https://i.imgur.com/dQJQv1X.png",
+      "url": "https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "KTV.at",
+      "number": 7901008,
+      "name": "K-TV",
+      "logo": "https://i.imgur.com/RYbR4Sf.png",
+      "url": "https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Süchte ­ christliche Heilungs- und Befreiungsmöglichkeiten",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Johannes Paul II. - Leben eines Heiligen; Dokumentation",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Heilige Messe",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "2005 - Das Jahr der zwei Päpste",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Jugendtreffen Kremsmünster 2026 ­ Sagt den Verzagten: Habt Mut!",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Stunde der Seelsorge",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "LIVE",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Schmerzhafter Rosenkranz",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Kinderprogramm",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Medizin mit Tiefgang: Ein Zuhause in Würde ­ Leben mit Demenz in Gemeinschaft",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Medizin mit Tiefgang: Ein Zuhause in Würde ­ Leben mit Demenz in Gemeinschaft",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "LIVE",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Stunde der Seelsorge",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Johannes Paul II. - Leben eines Heiligen; Dokumentation",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Glorreicher Rosenkranz",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "2005 - Das Jahr der zwei Päpste",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "Abendgebet",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T21:40:00.000Z"
+        },
+        {
+          "title": "Weihe an Maria",
+          "start": "2026-10-22T21:40:00.000Z",
+          "stop": "2026-10-22T21:50:00.000Z"
+        },
+        {
+          "title": "Programmvorschau",
+          "start": "2026-10-22T21:50:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "LIVE",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T22:15:00.000Z"
+        },
+        {
+          "title": "Neues Leben für alte Mauern ­ Die Restaurierung der Dorfkirche in Leins im Pitztal",
+          "start": "2026-10-22T22:15:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "ROME REPORTS",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:30:00.000Z"
+        },
+        {
+          "title": "Stunde der Seelsorge",
+          "start": "2026-10-22T23:30:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "Awaken",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T00:30:00.000Z"
+        },
+        {
+          "title": "GOTT ODER GAR NICHT",
+          "start": "2026-10-23T00:30:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "Süchte ­ christliche Heilungs- und Befreiungsmöglichkeiten",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T01:30:00.000Z"
+        },
+        {
+          "title": "Die Kirchenlehrer",
+          "start": "2026-10-23T01:30:00.000Z",
+          "stop": "2026-10-23T02:00:00.000Z"
+        },
+        {
+          "title": "'kommt & seht' 2026 in Köln ­ Katholischer Aufbruch in Deutschland",
+          "start": "2026-10-23T02:00:00.000Z",
+          "stop": "2026-10-23T02:30:00.000Z"
+        },
+        {
+          "title": "Echt Jetzt?! ­ Den Glauben bekennen",
+          "start": "2026-10-23T02:30:00.000Z",
+          "stop": "2026-10-23T03:00:00.000Z"
+        },
+        {
+          "title": "Begründete Hoffnung",
+          "start": "2026-10-23T03:00:00.000Z",
+          "stop": "2026-10-23T03:45:00.000Z"
+        },
+        {
+          "title": "Glaubenszeugnisse by @tini",
+          "start": "2026-10-23T03:45:00.000Z",
+          "stop": "2026-10-23T04:00:00.000Z"
+        },
+        {
+          "title": "Morgengebet und täglichen Programmvorschau",
+          "start": "2026-10-23T04:00:00.000Z",
+          "stop": "2026-10-23T04:30:00.000Z"
+        },
+        {
+          "title": "Laudes (Morgengebet) aus dem Crescentiakloster in Kaufbeuren",
+          "start": "2026-10-23T04:30:00.000Z",
+          "stop": "2026-10-23T05:00:00.000Z"
+        },
+        {
+          "title": "Heilige Messe",
+          "start": "2026-10-23T05:00:00.000Z",
+          "stop": "2026-10-23T06:00:00.000Z"
+        },
+        {
+          "title": "Jugendtreffen Kremsmünster 2026 ­ Sagt den Verzagten: Habt Mut!",
+          "start": "2026-10-23T06:00:00.000Z",
+          "stop": "2026-10-23T06:30:00.000Z"
+        },
+        {
+          "title": "Im Osten was Neues",
+          "start": "2026-10-23T06:30:00.000Z",
+          "stop": "2026-10-23T07:00:00.000Z"
+        },
+        {
+          "title": "Rosenkranzgebet und Heilige Messe aus der Wallfahrtskirche Maria Schutz am Semmering",
+          "start": "2026-10-23T07:00:00.000Z",
+          "stop": "2026-10-23T08:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "LandleTV.at",
+      "number": 7901009,
+      "name": "Landle TV",
+      "logo": "https://i.imgur.com/omLVQ4r.png",
+      "url": "https://streaming13.huberwebmedia.at/LiveApp/streams/985585225397790082777809.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RedBullTV.at",
+      "number": 7901010,
+      "name": "Red Bull TV",
+      "logo": "https://i.postimg.cc/8c78JM28/image.png",
+      "url": "https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8",
+      "categories": [
+        "sports",
+        "outdoor"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Mountainbike Highlights",
+          "start": "2026-10-22T09:23:00.000Z",
+          "stop": "2026-10-22T09:55:00.000Z"
+        },
+        {
+          "title": "Race Tapes",
+          "start": "2026-10-22T09:55:00.000Z",
+          "stop": "2026-10-22T10:29:00.000Z"
+        },
+        {
+          "title": "UCI Mountainbike Weltcup Highlights",
+          "start": "2026-10-22T10:29:00.000Z",
+          "stop": "2026-10-22T10:56:00.000Z"
+        },
+        {
+          "title": "Race Tapes",
+          "start": "2026-10-22T10:56:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "UCI Mountainbike Weltcup Highlights",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T11:57:00.000Z"
+        },
+        {
+          "title": "Unrideable",
+          "start": "2026-10-22T11:57:00.000Z",
+          "stop": "2026-10-22T12:39:00.000Z"
+        },
+        {
+          "title": "Unrideable",
+          "start": "2026-10-22T12:39:00.000Z",
+          "stop": "2026-10-22T13:26:00.000Z"
+        },
+        {
+          "title": "UCI Mountain Bike World Cup",
+          "start": "2026-10-22T13:26:00.000Z",
+          "stop": "2026-10-22T13:53:00.000Z"
+        },
+        {
+          "title": "Mountainbike Highlights",
+          "start": "2026-10-22T13:53:00.000Z",
+          "stop": "2026-10-22T14:22:00.000Z"
+        },
+        {
+          "title": "Race Tapes",
+          "start": "2026-10-22T14:22:00.000Z",
+          "stop": "2026-10-22T14:56:00.000Z"
+        },
+        {
+          "title": "Red Bull Show 100",
+          "start": "2026-10-22T14:56:00.000Z",
+          "stop": "2026-10-22T15:10:00.000Z"
+        },
+        {
+          "title": "UCI Mountainbike Weltcup Highlights",
+          "start": "2026-10-22T15:10:00.000Z",
+          "stop": "2026-10-22T15:37:00.000Z"
+        },
+        {
+          "title": "Mountainbike Highlights",
+          "start": "2026-10-22T15:37:00.000Z",
+          "stop": "2026-10-22T16:05:00.000Z"
+        },
+        {
+          "title": "Red Bull Hardline",
+          "start": "2026-10-22T16:05:00.000Z",
+          "stop": "2026-10-22T17:09:00.000Z"
+        },
+        {
+          "title": "Red Bull Hardline",
+          "start": "2026-10-22T17:09:00.000Z",
+          "stop": "2026-10-22T19:13:00.000Z"
+        },
+        {
+          "title": "UCI Mountainbike Weltcup Highlights",
+          "start": "2026-10-22T19:13:00.000Z",
+          "stop": "2026-10-22T19:40:00.000Z"
+        },
+        {
+          "title": "Red Bull Hardline",
+          "start": "2026-10-22T19:40:00.000Z",
+          "stop": "2026-10-22T20:44:00.000Z"
+        },
+        {
+          "title": "More Than a Dive",
+          "start": "2026-10-22T20:44:00.000Z",
+          "stop": "2026-10-22T21:43:00.000Z"
+        },
+        {
+          "title": "Red Bull Cliff Diving World Series",
+          "start": "2026-10-22T21:43:00.000Z",
+          "stop": "2026-10-22T22:18:00.000Z"
+        },
+        {
+          "title": "Red Bull Cliff Diving World Series",
+          "start": "2026-10-22T22:18:00.000Z",
+          "stop": "2026-10-22T22:46:00.000Z"
+        },
+        {
+          "title": "Red Bull Soapbox Race",
+          "start": "2026-10-22T22:46:00.000Z",
+          "stop": "2026-10-23T00:34:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "RTV.at",
+      "number": 7901011,
+      "name": "RTV",
+      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rtvat.png",
+      "url": "http://iptv.rtv-ooe.at/stream.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SchladmingDachsteinTV.at",
+      "number": 7901012,
+      "name": "Schladming-Dachstein TV",
+      "logo": "https://i.ibb.co/VjnzhMM/Logo-Schl-Dachstein-TV-HP-JPG.jpg",
+      "url": "https://m317.video-stream-hosting.de/gzSoftware-live/_definst_/smil:livestream.smil/playlist.m3u8",
+      "categories": [
+        "travel"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SteiermarkTV.at",
+      "number": 7901013,
+      "name": "Steiermark TV",
+      "logo": "https://i.imgur.com/AJrUPze.png",
+      "url": "https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd4/playlist.m3u8?ref=",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SwamijiTVAmerican.at",
+      "number": 7901014,
+      "name": "Swamiji TV American",
+      "logo": "https://i.imgur.com/nrLcuzs.png",
+      "url": "https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamUS.smil/playlist.m3u8",
+      "categories": [
+        "outdoor"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SwamijiTVAustralian.at",
+      "number": 7901015,
+      "name": "Swamiji TV Australian",
+      "logo": "https://i.imgur.com/nrLcuzs.png",
+      "url": "https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamAU.smil/playlist.m3u8",
+      "categories": [
+        "outdoor"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SwamijiTVEuropean.at",
+      "number": 7901016,
+      "name": "Swamiji TV European",
+      "logo": "https://i.imgur.com/nrLcuzs.png",
+      "url": "https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8",
+      "categories": [
+        "outdoor"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TirolTV.at",
+      "number": 7901017,
+      "name": "Tirol TV",
+      "logo": null,
+      "url": "https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TV1Oberosterreich.at",
+      "number": 7901018,
+      "name": "TV 1 Oberosterreich",
+      "logo": "https://i.imgur.com/KbMkEIn.png",
+      "url": "https://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269_adaptive.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "W24.at",
+      "number": 7901019,
+      "name": "W24",
+      "logo": "https://i.imgur.com/FpVNrxk.png",
+      "url": "https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "R9.at",
+      "number": 7901020,
+      "name": "R9",
+      "logo": "https://i.imgur.com/SVJiXxh.png",
+      "url": "https://ms01.w24.at/R9/smil:liveeventR9.smil/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "What the FEM?",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Wienyl",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Ländle TV",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Ländle TV",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Österreich Blick",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "FilmBlitz",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Kanal3 Steiermark Wochenmagazin",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "RTS Salzburg",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "RTS Salzburg",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Dauerwerbesendung",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Literatur im Hochhaus",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "WNTV",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Helfer*innen Österreichs",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Tirol TV - Die Woche",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T16:55:00.000Z"
+        },
+        {
+          "title": "Sendepause",
+          "start": "2026-10-22T16:55:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "KT1 Wochenmagazin",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "LT1 Oberösterreich Aktuell",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "RTS Salzburg",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "RTS Salzburg",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Kanal3 Steiermark Wochenmagazin",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Ländle TV",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "Ländle TV",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Beim Feicht",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T22:30:00.000Z"
+        },
+        {
+          "title": "Dauerwerbesendung",
+          "start": "2026-10-22T22:30:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Dauerwerbesendung",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:30:00.000Z"
+        },
+        {
+          "title": "W24 Spezial",
+          "start": "2026-10-22T23:30:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ORF1.at",
+      "number": 7901022,
+      "name": "ORF 1",
+      "logo": null,
+      "url": "https://test02.mdn.ors.at/orf/orf1/qxa/manifest.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ORF2.at",
+      "number": 7901023,
+      "name": "ORF 2",
+      "logo": null,
+      "url": "http://88.212.7.14/live/test_orf_zwei_tizen/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Israel - der Einfluss der Rechtsextremen",
+          "start": "2026-10-22T09:10:00.000Z",
+          "stop": "2026-10-22T10:05:00.000Z"
+        },
+        {
+          "title": "Israel - der Einfluss der Rechtsextremen",
+          "start": "2026-10-22T09:10:00.000Z",
+          "stop": "2026-10-22T10:05:00.000Z"
+        },
+        {
+          "title": "Netanjahu - Die Anklage des Internationalen Strafgerichtshofs",
+          "start": "2026-10-22T10:05:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "ZIB",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:25:00.000Z"
+        },
+        {
+          "title": "Wetter",
+          "start": "2026-10-22T11:25:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Aktuell nach eins",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:15:00.000Z"
+        },
+        {
+          "title": "Seitenblicke",
+          "start": "2026-10-22T12:15:00.000Z",
+          "stop": "2026-10-22T12:20:00.000Z"
+        },
+        {
+          "title": "Silvia kocht",
+          "start": "2026-10-22T12:20:00.000Z",
+          "stop": "2026-10-22T12:45:00.000Z"
+        },
+        {
+          "title": "Sturm der Liebe",
+          "start": "2026-10-22T12:45:00.000Z",
+          "stop": "2026-10-22T13:35:00.000Z"
+        },
+        {
+          "title": "Die Rosenheim-Cops",
+          "start": "2026-10-22T13:35:00.000Z",
+          "stop": "2026-10-22T14:20:00.000Z"
+        },
+        {
+          "title": "Hinter den Schlagzeilen",
+          "start": "2026-10-22T14:20:00.000Z",
+          "stop": "2026-10-22T14:56:00.000Z"
+        },
+        {
+          "title": "Bundesland heute kompakt",
+          "start": "2026-10-22T14:56:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "ZIB",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:05:00.000Z"
+        },
+        {
+          "title": "Aktuell nach fünf",
+          "start": "2026-10-22T15:05:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Studio 2",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Studio 2",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Konkret",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T16:51:00.000Z"
+        },
+        {
+          "title": "infos & tipps",
+          "start": "2026-10-22T16:51:00.000Z",
+          "stop": "2026-10-22T16:57:00.000Z"
+        },
+        {
+          "title": "Bundesland heute Service",
+          "start": "2026-10-22T16:57:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Bundesland heute",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Zeit im Bild",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T17:51:00.000Z"
+        },
+        {
+          "title": "Wetter",
+          "start": "2026-10-22T17:51:00.000Z",
+          "stop": "2026-10-22T17:56:00.000Z"
+        },
+        {
+          "title": "Sport aktuell",
+          "start": "2026-10-22T17:56:00.000Z",
+          "stop": "2026-10-22T18:05:00.000Z"
+        },
+        {
+          "title": "Seitenblicke",
+          "start": "2026-10-22T18:05:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        },
+        {
+          "title": "Die Rosenheim-Cops",
+          "start": "2026-10-22T18:15:00.000Z",
+          "stop": "2026-10-22T19:05:00.000Z"
+        },
+        {
+          "title": "Mein Wille geschehe",
+          "start": "2026-10-22T19:05:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "ZIB 2",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "Eco",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T21:05:00.000Z"
+        },
+        {
+          "title": "Stöckl",
+          "start": "2026-10-22T21:05:00.000Z",
+          "stop": "2026-10-22T22:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT3400006VA",
+      "number": 7901025,
+      "name": "Abschnitt 40 / GSG9",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT3400006VA_20251209T003959SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT3400006VA",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Abschnitt 40",
+          "start": "2026-12-05T05:33:44.000Z",
+          "stop": "2026-12-05T06:19:30.000Z"
+        },
+        {
+          "title": "Abschnitt 40",
+          "start": "2026-12-05T06:19:30.000Z",
+          "stop": "2026-12-05T07:05:01.000Z"
+        },
+        {
+          "title": "Abschnitt 40",
+          "start": "2026-12-05T07:05:01.000Z",
+          "stop": "2026-12-05T07:50:33.000Z"
+        },
+        {
+          "title": "Abschnitt 40",
+          "start": "2026-12-05T07:50:33.000Z",
+          "stop": "2026-12-05T08:36:32.000Z"
+        },
+        {
+          "title": "Abschnitt 40",
+          "start": "2026-12-05T08:36:32.000Z",
+          "stop": "2026-12-05T09:22:25.000Z"
+        },
+        {
+          "title": "Abschnitt 40",
+          "start": "2026-12-05T09:22:25.000Z",
+          "stop": "2026-12-05T10:08:51.000Z"
+        },
+        {
+          "title": "Abschnitt 40",
+          "start": "2026-12-05T10:08:51.000Z",
+          "stop": "2026-12-05T10:54:43.000Z"
+        },
+        {
+          "title": "Abschnitt 40",
+          "start": "2026-12-05T10:54:43.000Z",
+          "stop": "2026-12-05T11:40:45.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT300009BI",
+      "number": 7901026,
+      "name": "Alarm für Cobra 11 / Balko",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT300009BI_20261124T072149SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT300009BI",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Alarm für Cobra 11",
+          "start": "2026-12-05T06:00:00.000Z",
+          "stop": "2026-12-05T06:52:40.000Z"
+        },
+        {
+          "title": "Alarm für Cobra 11",
+          "start": "2026-12-05T06:52:40.000Z",
+          "stop": "2026-12-05T07:45:16.000Z"
+        },
+        {
+          "title": "Alarm für Cobra 11",
+          "start": "2026-12-05T07:45:16.000Z",
+          "stop": "2026-12-05T08:37:43.000Z"
+        },
+        {
+          "title": "Alarm für Cobra 11",
+          "start": "2026-12-05T08:37:43.000Z",
+          "stop": "2026-12-05T09:30:13.000Z"
+        },
+        {
+          "title": "Alarm für Cobra 11",
+          "start": "2026-12-05T09:30:13.000Z",
+          "stop": "2026-12-05T10:22:52.000Z"
+        },
+        {
+          "title": "Alarm für Cobra 11",
+          "start": "2026-12-05T10:22:52.000Z",
+          "stop": "2026-12-05T11:15:11.000Z"
+        },
+        {
+          "title": "Alarm für Cobra 11",
+          "start": "2026-12-05T11:15:11.000Z",
+          "stop": "2026-12-05T12:07:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT1100010IZ",
+      "number": 7901027,
+      "name": "ARD Plus Zoo",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1100010IZ_20260528T052635SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT1100010IZ",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Pinguin, Löwe & Co",
+          "start": "2026-12-05T05:37:16.000Z",
+          "stop": "2026-12-05T06:34:27.000Z"
+        },
+        {
+          "title": "Pinguin, Löwe & Co",
+          "start": "2026-12-05T06:34:27.000Z",
+          "stop": "2026-12-05T07:31:36.000Z"
+        },
+        {
+          "title": "Pinguin, Löwe & Co",
+          "start": "2026-12-05T07:31:36.000Z",
+          "stop": "2026-12-05T08:28:45.000Z"
+        },
+        {
+          "title": "Eisbär, Affe & Co",
+          "start": "2026-12-05T08:28:45.000Z",
+          "stop": "2026-12-05T09:25:42.000Z"
+        },
+        {
+          "title": "Eisbär, Affe & Co",
+          "start": "2026-12-05T09:25:42.000Z",
+          "stop": "2026-12-05T10:23:04.000Z"
+        },
+        {
+          "title": "Eisbär, Affe & Co",
+          "start": "2026-12-05T10:23:04.000Z",
+          "stop": "2026-12-05T11:18:31.000Z"
+        },
+        {
+          "title": "Eisbär, Affe & Co",
+          "start": "2026-12-05T11:18:31.000Z",
+          "stop": "2026-12-05T12:15:44.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBA3300018K1",
+      "number": 7901028,
+      "name": "Bloomberg TV+",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300018K1_20260421T123450SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBA3300018K1",
+      "categories": [
+        "News"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Bloomberg TV+",
+          "start": "2026-12-05T06:00:00.000Z",
+          "stop": "2026-12-05T08:00:00.000Z"
+        },
+        {
+          "title": "Bloomberg TV+",
+          "start": "2026-12-05T08:00:00.000Z",
+          "stop": "2026-12-05T10:00:00.000Z"
+        },
+        {
+          "title": "Bloomberg TV+",
+          "start": "2026-12-05T10:00:00.000Z",
+          "stop": "2026-12-05T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBD800001VA",
+      "number": 7901029,
+      "name": "CNN",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD800001VA_20260609T041657SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBD800001VA",
+      "categories": [
+        "News"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "The Story Is With Elex Michaelson",
+          "start": "2026-12-05T06:00:00.000Z",
+          "stop": "2026-12-05T06:30:00.000Z"
+        },
+        {
+          "title": "Africa Inc.",
+          "start": "2026-12-05T06:30:00.000Z",
+          "stop": "2026-12-05T07:00:00.000Z"
+        },
+        {
+          "title": "CNN",
+          "start": "2026-12-05T07:00:00.000Z",
+          "stop": "2026-12-05T07:30:00.000Z"
+        },
+        {
+          "title": "African Voices",
+          "start": "2026-12-05T07:30:00.000Z",
+          "stop": "2026-12-05T08:00:00.000Z"
+        },
+        {
+          "title": "CNN",
+          "start": "2026-12-05T08:00:00.000Z",
+          "stop": "2026-12-05T08:30:00.000Z"
+        },
+        {
+          "title": "Connecting Africa",
+          "start": "2026-12-05T08:30:00.000Z",
+          "stop": "2026-12-05T09:00:00.000Z"
+        },
+        {
+          "title": "CNN",
+          "start": "2026-12-05T09:00:00.000Z",
+          "stop": "2026-12-05T09:30:00.000Z"
+        },
+        {
+          "title": "CNN",
+          "start": "2026-12-05T09:30:00.000Z",
+          "stop": "2026-12-05T10:00:00.000Z"
+        },
+        {
+          "title": "CNN",
+          "start": "2026-12-05T10:00:00.000Z",
+          "stop": "2026-12-05T11:00:00.000Z"
+        },
+        {
+          "title": "African Voices",
+          "start": "2026-12-05T11:00:00.000Z",
+          "stop": "2026-12-05T11:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBD190000101",
+      "number": 7901030,
+      "name": "CNN Headlines International",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD190000101_20260331T032257SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBD190000101",
+      "categories": [
+        "News"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Top stories from CNN",
+          "start": "2026-12-05T06:00:00.000Z",
+          "stop": "2026-12-05T07:00:00.000Z"
+        },
+        {
+          "title": "Top stories from CNN",
+          "start": "2026-12-05T07:00:00.000Z",
+          "stop": "2026-12-05T08:00:00.000Z"
+        },
+        {
+          "title": "Top stories from CNN",
+          "start": "2026-12-05T08:00:00.000Z",
+          "stop": "2026-12-05T09:00:00.000Z"
+        },
+        {
+          "title": "Top stories from CNN",
+          "start": "2026-12-05T09:00:00.000Z",
+          "stop": "2026-12-05T10:00:00.000Z"
+        },
+        {
+          "title": "Top stories from CNN",
+          "start": "2026-12-05T10:00:00.000Z",
+          "stop": "2026-12-05T11:00:00.000Z"
+        },
+        {
+          "title": "Top stories from CNN",
+          "start": "2026-12-05T11:00:00.000Z",
+          "stop": "2026-12-05T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT260000634",
+      "number": 7901031,
+      "name": "Crime Serien - Rakuten TV",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT260000634_20260707T045340SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT260000634",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Nowhere to Hide",
+          "start": "2026-12-05T05:54:59.000Z",
+          "stop": "2026-12-05T06:46:04.000Z"
+        },
+        {
+          "title": "Inspector Foyle",
+          "start": "2026-12-05T06:46:04.000Z",
+          "stop": "2026-12-05T07:45:20.000Z"
+        },
+        {
+          "title": "Die Wahrheit über den Fall Harry Quebert",
+          "start": "2026-12-05T07:45:20.000Z",
+          "stop": "2026-12-05T08:36:07.000Z"
+        },
+        {
+          "title": "Die Wahrheit über den Fall Harry Quebert",
+          "start": "2026-12-05T08:36:07.000Z",
+          "stop": "2026-12-05T09:33:18.000Z"
+        },
+        {
+          "title": "The Lost Room",
+          "start": "2026-12-05T09:33:18.000Z",
+          "stop": "2026-12-05T10:22:54.000Z"
+        },
+        {
+          "title": "Vera",
+          "start": "2026-12-05T10:22:54.000Z",
+          "stop": "2026-12-05T12:04:04.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT4500001S1",
+      "number": 7901032,
+      "name": "Crime Time",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4500001S1_20250624T021033SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT4500001S1",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Sea Patrol",
+          "start": "2026-12-05T05:35:00.000Z",
+          "stop": "2026-12-05T06:25:00.000Z"
+        },
+        {
+          "title": "Sea Patrol",
+          "start": "2026-12-05T06:25:00.000Z",
+          "stop": "2026-12-05T07:15:00.000Z"
+        },
+        {
+          "title": "Sea Patrol",
+          "start": "2026-12-05T07:15:00.000Z",
+          "stop": "2026-12-05T08:05:00.000Z"
+        },
+        {
+          "title": "Sea Patrol",
+          "start": "2026-12-05T08:05:00.000Z",
+          "stop": "2026-12-05T08:55:00.000Z"
+        },
+        {
+          "title": "Sea Patrol",
+          "start": "2026-12-05T08:55:00.000Z",
+          "stop": "2026-12-05T09:45:00.000Z"
+        },
+        {
+          "title": "Sea Patrol",
+          "start": "2026-12-05T09:45:00.000Z",
+          "stop": "2026-12-05T10:35:00.000Z"
+        },
+        {
+          "title": "Sea Patrol",
+          "start": "2026-12-05T10:35:00.000Z",
+          "stop": "2026-12-05T11:25:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT900003TU",
+      "number": 7901033,
+      "name": "Crimify",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT900003TU_20260407T035722SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT900003TU",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Inspector Lynley",
+          "start": "2026-12-05T06:17:57.000Z",
+          "stop": "2026-12-05T07:46:19.000Z"
+        },
+        {
+          "title": "Inspector Lynley",
+          "start": "2026-12-05T07:46:19.000Z",
+          "stop": "2026-12-05T09:13:50.000Z"
+        },
+        {
+          "title": "Inspector Lynley",
+          "start": "2026-12-05T09:13:50.000Z",
+          "stop": "2026-12-05T10:41:21.000Z"
+        },
+        {
+          "title": "Inspector Lynley",
+          "start": "2026-12-05T10:41:21.000Z",
+          "stop": "2026-12-05T12:09:57.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBA3300008ZT",
+      "number": 7901034,
+      "name": "CURIOSITY Now",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300008ZT_20250107T022048SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBA3300008ZT",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Geniale Zufälle",
+          "start": "2026-12-05T05:33:31.000Z",
+          "stop": "2026-12-05T06:33:33.000Z"
+        },
+        {
+          "title": "Geniale Zufälle",
+          "start": "2026-12-05T06:33:33.000Z",
+          "stop": "2026-12-05T07:33:45.000Z"
+        },
+        {
+          "title": "Geniale Zufälle",
+          "start": "2026-12-05T07:33:45.000Z",
+          "stop": "2026-12-05T08:33:50.000Z"
+        },
+        {
+          "title": "Geniale Zufälle",
+          "start": "2026-12-05T08:33:50.000Z",
+          "stop": "2026-12-05T09:34:01.000Z"
+        },
+        {
+          "title": "Geniale Zufälle",
+          "start": "2026-12-05T09:34:01.000Z",
+          "stop": "2026-12-05T10:34:41.000Z"
+        },
+        {
+          "title": "Geniale Zufälle",
+          "start": "2026-12-05T10:34:41.000Z",
+          "stop": "2026-12-05T11:35:25.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT2600002KW",
+      "number": 7901035,
+      "name": "Euronews LIVE",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2600002KW_20260707T045402SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT2600002KW",
+      "categories": [
+        "News"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Euronews LIVE",
+          "start": "2026-12-05T06:00:00.000Z",
+          "stop": "2026-12-05T06:30:00.000Z"
+        },
+        {
+          "title": "Euronews LIVE",
+          "start": "2026-12-05T06:30:00.000Z",
+          "stop": "2026-12-05T07:00:00.000Z"
+        },
+        {
+          "title": "Euronews LIVE",
+          "start": "2026-12-05T07:00:00.000Z",
+          "stop": "2026-12-05T07:30:00.000Z"
+        },
+        {
+          "title": "Euronews LIVE",
+          "start": "2026-12-05T07:30:00.000Z",
+          "stop": "2026-12-05T08:00:00.000Z"
+        },
+        {
+          "title": "Euronews LIVE",
+          "start": "2026-12-05T08:00:00.000Z",
+          "stop": "2026-12-05T08:30:00.000Z"
+        },
+        {
+          "title": "Euronews LIVE",
+          "start": "2026-12-05T08:30:00.000Z",
+          "stop": "2026-12-05T09:00:00.000Z"
+        },
+        {
+          "title": "Euronews LIVE",
+          "start": "2026-12-05T09:00:00.000Z",
+          "stop": "2026-12-05T09:30:00.000Z"
+        },
+        {
+          "title": "Euronews LIVE",
+          "start": "2026-12-05T09:30:00.000Z",
+          "stop": "2026-12-05T10:00:00.000Z"
+        },
+        {
+          "title": "Euronews LIVE",
+          "start": "2026-12-05T10:00:00.000Z",
+          "stop": "2026-12-05T10:30:00.000Z"
+        },
+        {
+          "title": "Euronews LIVE",
+          "start": "2026-12-05T10:30:00.000Z",
+          "stop": "2026-12-05T11:00:00.000Z"
+        },
+        {
+          "title": "Euronews LIVE",
+          "start": "2026-12-05T11:00:00.000Z",
+          "stop": "2026-12-05T11:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT4600002H5",
+      "number": 7901036,
+      "name": "Fluss Monsters",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4600002H5_20250819T033011SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT4600002H5",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Der weiße Stör",
+          "start": "2026-12-05T05:33:08.000Z",
+          "stop": "2026-12-05T06:25:59.000Z"
+        },
+        {
+          "title": "Tiefseedämon",
+          "start": "2026-12-05T06:25:59.000Z",
+          "stop": "2026-12-05T07:25:22.000Z"
+        },
+        {
+          "title": "Tödlicher Angriff am Rio Yata",
+          "start": "2026-12-05T07:25:22.000Z",
+          "stop": "2026-12-05T08:18:37.000Z"
+        },
+        {
+          "title": "Die Titanic des Amazonas",
+          "start": "2026-12-05T08:18:37.000Z",
+          "stop": "2026-12-05T09:10:31.000Z"
+        },
+        {
+          "title": "Der rote Pacu",
+          "start": "2026-12-05T09:10:31.000Z",
+          "stop": "2026-12-05T10:01:16.000Z"
+        },
+        {
+          "title": "Der Piranha",
+          "start": "2026-12-05T10:01:16.000Z",
+          "stop": "2026-12-05T10:55:31.000Z"
+        },
+        {
+          "title": "Der Kamba-Wels",
+          "start": "2026-12-05T10:55:31.000Z",
+          "stop": "2026-12-05T11:47:57.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBD1100002TA",
+      "number": 7901037,
+      "name": "FRANCE 24 FAST",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD1100002TA_20250107T022112SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBD1100002TA",
+      "categories": [
+        "News"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "News",
+          "start": "2026-12-05T06:00:00.000Z",
+          "stop": "2026-12-05T06:20:00.000Z"
+        },
+        {
+          "title": "Sport Saturday",
+          "start": "2026-12-05T06:20:00.000Z",
+          "stop": "2026-12-05T06:30:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-12-05T06:30:00.000Z",
+          "stop": "2026-12-05T07:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-12-05T07:00:00.000Z",
+          "stop": "2026-12-05T07:30:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-12-05T07:30:00.000Z",
+          "stop": "2026-12-05T08:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-12-05T08:00:00.000Z",
+          "stop": "2026-12-05T08:15:00.000Z"
+        },
+        {
+          "title": "Guest of the day",
+          "start": "2026-12-05T08:15:00.000Z",
+          "stop": "2026-12-05T08:30:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-12-05T08:30:00.000Z",
+          "stop": "2026-12-05T09:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-12-05T09:00:00.000Z",
+          "stop": "2026-12-05T09:15:00.000Z"
+        },
+        {
+          "title": "Access Asia",
+          "start": "2026-12-05T09:15:00.000Z",
+          "stop": "2026-12-05T09:30:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-12-05T09:30:00.000Z",
+          "stop": "2026-12-05T09:45:00.000Z"
+        },
+        {
+          "title": "The Observers",
+          "start": "2026-12-05T09:45:00.000Z",
+          "stop": "2026-12-05T09:51:00.000Z"
+        },
+        {
+          "title": "Focus",
+          "start": "2026-12-05T09:51:00.000Z",
+          "stop": "2026-12-05T10:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-12-05T10:00:00.000Z",
+          "stop": "2026-12-05T10:10:00.000Z"
+        },
+        {
+          "title": "Revisited",
+          "start": "2026-12-05T10:10:00.000Z",
+          "stop": "2026-12-05T10:30:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-12-05T10:30:00.000Z",
+          "stop": "2026-12-05T10:40:00.000Z"
+        },
+        {
+          "title": "Paris des Arts",
+          "start": "2026-12-05T10:40:00.000Z",
+          "stop": "2026-12-05T10:55:00.000Z"
+        },
+        {
+          "title": "Short Cuts",
+          "start": "2026-12-05T10:55:00.000Z",
+          "stop": "2026-12-05T11:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-12-05T11:00:00.000Z",
+          "stop": "2026-12-05T11:15:00.000Z"
+        },
+        {
+          "title": "Arts24",
+          "start": "2026-12-05T11:15:00.000Z",
+          "stop": "2026-12-05T11:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT4800002G5",
+      "number": 7901038,
+      "name": "Hudson & Rex",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4800002G5_20261124T072208SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT4800002G5",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Kommissar Rex",
+          "start": "2026-12-05T05:50:01.000Z",
+          "stop": "2026-12-05T06:40:03.000Z"
+        },
+        {
+          "title": "HUDSON & REX",
+          "start": "2026-12-05T06:40:03.000Z",
+          "stop": "2026-12-05T07:28:41.000Z"
+        },
+        {
+          "title": "HUDSON & REX",
+          "start": "2026-12-05T07:28:41.000Z",
+          "stop": "2026-12-05T08:17:18.000Z"
+        },
+        {
+          "title": "Kommissar Rex",
+          "start": "2026-12-05T08:17:18.000Z",
+          "stop": "2026-12-05T09:07:20.000Z"
+        },
+        {
+          "title": "Kommissar Rex",
+          "start": "2026-12-05T09:07:20.000Z",
+          "stop": "2026-12-05T09:57:22.000Z"
+        },
+        {
+          "title": "HUDSON & REX",
+          "start": "2026-12-05T09:57:22.000Z",
+          "stop": "2026-12-05T10:46:00.000Z"
+        },
+        {
+          "title": "HUDSON & REX",
+          "start": "2026-12-05T10:46:00.000Z",
+          "stop": "2026-12-05T11:34:37.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBA1500028F9",
+      "number": 7901039,
+      "name": "Höhenrausch",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA1500028F9_20250722T005122SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBA1500028F9",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Peter Baumeister: Skiing Norway",
+          "start": "2026-12-05T06:15:48.000Z",
+          "stop": "2026-12-05T06:29:29.000Z"
+        },
+        {
+          "title": "Peter Baumeister: Skiing Norway",
+          "start": "2026-12-05T06:29:29.000Z",
+          "stop": "2026-12-05T06:43:15.000Z"
+        },
+        {
+          "title": "Peter Baumeister: Skiing Norway",
+          "start": "2026-12-05T06:43:15.000Z",
+          "stop": "2026-12-05T07:00:02.000Z"
+        },
+        {
+          "title": "Ultimate Rush",
+          "start": "2026-12-05T07:00:02.000Z",
+          "stop": "2026-12-05T07:24:13.000Z"
+        },
+        {
+          "title": "Ultimate Rush",
+          "start": "2026-12-05T07:24:13.000Z",
+          "stop": "2026-12-05T07:48:28.000Z"
+        },
+        {
+          "title": "Ultimate Rush",
+          "start": "2026-12-05T07:48:28.000Z",
+          "stop": "2026-12-05T08:12:00.000Z"
+        },
+        {
+          "title": "Ultimate Rush",
+          "start": "2026-12-05T08:12:00.000Z",
+          "stop": "2026-12-05T08:36:02.000Z"
+        },
+        {
+          "title": "Ultimate Rush",
+          "start": "2026-12-05T08:36:02.000Z",
+          "stop": "2026-12-05T08:59:04.000Z"
+        },
+        {
+          "title": "Ultimate Rush",
+          "start": "2026-12-05T08:59:04.000Z",
+          "stop": "2026-12-05T09:23:06.000Z"
+        },
+        {
+          "title": "Ultimate Rush",
+          "start": "2026-12-05T09:23:06.000Z",
+          "stop": "2026-12-05T09:47:07.000Z"
+        },
+        {
+          "title": "Ultimate Rush",
+          "start": "2026-12-05T09:47:07.000Z",
+          "stop": "2026-12-05T10:11:27.000Z"
+        },
+        {
+          "title": "Ultimate Rush",
+          "start": "2026-12-05T10:11:27.000Z",
+          "stop": "2026-12-05T10:35:32.000Z"
+        },
+        {
+          "title": "Ultimate Rush",
+          "start": "2026-12-05T10:35:32.000Z",
+          "stop": "2026-12-05T10:59:49.000Z"
+        },
+        {
+          "title": "Robert Klink",
+          "start": "2026-12-05T10:59:49.000Z",
+          "stop": "2026-12-05T11:38:36.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATAJ700009X4",
+      "number": 7901040,
+      "name": "Ice Pilots",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ700009X4_20250107T021713SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATAJ700009X4",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Die Luftbrücke",
+          "start": "2026-12-05T06:10:00.000Z",
+          "stop": "2026-12-05T07:02:00.000Z"
+        },
+        {
+          "title": "Leg dich nicht mit Chuck an",
+          "start": "2026-12-05T07:02:00.000Z",
+          "stop": "2026-12-05T07:54:00.000Z"
+        },
+        {
+          "title": "Auf der Zielgeraden",
+          "start": "2026-12-05T07:54:00.000Z",
+          "stop": "2026-12-05T08:46:00.000Z"
+        },
+        {
+          "title": "Auf dünnem Eis",
+          "start": "2026-12-05T08:46:00.000Z",
+          "stop": "2026-12-05T09:38:00.000Z"
+        },
+        {
+          "title": "Buffalo im Cup-Fieber",
+          "start": "2026-12-05T09:38:00.000Z",
+          "stop": "2026-12-05T10:30:00.000Z"
+        },
+        {
+          "title": "Die Speziallieferung",
+          "start": "2026-12-05T10:30:00.000Z",
+          "stop": "2026-12-05T11:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT3700004SR",
+      "number": 7901041,
+      "name": "Komissar Montalbano",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT3700004SR_20251111T013650SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT3700004SR",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Commissario Montalbano",
+          "start": "2026-12-05T05:23:13.000Z",
+          "stop": "2026-12-05T07:34:14.000Z"
+        },
+        {
+          "title": "Commissario Montalbano",
+          "start": "2026-12-05T07:34:14.000Z",
+          "stop": "2026-12-05T09:33:14.000Z"
+        },
+        {
+          "title": "Commissario Montalbano",
+          "start": "2026-12-05T09:33:14.000Z",
+          "stop": "2026-12-05T11:43:26.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBA15000088F",
+      "number": 7901042,
+      "name": "Moconomy",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA15000088F_20250107T021737SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBA15000088F",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Deutsche Dynastien",
+          "start": "2026-12-05T05:54:47.000Z",
+          "stop": "2026-12-05T06:38:50.000Z"
+        },
+        {
+          "title": "Deutsche Dynastien",
+          "start": "2026-12-05T06:38:50.000Z",
+          "stop": "2026-12-05T07:22:48.000Z"
+        },
+        {
+          "title": "Krupp: Mythos und Wahrheit",
+          "start": "2026-12-05T07:22:48.000Z",
+          "stop": "2026-12-05T08:06:28.000Z"
+        },
+        {
+          "title": "Amerikas Spionageskandal",
+          "start": "2026-12-05T08:06:28.000Z",
+          "stop": "2026-12-05T09:19:35.000Z"
+        },
+        {
+          "title": "Wer regiert Amerika? Episode 1",
+          "start": "2026-12-05T09:19:35.000Z",
+          "stop": "2026-12-05T10:31:49.000Z"
+        },
+        {
+          "title": "Wer regiert Amerika? EP2",
+          "start": "2026-12-05T10:31:49.000Z",
+          "stop": "2026-12-05T11:44:24.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBD2600009FE",
+      "number": 7901043,
+      "name": "More than Sports TV",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2600009FE_20250107T022144SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBD2600009FE",
+      "categories": [
+        "Auto & Motor"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Stunt Heroes",
+          "start": "2026-12-05T06:00:00.000Z",
+          "stop": "2026-12-05T06:30:00.000Z"
+        },
+        {
+          "title": "Stunt Heroes",
+          "start": "2026-12-05T06:30:00.000Z",
+          "stop": "2026-12-05T07:00:00.000Z"
+        },
+        {
+          "title": "Stunt Heroes",
+          "start": "2026-12-05T07:00:00.000Z",
+          "stop": "2026-12-05T07:30:00.000Z"
+        },
+        {
+          "title": "Stunt Heroes",
+          "start": "2026-12-05T07:30:00.000Z",
+          "stop": "2026-12-05T08:00:00.000Z"
+        },
+        {
+          "title": "Motorstories",
+          "start": "2026-12-05T08:00:00.000Z",
+          "stop": "2026-12-05T08:30:00.000Z"
+        },
+        {
+          "title": "Motorstories",
+          "start": "2026-12-05T08:30:00.000Z",
+          "stop": "2026-12-05T09:00:00.000Z"
+        },
+        {
+          "title": "Motorstories",
+          "start": "2026-12-05T09:00:00.000Z",
+          "stop": "2026-12-05T09:45:00.000Z"
+        },
+        {
+          "title": "Motorstories",
+          "start": "2026-12-05T09:45:00.000Z",
+          "stop": "2026-12-05T10:15:00.000Z"
+        },
+        {
+          "title": "Motorstories",
+          "start": "2026-12-05T10:15:00.000Z",
+          "stop": "2026-12-05T10:45:00.000Z"
+        },
+        {
+          "title": "Jaguar XF S",
+          "start": "2026-12-05T10:45:00.000Z",
+          "stop": "2026-12-05T11:00:00.000Z"
+        },
+        {
+          "title": "Oldtimer Unikat: BMW 328 Schlüter",
+          "start": "2026-12-05T11:00:00.000Z",
+          "stop": "2026-12-05T11:15:00.000Z"
+        },
+        {
+          "title": "BMW 503",
+          "start": "2026-12-05T11:15:00.000Z",
+          "stop": "2026-12-05T11:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT22000037P",
+      "number": 7901044,
+      "name": "N24 Doku",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT22000037P_20260428T031415SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT22000037P",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Lost Places: Folge 127",
+          "start": "2026-12-05T06:05:00.000Z",
+          "stop": "2026-12-05T06:55:00.000Z"
+        },
+        {
+          "title": "Strangest Things",
+          "start": "2026-12-05T06:55:00.000Z",
+          "stop": "2026-12-05T07:50:00.000Z"
+        },
+        {
+          "title": "Strangest Things",
+          "start": "2026-12-05T07:50:00.000Z",
+          "stop": "2026-12-05T08:45:00.000Z"
+        },
+        {
+          "title": "Marvellous Machines",
+          "start": "2026-12-05T08:45:00.000Z",
+          "stop": "2026-12-05T09:35:00.000Z"
+        },
+        {
+          "title": "Marvellous Machines",
+          "start": "2026-12-05T09:35:00.000Z",
+          "stop": "2026-12-05T10:20:00.000Z"
+        },
+        {
+          "title": "Faszination LKW",
+          "start": "2026-12-05T10:20:00.000Z",
+          "stop": "2026-12-05T11:15:00.000Z"
+        },
+        {
+          "title": "Ein Mann. Ein Motor. Eine Legende.",
+          "start": "2026-12-05T11:15:00.000Z",
+          "stop": "2026-12-05T12:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBA1500021SL",
+      "number": 7901045,
+      "name": "One Terra",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA1500021SL_20260407T035704SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBA1500021SL",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Die Magellan-Lotsen",
+          "start": "2026-12-05T05:55:09.000Z",
+          "stop": "2026-12-05T06:47:01.000Z"
+        },
+        {
+          "title": "An den Ufern der Loire",
+          "start": "2026-12-05T06:47:01.000Z",
+          "stop": "2026-12-05T07:39:05.000Z"
+        },
+        {
+          "title": "Mauretanien",
+          "start": "2026-12-05T07:39:05.000Z",
+          "stop": "2026-12-05T08:31:08.000Z"
+        },
+        {
+          "title": "Die Schuh-Stadt von China",
+          "start": "2026-12-05T08:31:08.000Z",
+          "stop": "2026-12-05T09:23:04.000Z"
+        },
+        {
+          "title": "Die Feuerflieger von Valencia",
+          "start": "2026-12-05T09:23:04.000Z",
+          "stop": "2026-12-05T10:15:01.000Z"
+        },
+        {
+          "title": "Die Bambusbahn von Kambodscha",
+          "start": "2026-12-05T10:15:01.000Z",
+          "stop": "2026-12-05T11:07:02.000Z"
+        },
+        {
+          "title": "Die Meerfrauen von Japan",
+          "start": "2026-12-05T11:07:02.000Z",
+          "stop": "2026-12-05T11:59:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATAK3504500A",
+      "number": 7901046,
+      "name": "Pluto TV Animals",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAK3504500A_20250107T021825SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATAK3504500A",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Wunderwelt Schweiz – Die Jura-Region",
+          "start": "2026-12-05T05:48:51.000Z",
+          "stop": "2026-12-05T06:47:51.000Z"
+        },
+        {
+          "title": "Wunderwelt Schweiz – Das Tessin",
+          "start": "2026-12-05T06:47:51.000Z",
+          "stop": "2026-12-05T07:45:51.000Z"
+        },
+        {
+          "title": "Wunderwelt Schweiz – Wasser und Eis",
+          "start": "2026-12-05T07:45:51.000Z",
+          "stop": "2026-12-05T08:44:51.000Z"
+        },
+        {
+          "title": "Wunderwelt Schweiz – Winterliches Graubünden",
+          "start": "2026-12-05T08:44:51.000Z",
+          "stop": "2026-12-05T09:43:51.000Z"
+        },
+        {
+          "title": "Our Nature: Call of the Wild",
+          "start": "2026-12-05T09:43:51.000Z",
+          "stop": "2026-12-05T10:43:56.000Z"
+        },
+        {
+          "title": "Der Dingo – Ein Wildhund im Fadenkreuz",
+          "start": "2026-12-05T10:43:56.000Z",
+          "stop": "2026-12-05T11:44:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATAJ70000866",
+      "number": 7901047,
+      "name": "Pluto TV Paranormal",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ70000866_20250107T021836SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATAJ70000866",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Episode 6",
+          "start": "2026-12-05T06:12:26.000Z",
+          "stop": "2026-12-05T07:07:26.000Z"
+        },
+        {
+          "title": "Episode 7",
+          "start": "2026-12-05T07:07:26.000Z",
+          "stop": "2026-12-05T08:02:26.000Z"
+        },
+        {
+          "title": "Episode 8",
+          "start": "2026-12-05T08:02:26.000Z",
+          "stop": "2026-12-05T08:57:26.000Z"
+        },
+        {
+          "title": "Episode 11",
+          "start": "2026-12-05T08:57:26.000Z",
+          "stop": "2026-12-05T09:52:26.000Z"
+        },
+        {
+          "title": "Episode 4",
+          "start": "2026-12-05T09:52:26.000Z",
+          "stop": "2026-12-05T10:47:26.000Z"
+        },
+        {
+          "title": "Episode 5",
+          "start": "2026-12-05T10:47:26.000Z",
+          "stop": "2026-12-05T11:42:26.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATAK3504503A",
+      "number": 7901048,
+      "name": "Pluto TV Science",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAK3504503A_20250107T021840SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATAK3504503A",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Episode 6",
+          "start": "2026-12-05T05:47:49.000Z",
+          "stop": "2026-12-05T06:18:58.000Z"
+        },
+        {
+          "title": "Episode 6",
+          "start": "2026-12-05T06:18:58.000Z",
+          "stop": "2026-12-05T06:50:07.000Z"
+        },
+        {
+          "title": "Chinas Kampf gegen den Sand",
+          "start": "2026-12-05T06:50:07.000Z",
+          "stop": "2026-12-05T07:40:07.000Z"
+        },
+        {
+          "title": "Europas Süden trocknet aus",
+          "start": "2026-12-05T07:40:07.000Z",
+          "stop": "2026-12-05T08:30:07.000Z"
+        },
+        {
+          "title": "Extreme Konstruktionen – Das größte Zelt der Welt",
+          "start": "2026-12-05T08:30:07.000Z",
+          "stop": "2026-12-05T09:18:07.000Z"
+        },
+        {
+          "title": "Megastructures: Elbphilharmonie Hamburg",
+          "start": "2026-12-05T09:18:07.000Z",
+          "stop": "2026-12-05T10:05:07.000Z"
+        },
+        {
+          "title": "The Beast Man  Hawk-Eyes",
+          "start": "2026-12-05T10:05:07.000Z",
+          "stop": "2026-12-05T11:02:07.000Z"
+        },
+        {
+          "title": "Human Cat  Human Bat",
+          "start": "2026-12-05T11:02:07.000Z",
+          "stop": "2026-12-05T11:59:07.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBD2700004VR",
+      "number": 7901049,
+      "name": "Royalworld - Adel & Dynastien",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2700004VR_20250107T022206SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBD2700004VR",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "König Charles III.",
+          "start": "2026-12-05T06:12:38.000Z",
+          "stop": "2026-12-05T07:07:37.000Z"
+        },
+        {
+          "title": "Königin Elizabeth II.",
+          "start": "2026-12-05T07:07:37.000Z",
+          "stop": "2026-12-05T08:06:19.000Z"
+        },
+        {
+          "title": "Philip: Prinz, Ehemann und Vater",
+          "start": "2026-12-05T08:06:19.000Z",
+          "stop": "2026-12-05T09:01:33.000Z"
+        },
+        {
+          "title": "Habsburgs Traum vom Süden",
+          "start": "2026-12-05T09:01:33.000Z",
+          "stop": "2026-12-05T09:55:19.000Z"
+        },
+        {
+          "title": "Habsburgs Stammland",
+          "start": "2026-12-05T09:55:19.000Z",
+          "stop": "2026-12-05T10:45:49.000Z"
+        },
+        {
+          "title": "Die Rettung des Wienerwaldes",
+          "start": "2026-12-05T10:45:49.000Z",
+          "stop": "2026-12-05T11:39:24.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT4400006FA",
+      "number": 7901050,
+      "name": "Schnell ermittelt & Cop stories",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4400006FA_20260421T125329SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT4400006FA",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Schnell Ermittelt",
+          "start": "2026-12-05T06:11:07.000Z",
+          "stop": "2026-12-05T06:55:11.000Z"
+        },
+        {
+          "title": "Schnell Ermittelt",
+          "start": "2026-12-05T06:55:11.000Z",
+          "stop": "2026-12-05T07:40:07.000Z"
+        },
+        {
+          "title": "Schnell Ermittelt",
+          "start": "2026-12-05T07:40:07.000Z",
+          "stop": "2026-12-05T08:24:45.000Z"
+        },
+        {
+          "title": "Schnell Ermittelt",
+          "start": "2026-12-05T08:24:45.000Z",
+          "stop": "2026-12-05T09:08:20.000Z"
+        },
+        {
+          "title": "Schnell Ermittelt",
+          "start": "2026-12-05T09:08:20.000Z",
+          "stop": "2026-12-05T09:53:05.000Z"
+        },
+        {
+          "title": "Schnell Ermittelt",
+          "start": "2026-12-05T09:53:05.000Z",
+          "stop": "2026-12-05T10:37:44.000Z"
+        },
+        {
+          "title": "Schnell Ermittelt",
+          "start": "2026-12-05T10:37:44.000Z",
+          "stop": "2026-12-05T11:21:48.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT1100004SR",
+      "number": 7901051,
+      "name": "Sky News International",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1100004SR_20250624T020443SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT1100004SR",
+      "categories": [
+        "News"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Mornings with Jones and Melbourne",
+          "start": "2026-12-05T06:00:00.000Z",
+          "stop": "2026-12-05T06:30:00.000Z"
+        },
+        {
+          "title": "Mornings with Jones and Melbourne",
+          "start": "2026-12-05T06:30:00.000Z",
+          "stop": "2026-12-05T07:00:00.000Z"
+        },
+        {
+          "title": "Mornings with Jones and Melbourne",
+          "start": "2026-12-05T07:00:00.000Z",
+          "stop": "2026-12-05T07:30:00.000Z"
+        },
+        {
+          "title": "Mornings with Jones and Melbourne",
+          "start": "2026-12-05T07:30:00.000Z",
+          "stop": "2026-12-05T08:00:00.000Z"
+        },
+        {
+          "title": "Mornings with Jones and Melbourne",
+          "start": "2026-12-05T08:00:00.000Z",
+          "stop": "2026-12-05T08:30:00.000Z"
+        },
+        {
+          "title": "Mornings with Jones and Melbourne",
+          "start": "2026-12-05T08:30:00.000Z",
+          "stop": "2026-12-05T09:00:00.000Z"
+        },
+        {
+          "title": "Mornings with Jones and Melbourne",
+          "start": "2026-12-05T09:00:00.000Z",
+          "stop": "2026-12-05T09:30:00.000Z"
+        },
+        {
+          "title": "Mornings with Jones and Melbourne",
+          "start": "2026-12-05T09:30:00.000Z",
+          "stop": "2026-12-05T10:00:00.000Z"
+        },
+        {
+          "title": "Sky News Today with Sam Washington",
+          "start": "2026-12-05T10:00:00.000Z",
+          "stop": "2026-12-05T10:30:00.000Z"
+        },
+        {
+          "title": "Sky News Today with Matt Barbet",
+          "start": "2026-12-05T10:30:00.000Z",
+          "stop": "2026-12-05T11:00:00.000Z"
+        },
+        {
+          "title": "Sky News Today with Sam Washington",
+          "start": "2026-12-05T11:00:00.000Z",
+          "stop": "2026-12-05T11:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATAJ0500445A",
+      "number": 7901052,
+      "name": "SPIEGEL TV",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500445A_20250318T040625SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATAJ0500445A",
+      "categories": [
+        "News"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Tod oder gefangen: Ukrainische Angehörige suchen Antworten",
+          "start": "2026-12-05T06:03:54.000Z",
+          "stop": "2026-12-05T06:32:50.000Z"
+        },
+        {
+          "title": "Wir drehen eine Runde: Hopper",
+          "start": "2026-12-05T06:32:50.000Z",
+          "stop": "2026-12-05T06:43:56.000Z"
+        },
+        {
+          "title": "Automafia und Ermittler: Das Millionengeschäft der Kfz-Diebe",
+          "start": "2026-12-05T06:43:56.000Z",
+          "stop": "2026-12-05T07:00:00.000Z"
+        },
+        {
+          "title": "Im Verhör",
+          "start": "2026-12-05T07:00:00.000Z",
+          "stop": "2026-12-05T08:00:44.000Z"
+        },
+        {
+          "title": "Im Verhör",
+          "start": "2026-12-05T08:00:44.000Z",
+          "stop": "2026-12-05T08:53:59.000Z"
+        },
+        {
+          "title": "Im Verhör",
+          "start": "2026-12-05T08:53:59.000Z",
+          "stop": "2026-12-05T09:50:32.000Z"
+        },
+        {
+          "title": "Pearl Harbor (1): Der Weg in den Krieg",
+          "start": "2026-12-05T09:50:32.000Z",
+          "stop": "2026-12-05T10:34:49.000Z"
+        },
+        {
+          "title": "Pearl Harbor (2): Kampf im Pazifik",
+          "start": "2026-12-05T10:34:49.000Z",
+          "stop": "2026-12-05T11:18:57.000Z"
+        },
+        {
+          "title": "Joachim Gauck im SPIEGEL-Talk: »Dann wäre Merz ein politischer Volltrottel«",
+          "start": "2026-12-05T11:18:57.000Z",
+          "stop": "2026-12-05T13:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT900005FB",
+      "number": 7901053,
+      "name": "Spiegel TV action + crime",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT900005FB_20260407T035737SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT900005FB",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Gefahr im Verzug: Nachtschicht mit der Bundespolizei",
+          "start": "2026-12-05T06:14:43.000Z",
+          "stop": "2026-12-05T06:34:41.000Z"
+        },
+        {
+          "title": "35 Tonnen Kokain: Neues zu den Hintermännern des Rekord-Drogenfundes",
+          "start": "2026-12-05T06:34:41.000Z",
+          "stop": "2026-12-05T06:51:38.000Z"
+        },
+        {
+          "title": "Verurteilt wegen Hochverrates: Die unglaubliche Geschichte des Gymnasiasten Kevin Lick",
+          "start": "2026-12-05T06:51:38.000Z",
+          "stop": "2026-12-05T07:00:00.000Z"
+        },
+        {
+          "title": "Vom Krieg in den Knast: Für Putin den Tod riskiert",
+          "start": "2026-12-05T07:00:00.000Z",
+          "stop": "2026-12-05T07:08:37.000Z"
+        },
+        {
+          "title": "Brutale Entführung: Mit Fäusten und Schreckschusswaffe",
+          "start": "2026-12-05T07:08:37.000Z",
+          "stop": "2026-12-05T07:19:48.000Z"
+        },
+        {
+          "title": "Messie-Wohnungen in Berlin: Was vom Leben übrig bleibt",
+          "start": "2026-12-05T07:19:48.000Z",
+          "stop": "2026-12-05T07:34:34.000Z"
+        },
+        {
+          "title": "Jagd auf Berliner Schleuser: Razzia der Bundespolizei",
+          "start": "2026-12-05T07:34:34.000Z",
+          "stop": "2026-12-05T07:44:52.000Z"
+        },
+        {
+          "title": "Inside Russia: Im Krieg gegen die Ukraine und das eigene Volk",
+          "start": "2026-12-05T07:44:52.000Z",
+          "stop": "2026-12-05T08:21:06.000Z"
+        },
+        {
+          "title": "Tod in Spanien: Deutsche Auswanderer brutal erschlagen",
+          "start": "2026-12-05T08:21:06.000Z",
+          "stop": "2026-12-05T08:37:18.000Z"
+        },
+        {
+          "title": "Urteil im Fall Maja T.: Die »Hammerbande« und ihre Jagd auf Rechte",
+          "start": "2026-12-05T08:37:18.000Z",
+          "stop": "2026-12-05T08:49:52.000Z"
+        },
+        {
+          "title": "Ein Mörder, der keiner ist: Justizskandal im Eiskeller-Fall",
+          "start": "2026-12-05T08:49:52.000Z",
+          "stop": "2026-12-05T09:06:00.000Z"
+        },
+        {
+          "title": "PS-Influencer: Gegen Tempolimit",
+          "start": "2026-12-05T09:06:00.000Z",
+          "stop": "2026-12-05T09:17:11.000Z"
+        },
+        {
+          "title": "Linke gegen Linke: Proteste in Leipzig",
+          "start": "2026-12-05T09:17:11.000Z",
+          "stop": "2026-12-05T09:22:43.000Z"
+        },
+        {
+          "title": "Kriminalität in Berlin: Prozess gegen Luxusuhren-Diebe",
+          "start": "2026-12-05T09:22:43.000Z",
+          "stop": "2026-12-05T09:32:23.000Z"
+        },
+        {
+          "title": "Brennpunkt Ruhrgebiet: Schrotthäuser und Sozialbetrug",
+          "start": "2026-12-05T09:32:23.000Z",
+          "stop": "2026-12-05T10:01:21.000Z"
+        },
+        {
+          "title": "Frontbericht aus der Ukraine: Krieg statt Friedensverhandlung",
+          "start": "2026-12-05T10:01:21.000Z",
+          "stop": "2026-12-05T10:20:34.000Z"
+        },
+        {
+          "title": "Im Verhör",
+          "start": "2026-12-05T10:20:34.000Z",
+          "stop": "2026-12-05T11:13:48.000Z"
+        },
+        {
+          "title": "Im Verhör",
+          "start": "2026-12-05T11:13:48.000Z",
+          "stop": "2026-12-05T12:11:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBA3300009MF",
+      "number": 7901054,
+      "name": "SPIEGEL TV Konflikte",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300009MF_20250107T022441SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBA3300009MF",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Welt im Terror",
+          "start": "2026-12-05T05:39:41.000Z",
+          "stop": "2026-12-05T06:31:04.000Z"
+        },
+        {
+          "title": "Welt im Terror",
+          "start": "2026-12-05T06:31:04.000Z",
+          "stop": "2026-12-05T07:21:23.000Z"
+        },
+        {
+          "title": "Welt im Terror",
+          "start": "2026-12-05T07:21:23.000Z",
+          "stop": "2026-12-05T08:12:16.000Z"
+        },
+        {
+          "title": "Welt im Terror",
+          "start": "2026-12-05T08:12:16.000Z",
+          "stop": "2026-12-05T09:03:32.000Z"
+        },
+        {
+          "title": "Welt im Terror",
+          "start": "2026-12-05T09:03:32.000Z",
+          "stop": "2026-12-05T09:54:51.000Z"
+        },
+        {
+          "title": "Die entschärfte Bombe",
+          "start": "2026-12-05T09:54:51.000Z",
+          "stop": "2026-12-05T10:50:16.000Z"
+        },
+        {
+          "title": "Die entschärfte Bombe",
+          "start": "2026-12-05T10:50:16.000Z",
+          "stop": "2026-12-05T11:46:50.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATAJ0500456A",
+      "number": 7901055,
+      "name": "Tempora",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500456A_20250107T021932SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATAJ0500456A",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Die Geheimwaffen des Dritten Reiches",
+          "start": "2026-12-05T06:07:13.000Z",
+          "stop": "2026-12-05T07:30:19.000Z"
+        },
+        {
+          "title": "Der Amerikanische Bürgerkrieg – Teil 1: Fort Sumter",
+          "start": "2026-12-05T07:30:19.000Z",
+          "stop": "2026-12-05T08:29:33.000Z"
+        },
+        {
+          "title": "Der Amerikanische Bürgerkrieg – Teil 2: Erste Schlachten",
+          "start": "2026-12-05T08:29:33.000Z",
+          "stop": "2026-12-05T09:28:50.000Z"
+        },
+        {
+          "title": "Der Amerikanische Bürgerkrieg",
+          "start": "2026-12-05T09:28:50.000Z",
+          "stop": "2026-12-05T10:27:56.000Z"
+        },
+        {
+          "title": "Adolf Hitler – Frontsoldat im 1. Weltkrieg",
+          "start": "2026-12-05T10:27:56.000Z",
+          "stop": "2026-12-05T11:47:56.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBD2700001KY",
+      "number": 7901056,
+      "name": "Terra Mater WILD",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2700001KY_20250107T022229SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBD2700001KY",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Die Erde",
+          "start": "2026-12-05T05:49:10.000Z",
+          "stop": "2026-12-05T06:47:56.000Z"
+        },
+        {
+          "title": "Die Erde",
+          "start": "2026-12-05T06:47:56.000Z",
+          "stop": "2026-12-05T07:46:27.000Z"
+        },
+        {
+          "title": "Streifzug der Zebras",
+          "start": "2026-12-05T07:46:27.000Z",
+          "stop": "2026-12-05T08:45:58.000Z"
+        },
+        {
+          "title": "Geheimnisvolles Louisiana",
+          "start": "2026-12-05T08:45:58.000Z",
+          "stop": "2026-12-05T09:50:18.000Z"
+        },
+        {
+          "title": "Das Gesetz der Löwen",
+          "start": "2026-12-05T09:50:18.000Z",
+          "stop": "2026-12-05T10:50:11.000Z"
+        },
+        {
+          "title": "Das Gesetz der Löwen",
+          "start": "2026-12-05T10:50:11.000Z",
+          "stop": "2026-12-05T11:48:52.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBC3900001W3",
+      "number": 7901057,
+      "name": "The Wicked Tuna Channel",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBC3900001W3_20250107T022235SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBC3900001W3",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Wicked Tuna – Die Hochsee-Cowboys",
+          "start": "2026-12-05T05:41:46.000Z",
+          "stop": "2026-12-05T06:34:07.000Z"
+        },
+        {
+          "title": "Wicked Tuna – Die Hochsee-Cowboys",
+          "start": "2026-12-05T06:34:07.000Z",
+          "stop": "2026-12-05T07:25:59.000Z"
+        },
+        {
+          "title": "Wicked Tuna – Die Hochsee-Cowboys",
+          "start": "2026-12-05T07:25:59.000Z",
+          "stop": "2026-12-05T08:18:23.000Z"
+        },
+        {
+          "title": "Wicked Tuna – Die Hochsee-Cowboys",
+          "start": "2026-12-05T08:18:23.000Z",
+          "stop": "2026-12-05T09:10:53.000Z"
+        },
+        {
+          "title": "Wicked Tuna – Die Hochsee-Cowboys",
+          "start": "2026-12-05T09:10:53.000Z",
+          "stop": "2026-12-05T10:02:48.000Z"
+        },
+        {
+          "title": "Wicked Tuna – Die Hochsee-Cowboys",
+          "start": "2026-12-05T10:02:48.000Z",
+          "stop": "2026-12-05T10:55:22.000Z"
+        },
+        {
+          "title": "Wicked Tuna – Die Hochsee-Cowboys",
+          "start": "2026-12-05T10:55:22.000Z",
+          "stop": "2026-12-05T11:47:33.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATAJ0500427A",
+      "number": 7901058,
+      "name": "Tierwelt",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500427A_20250513T005114SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATAJ0500427A",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Gut gerüstet",
+          "start": "2026-12-05T05:36:50.000Z",
+          "stop": "2026-12-05T06:28:50.000Z"
+        },
+        {
+          "title": "Wildes Skandinavien (4)",
+          "start": "2026-12-05T06:28:50.000Z",
+          "stop": "2026-12-05T07:13:20.000Z"
+        },
+        {
+          "title": "Wüsten",
+          "start": "2026-12-05T07:13:20.000Z",
+          "stop": "2026-12-05T08:03:20.000Z"
+        },
+        {
+          "title": "Die verrückte Welt der Affen",
+          "start": "2026-12-05T08:03:20.000Z",
+          "stop": "2026-12-05T08:53:20.000Z"
+        },
+        {
+          "title": "Wunder Regenwald",
+          "start": "2026-12-05T08:53:20.000Z",
+          "stop": "2026-12-05T09:43:20.000Z"
+        },
+        {
+          "title": "Unter Gorillas",
+          "start": "2026-12-05T09:43:20.000Z",
+          "stop": "2026-12-05T10:27:52.000Z"
+        },
+        {
+          "title": "Ungarn",
+          "start": "2026-12-05T10:27:52.000Z",
+          "stop": "2026-12-05T11:12:22.000Z"
+        },
+        {
+          "title": "Planet der Pflanzen",
+          "start": "2026-12-05T11:12:22.000Z",
+          "stop": "2026-12-05T12:02:22.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBA33000270C",
+      "number": 7901059,
+      "name": "Top Serien",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA33000270C_20260407T035652SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBA33000270C",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Sonic X",
+          "start": "2026-12-05T05:53:17.000Z",
+          "stop": "2026-12-05T06:20:00.000Z"
+        },
+        {
+          "title": "Sonic X",
+          "start": "2026-12-05T06:20:00.000Z",
+          "stop": "2026-12-05T06:46:43.000Z"
+        },
+        {
+          "title": "Sonic X",
+          "start": "2026-12-05T06:46:43.000Z",
+          "stop": "2026-12-05T07:13:28.000Z"
+        },
+        {
+          "title": "Sonic X",
+          "start": "2026-12-05T07:13:28.000Z",
+          "stop": "2026-12-05T07:40:11.000Z"
+        },
+        {
+          "title": "Sonic X",
+          "start": "2026-12-05T07:40:11.000Z",
+          "stop": "2026-12-05T08:06:45.000Z"
+        },
+        {
+          "title": "Sonic X",
+          "start": "2026-12-05T08:06:45.000Z",
+          "stop": "2026-12-05T08:33:28.000Z"
+        },
+        {
+          "title": "Sonic X",
+          "start": "2026-12-05T08:33:28.000Z",
+          "stop": "2026-12-05T09:00:11.000Z"
+        },
+        {
+          "title": "The Tribe",
+          "start": "2026-12-05T09:00:11.000Z",
+          "stop": "2026-12-05T09:30:35.000Z"
+        },
+        {
+          "title": "The Tribe",
+          "start": "2026-12-05T09:30:35.000Z",
+          "stop": "2026-12-05T10:00:59.000Z"
+        },
+        {
+          "title": "The Tribe",
+          "start": "2026-12-05T10:00:59.000Z",
+          "stop": "2026-12-05T10:31:23.000Z"
+        },
+        {
+          "title": "The Tribe",
+          "start": "2026-12-05T10:31:23.000Z",
+          "stop": "2026-12-05T11:01:47.000Z"
+        },
+        {
+          "title": "The Tribe",
+          "start": "2026-12-05T11:01:47.000Z",
+          "stop": "2026-12-05T11:32:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT300044H2",
+      "number": 7901060,
+      "name": "Vera",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT300044H2_20260929T035756SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT300044H2",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Vera",
+          "start": "2026-12-05T05:28:29.000Z",
+          "stop": "2026-12-05T07:08:40.000Z"
+        },
+        {
+          "title": "Vera",
+          "start": "2026-12-05T07:08:40.000Z",
+          "stop": "2026-12-05T08:38:10.000Z"
+        },
+        {
+          "title": "Vera",
+          "start": "2026-12-05T08:38:10.000Z",
+          "stop": "2026-12-05T10:17:13.000Z"
+        },
+        {
+          "title": "Vera",
+          "start": "2026-12-05T10:17:13.000Z",
+          "stop": "2026-12-05T11:57:35.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT2200004OF",
+      "number": 7901061,
+      "name": "Welt",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2200004OF_20260804T045918SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT2200004OF",
+      "categories": [
+        "News"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Welt",
+          "start": "2026-12-05T06:00:00.000Z",
+          "stop": "2026-12-05T06:20:00.000Z"
+        },
+        {
+          "title": "Welt",
+          "start": "2026-12-05T06:20:00.000Z",
+          "stop": "2026-12-05T06:35:00.000Z"
+        },
+        {
+          "title": "Welt",
+          "start": "2026-12-05T06:35:00.000Z",
+          "stop": "2026-12-05T07:00:00.000Z"
+        },
+        {
+          "title": "Welt",
+          "start": "2026-12-05T07:00:00.000Z",
+          "stop": "2026-12-05T07:20:00.000Z"
+        },
+        {
+          "title": "Welt",
+          "start": "2026-12-05T07:20:00.000Z",
+          "stop": "2026-12-05T07:35:00.000Z"
+        },
+        {
+          "title": "Welt",
+          "start": "2026-12-05T07:35:00.000Z",
+          "stop": "2026-12-05T08:00:00.000Z"
+        },
+        {
+          "title": "WELT Newsroom",
+          "start": "2026-12-05T08:00:00.000Z",
+          "stop": "2026-12-05T08:15:00.000Z"
+        },
+        {
+          "title": "Meine WELT",
+          "start": "2026-12-05T08:15:00.000Z",
+          "stop": "2026-12-05T08:25:00.000Z"
+        },
+        {
+          "title": "WELT Newsroom",
+          "start": "2026-12-05T08:25:00.000Z",
+          "stop": "2026-12-05T08:40:00.000Z"
+        },
+        {
+          "title": "Meine WELT",
+          "start": "2026-12-05T08:40:00.000Z",
+          "stop": "2026-12-05T08:45:00.000Z"
+        },
+        {
+          "title": "ICON TV",
+          "start": "2026-12-05T08:45:00.000Z",
+          "stop": "2026-12-05T09:00:00.000Z"
+        },
+        {
+          "title": "WELT Newsroom",
+          "start": "2026-12-05T09:00:00.000Z",
+          "stop": "2026-12-05T09:30:00.000Z"
+        },
+        {
+          "title": "WELT Newsroom",
+          "start": "2026-12-05T09:30:00.000Z",
+          "stop": "2026-12-05T10:00:00.000Z"
+        },
+        {
+          "title": "WELT Newsroom",
+          "start": "2026-12-05T10:00:00.000Z",
+          "stop": "2026-12-05T10:15:00.000Z"
+        },
+        {
+          "title": "Meine WELT",
+          "start": "2026-12-05T10:15:00.000Z",
+          "stop": "2026-12-05T10:25:00.000Z"
+        },
+        {
+          "title": "WELT Newsroom",
+          "start": "2026-12-05T10:25:00.000Z",
+          "stop": "2026-12-05T10:40:00.000Z"
+        },
+        {
+          "title": "Meine WELT",
+          "start": "2026-12-05T10:40:00.000Z",
+          "stop": "2026-12-05T10:50:00.000Z"
+        },
+        {
+          "title": "ICON TV",
+          "start": "2026-12-05T10:50:00.000Z",
+          "stop": "2026-12-05T11:00:00.000Z"
+        },
+        {
+          "title": "Welt",
+          "start": "2026-12-05T11:00:00.000Z",
+          "stop": "2026-12-05T11:25:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT1000001DC",
+      "number": 7901062,
+      "name": "Wheels & Steel",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1000001DC_20260528T052757SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT1000001DC",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "High Tech in Space",
+          "start": "2026-12-05T05:57:49.000Z",
+          "stop": "2026-12-05T06:28:14.000Z"
+        },
+        {
+          "title": "Menschliches Versagen V",
+          "start": "2026-12-05T06:28:14.000Z",
+          "stop": "2026-12-05T07:27:41.000Z"
+        },
+        {
+          "title": "Menschliches Versagen V",
+          "start": "2026-12-05T07:27:41.000Z",
+          "stop": "2026-12-05T08:30:45.000Z"
+        },
+        {
+          "title": "Menschliches Versagen V",
+          "start": "2026-12-05T08:30:45.000Z",
+          "stop": "2026-12-05T09:32:14.000Z"
+        },
+        {
+          "title": "Knochenjobs II",
+          "start": "2026-12-05T09:32:14.000Z",
+          "stop": "2026-12-05T10:28:23.000Z"
+        },
+        {
+          "title": "Knochenjobs II",
+          "start": "2026-12-05T10:28:23.000Z",
+          "stop": "2026-12-05T11:24:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATBA3300031VR",
+      "number": 7901063,
+      "name": "Wilder Planet",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300031VR_20261124T072138SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATBA3300031VR",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Wildes Indochina",
+          "start": "2026-12-05T06:06:16.000Z",
+          "stop": "2026-12-05T06:55:49.000Z"
+        },
+        {
+          "title": "Wildes Indochina",
+          "start": "2026-12-05T06:55:49.000Z",
+          "stop": "2026-12-05T07:45:17.000Z"
+        },
+        {
+          "title": "Wilde Inseln",
+          "start": "2026-12-05T07:45:17.000Z",
+          "stop": "2026-12-05T08:34:41.000Z"
+        },
+        {
+          "title": "Wilde Inseln",
+          "start": "2026-12-05T08:34:41.000Z",
+          "stop": "2026-12-05T09:22:28.000Z"
+        },
+        {
+          "title": "Diebische Affen",
+          "start": "2026-12-05T09:22:28.000Z",
+          "stop": "2026-12-05T09:50:44.000Z"
+        },
+        {
+          "title": "Diebische Affen",
+          "start": "2026-12-05T09:50:44.000Z",
+          "stop": "2026-12-05T10:19:00.000Z"
+        },
+        {
+          "title": "WILDES ÜBERLEBEN",
+          "start": "2026-12-05T10:19:00.000Z",
+          "stop": "2026-12-05T11:08:39.000Z"
+        },
+        {
+          "title": "Wildes Indochina",
+          "start": "2026-12-05T11:08:39.000Z",
+          "stop": "2026-12-05T11:58:13.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.ATAJ0500431A",
+      "number": 7901064,
+      "name": "just.fishing",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500431A_20260818T045601SQUARE.png",
+      "url": "https://jmp2.uk/stvp-ATAJ0500431A",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Pleiten, Pech und Pannen",
+          "start": "2026-12-05T06:15:15.000Z",
+          "stop": "2026-12-05T06:42:37.000Z"
+        },
+        {
+          "title": "Futter ist Macht",
+          "start": "2026-12-05T06:42:37.000Z",
+          "stop": "2026-12-05T07:38:26.000Z"
+        },
+        {
+          "title": "Big Coast",
+          "start": "2026-12-05T07:38:26.000Z",
+          "stop": "2026-12-05T08:01:08.000Z"
+        },
+        {
+          "title": "Big Coast",
+          "start": "2026-12-05T08:01:08.000Z",
+          "stop": "2026-12-05T08:23:50.000Z"
+        },
+        {
+          "title": "Big Coast",
+          "start": "2026-12-05T08:23:50.000Z",
+          "stop": "2026-12-05T08:46:33.000Z"
+        },
+        {
+          "title": "Big Coast",
+          "start": "2026-12-05T08:46:33.000Z",
+          "stop": "2026-12-05T09:09:15.000Z"
+        },
+        {
+          "title": "Big Coast",
+          "start": "2026-12-05T09:09:15.000Z",
+          "stop": "2026-12-05T09:31:58.000Z"
+        },
+        {
+          "title": "Sommerangeln vom Steg auf Barsch und Hecht",
+          "start": "2026-12-05T09:31:58.000Z",
+          "stop": "2026-12-05T09:47:10.000Z"
+        },
+        {
+          "title": "Topwater Soft- vs. Hardbait",
+          "start": "2026-12-05T09:47:10.000Z",
+          "stop": "2026-12-05T10:29:37.000Z"
+        },
+        {
+          "title": "Topwater Coaching mit Herbert Ziereis",
+          "start": "2026-12-05T10:29:37.000Z",
+          "stop": "2026-12-05T10:43:43.000Z"
+        },
+        {
+          "title": "Topwaterangeln im Juli",
+          "start": "2026-12-05T10:43:43.000Z",
+          "stop": "2026-12-05T11:05:57.000Z"
+        },
+        {
+          "title": "Feeding Frenzy",
+          "start": "2026-12-05T11:05:57.000Z",
+          "stop": "2026-12-05T11:21:37.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Okto.at",
+      "number": 7901065,
+      "name": "Okto",
+      "logo": "https://i.imgur.com/9XfhgbS.png",
+      "url": "https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/live/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ORFKids.at",
+      "number": 7901067,
+      "name": "ORF Kids",
+      "logo": "https://i.imgur.com/Zxuah2b.png",
+      "url": "https://web12.mdn.ors.at/orf/web12/qxa/manifest.mpd",
+      "categories": [
+        "kids"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ORFSportPlus.at",
+      "number": 7901068,
+      "name": "ORF Sport+",
+      "logo": null,
+      "url": "https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Volleyball: Austrian Volley League der Damen",
+          "start": "2026-10-22T09:10:00.000Z",
+          "stop": "2026-10-22T11:10:00.000Z"
+        },
+        {
+          "title": "Volleyball: AVL der Herren",
+          "start": "2026-10-22T11:10:00.000Z",
+          "stop": "2026-10-22T13:10:00.000Z"
+        },
+        {
+          "title": "Ski alpin: Weltcup",
+          "start": "2026-10-22T13:10:00.000Z",
+          "stop": "2026-10-22T15:10:00.000Z"
+        },
+        {
+          "title": "Funsport",
+          "start": "2026-10-22T15:10:00.000Z",
+          "stop": "2026-10-22T15:20:00.000Z"
+        },
+        {
+          "title": "Das Yoga-Magazin",
+          "start": "2026-10-22T15:20:00.000Z",
+          "stop": "2026-10-22T15:50:00.000Z"
+        },
+        {
+          "title": "Handball: Testspiel der Damen",
+          "start": "2026-10-22T15:50:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Sport 20",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        },
+        {
+          "title": "Ohne Grenzen - das Behindertensport-Magazin",
+          "start": "2026-10-22T18:15:00.000Z",
+          "stop": "2026-10-22T18:45:00.000Z"
+        },
+        {
+          "title": "Ski alpin: Weltcup",
+          "start": "2026-10-22T18:45:00.000Z",
+          "stop": "2026-10-22T20:45:00.000Z"
+        },
+        {
+          "title": "Sport",
+          "start": "2026-10-22T20:45:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Eishockey: Österreich ICE",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T23:30:00.000Z"
+        },
+        {
+          "title": "Motorsport: European Le Mans Series",
+          "start": "2026-10-22T23:30:00.000Z",
+          "stop": "2026-10-23T00:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "CanalPlusGolf.at",
+      "number": 7901069,
+      "name": "Canal+ Golf",
+      "logo": "https://www.canalplus.at/media/spthn43t/bild.png",
+      "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448",
+      "categories": [
+        "sports"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "samsungtvplus.AT20000055C",
+      "number": 18101555,
+      "name": "NCIS: New Orleans",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT20000055C_20261102T064331SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT20000055C",
+      "categories": [
+        "Crime"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "NCIS NewOrleans",
+          "start": "2026-12-05T05:43:59.000Z",
+          "stop": "2026-12-05T06:26:23.000Z"
+        },
+        {
+          "title": "NCIS NewOrleans",
+          "start": "2026-12-05T06:26:23.000Z",
+          "stop": "2026-12-05T07:11:36.000Z"
+        },
+        {
+          "title": "NCIS NewOrleans",
+          "start": "2026-12-05T07:11:36.000Z",
+          "stop": "2026-12-05T07:54:26.000Z"
+        },
+        {
+          "title": "NCIS NewOrleans",
+          "start": "2026-12-05T07:54:26.000Z",
+          "stop": "2026-12-05T08:37:06.000Z"
+        },
+        {
+          "title": "NCIS NewOrleans",
+          "start": "2026-12-05T08:37:06.000Z",
+          "stop": "2026-12-05T09:19:23.000Z"
+        },
+        {
+          "title": "NCIS NewOrleans",
+          "start": "2026-12-05T09:19:23.000Z",
+          "stop": "2026-12-05T10:03:22.000Z"
+        },
+        {
+          "title": "NCIS NewOrleans",
+          "start": "2026-12-05T10:03:22.000Z",
+          "stop": "2026-12-05T10:45:46.000Z"
+        },
+        {
+          "title": "NCIS NewOrleans",
+          "start": "2026-12-05T10:45:46.000Z",
+          "stop": "2026-12-05T11:30:59.000Z"
+        }
+      ]
+    },
+    {
+      "id": "samsungtvplus.AT800002IP",
+      "number": 18501249,
+      "name": "Space Live",
+      "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT800002IP_20260901T053029SQUARE.png",
+      "url": "https://jmp2.uk/stvp-AT800002IP",
+      "categories": [
+        "Dokus & Wissen"
+      ],
+      "quality": null,
+      "provider": "samsungtvplus",
+      "epg": [
+        {
+          "title": "Space Live",
+          "start": "2026-12-05T04:00:00.000Z",
+          "stop": "2026-12-05T08:00:00.000Z"
+        },
+        {
+          "title": "Space Live",
+          "start": "2026-12-05T08:00:00.000Z",
+          "stop": "2026-12-05T12:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}
