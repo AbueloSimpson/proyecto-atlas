@@ -1,0 +1,30 @@
+{
+  "code": "SO",
+  "name": "Somalia",
+  "channels": [
+    {
+      "id": "SaabTV.so",
+      "number": 19201000,
+      "name": "Saab TV",
+      "logo": "https://i.imgur.com/JEC1J89.png",
+      "url": "https://cd198.anystream.uk:9092/iqapp/s03btv/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "JubbalandTV.so",
+      "number": 19201001,
+      "name": "Jubbaland TV",
+      "logo": "https://i.imgur.com/SEgEYjV.png",
+      "url": "https://cdn.mediavisionuk.com:9000/jubbaldntv/index.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

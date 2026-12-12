@@ -1,0 +1,32 @@
+{
+  "code": "UZ",
+  "name": "Uzbekistan",
+  "channels": [
+    {
+      "id": "Kinoteatr.uz",
+      "number": 7501011,
+      "name": "Kinoteatr",
+      "logo": "https://i.imgur.com/emH1BgC.png",
+      "url": "http://185.121.1.163:8083/Kinoteatr/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Navo.uz",
+      "number": 7501017,
+      "name": "Navo",
+      "logo": "https://i.imgur.com/7dZ64y9.png",
+      "url": "http://185.121.1.163:8083/Navo/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}
