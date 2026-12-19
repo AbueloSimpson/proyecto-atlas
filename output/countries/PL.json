@@ -1,0 +1,5250 @@
+{
+  "code": "PL",
+  "name": "Poland",
+  "channels": [
+    {
+      "id": "4FunKids.pl",
+      "number": 1301001,
+      "name": "4 Fun Kids",
+      "logo": "https://i.imgur.com/2JO5Y8c.png",
+      "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "576i",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "4FunTV.pl",
+      "number": 1301002,
+      "name": "4 Fun TV",
+      "logo": "https://i.imgur.com/rI1wo2l.png",
+      "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "288p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AmericanCrimeChannel.pl",
+      "number": 1301005,
+      "name": "American Crime Channel",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/5d4ac35c-dd3f-4f56-a272-41ebfe3477a9/american_crime_channel_dark_logo_-_Kam_JeyRDXV2.png",
+      "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883104",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Judgment With Ashleigh Banfield",
+          "start": "2026-10-22T09:08:17.000Z",
+          "stop": "2026-10-22T10:05:01.000Z"
+        },
+        {
+          "title": "Someone They Knew... With Tamron Hall",
+          "start": "2026-10-22T10:05:01.000Z",
+          "stop": "2026-10-22T11:01:44.000Z"
+        },
+        {
+          "title": "Someone They Knew... With Tamron Hall",
+          "start": "2026-10-22T11:01:44.000Z",
+          "stop": "2026-10-22T11:58:27.000Z"
+        },
+        {
+          "title": "Notorious Criminals",
+          "start": "2026-10-22T11:58:27.000Z",
+          "stop": "2026-10-22T12:53:38.000Z"
+        },
+        {
+          "title": "US Bounty Hunters",
+          "start": "2026-10-22T12:53:38.000Z",
+          "stop": "2026-10-22T13:24:02.000Z"
+        },
+        {
+          "title": "US Bounty Hunters",
+          "start": "2026-10-22T13:24:02.000Z",
+          "stop": "2026-10-22T13:50:45.000Z"
+        },
+        {
+          "title": "Accomplice to Murder With Vinnie Politan",
+          "start": "2026-10-22T13:50:45.000Z",
+          "stop": "2026-10-22T14:47:02.000Z"
+        },
+        {
+          "title": "Accomplice to Murder With Vinnie Politan",
+          "start": "2026-10-22T14:47:02.000Z",
+          "stop": "2026-10-22T15:43:06.000Z"
+        },
+        {
+          "title": "72 Hours: True Crime",
+          "start": "2026-10-22T15:43:06.000Z",
+          "stop": "2026-10-22T16:11:44.000Z"
+        },
+        {
+          "title": "72 Hours: True Crime",
+          "start": "2026-10-22T16:11:44.000Z",
+          "stop": "2026-10-22T16:40:22.000Z"
+        },
+        {
+          "title": "72 Hours: True Crime",
+          "start": "2026-10-22T16:40:22.000Z",
+          "stop": "2026-10-22T17:08:59.000Z"
+        },
+        {
+          "title": "72 Hours: True Crime",
+          "start": "2026-10-22T17:08:59.000Z",
+          "stop": "2026-10-22T17:37:37.000Z"
+        },
+        {
+          "title": "OJ25",
+          "start": "2026-10-22T17:37:37.000Z",
+          "stop": "2026-10-22T18:34:15.000Z"
+        },
+        {
+          "title": "OJ25",
+          "start": "2026-10-22T18:34:15.000Z",
+          "stop": "2026-10-22T19:30:54.000Z"
+        },
+        {
+          "title": "Judgment With Ashleigh Banfield",
+          "start": "2026-10-22T19:30:54.000Z",
+          "stop": "2026-10-22T20:27:38.000Z"
+        },
+        {
+          "title": "Judgment With Ashleigh Banfield",
+          "start": "2026-10-22T20:27:38.000Z",
+          "stop": "2026-10-22T21:24:22.000Z"
+        },
+        {
+          "title": "Someone They Knew... With Tamron Hall",
+          "start": "2026-10-22T21:24:22.000Z",
+          "stop": "2026-10-22T22:21:05.000Z"
+        },
+        {
+          "title": "Someone They Knew... With Tamron Hall",
+          "start": "2026-10-22T22:21:05.000Z",
+          "stop": "2026-10-22T23:17:48.000Z"
+        },
+        {
+          "title": "Victim To Verdict With Ted Rowlands",
+          "start": "2026-10-22T23:17:48.000Z",
+          "stop": "2026-10-23T00:12:21.000Z"
+        },
+        {
+          "title": "Notorious Criminals",
+          "start": "2026-10-23T00:12:21.000Z",
+          "stop": "2026-10-23T01:07:32.000Z"
+        },
+        {
+          "title": "US Bounty Hunters",
+          "start": "2026-10-23T01:07:32.000Z",
+          "stop": "2026-10-23T01:37:55.000Z"
+        },
+        {
+          "title": "US Bounty Hunters",
+          "start": "2026-10-23T01:37:55.000Z",
+          "stop": "2026-10-23T02:04:39.000Z"
+        },
+        {
+          "title": "72 Hours: True Crime",
+          "start": "2026-10-23T02:04:39.000Z",
+          "stop": "2026-10-23T02:33:16.000Z"
+        },
+        {
+          "title": "72 Hours: True Crime",
+          "start": "2026-10-23T02:33:16.000Z",
+          "stop": "2026-10-23T03:01:53.000Z"
+        },
+        {
+          "title": "72 Hours: True Crime",
+          "start": "2026-10-23T03:01:53.000Z",
+          "stop": "2026-10-23T03:30:31.000Z"
+        },
+        {
+          "title": "72 Hours: True Crime",
+          "start": "2026-10-23T03:30:31.000Z",
+          "stop": "2026-10-23T03:59:08.000Z"
+        },
+        {
+          "title": "72 Hours: True Crime",
+          "start": "2026-10-23T03:59:08.000Z",
+          "stop": "2026-10-23T04:27:46.000Z"
+        },
+        {
+          "title": "Someone They Knew... With Tamron Hall",
+          "start": "2026-10-23T04:27:46.000Z",
+          "stop": "2026-10-23T05:24:29.000Z"
+        },
+        {
+          "title": "Someone They Knew... With Tamron Hall",
+          "start": "2026-10-23T05:24:29.000Z",
+          "stop": "2026-10-23T06:21:12.000Z"
+        },
+        {
+          "title": "Accomplice to Murder With Vinnie Politan",
+          "start": "2026-10-23T06:21:12.000Z",
+          "stop": "2026-10-23T07:17:29.000Z"
+        },
+        {
+          "title": "Accomplice to Murder With Vinnie Politan",
+          "start": "2026-10-23T07:17:29.000Z",
+          "stop": "2026-10-23T08:13:33.000Z"
+        },
+        {
+          "title": "The Reckoning: Hollywood's Worst Kept Secret",
+          "start": "2026-10-23T08:13:33.000Z",
+          "stop": "2026-10-23T09:50:44.000Z"
+        }
+      ]
+    },
+    {
+      "id": "BialogardzkaTelewizjaKablowa.pl",
+      "number": 1301009,
+      "name": "Bialogardzka Telewizja Kablowa",
+      "logo": "https://btk.bsmbialogard.pl/sites/default/files/inline-images/logo%20header2%282%29.png",
+      "url": "https://bsmbialogard.pl/live/index.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Bigtime.pl",
+      "number": 1301010,
+      "name": "Bigtime",
+      "logo": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/1fe37ff8-c6b7-4123-8c68-653d657b4c5f-width200-quality90.jpeg",
+      "url": "https://103f01c3ff79408e83c9212f8a374ecc.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_BjgtjmeDarmoweFilmy/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "BTB.pl",
+      "number": 1301012,
+      "name": "BTB",
+      "logo": "https://i.imgur.com/U8mcRal.png",
+      "url": "https://emisja.btb.j00r.us/iptv/session/1/live.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "BuzzfeedUnsolved.pl",
+      "number": 1301016,
+      "name": "Buzzfeed Unsolved",
+      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/e16cfcc7-2040-4bd5-8339-16d499f8799e-width200-quality90.png",
+      "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883099",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CarCityAdventures.pl",
+      "number": 1301017,
+      "name": "Car City Adventures",
+      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/bd356b80-79d9-46ff-9674-e69aaf10022f-width200-quality90.jpeg",
+      "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883095",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "DiscoPoloMusic.pl",
+      "number": 1301019,
+      "name": "Disco Polo Music",
+      "logo": "https://i.imgur.com/ZZbuTv7.png",
+      "url": "http://185.227.34.179:8080/disco-polo-music/index.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Lubię disco!",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Hej wesele!",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Strefa nowości",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Disco Gramy",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Strefa nowości",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Tylko hity",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Lubię disco!",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Top 10 - lista przebojów",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Hej wesele!",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Tylko hity",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T19:05:00.000Z"
+        },
+        {
+          "title": "Chłopaki do wzięcia , odc. 183",
+          "start": "2026-10-22T19:05:00.000Z",
+          "stop": "2026-10-22T19:35:00.000Z"
+        },
+        {
+          "title": "Chłopaki do wzięcia , odc. 184",
+          "start": "2026-10-22T19:35:00.000Z",
+          "stop": "2026-10-22T20:05:00.000Z"
+        },
+        {
+          "title": "Chłopaki do wzięcia , odc. 185",
+          "start": "2026-10-22T20:05:00.000Z",
+          "stop": "2026-10-22T20:35:00.000Z"
+        },
+        {
+          "title": "Chłopaki do wzięcia , odc. 186",
+          "start": "2026-10-22T20:35:00.000Z",
+          "stop": "2026-10-22T21:05:00.000Z"
+        },
+        {
+          "title": "Chłopaki do wzięcia , odc. 187",
+          "start": "2026-10-22T21:05:00.000Z",
+          "stop": "2026-10-22T21:35:00.000Z"
+        },
+        {
+          "title": "Chłopaki do wzięcia , odc. 188",
+          "start": "2026-10-22T21:35:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Zdrady , odc. 104",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Zdrady , odc. 105",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "Zdrady , odc. 106",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "Zdrady , odc. 107",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T02:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "DrGMedicalExaminer.pl",
+      "number": 1301020,
+      "name": "Dr G Medical Examiner",
+      "logo": null,
+      "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883008",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Euronews.pl",
+      "number": 1301024,
+      "name": "Euronews",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg",
+      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EWTNPoland.pl",
+      "number": 1301025,
+      "name": "EWTN Poland",
+      "logo": "https://i.imgur.com/VtKYELf.png",
+      "url": "https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Aktualności Ewtn",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Vaticano : Discovering Pope Leo's New Encyclical",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Anioł Pański",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:05:00.000Z"
+        },
+        {
+          "title": "Lectio Divina",
+          "start": "2026-10-22T10:05:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Apologetyka Czyli Obrona Wiary",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Rozmowa Tygodnia Ewtn",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Mężczyzna I Wiara",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Koronka Do Miłosierdzia Bożego Z Sanktuarium Miłosierdzia Bożego Kraków - Łagiewniki",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Matka Angelica",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Życie Warte Przeżycia Abp Fulton Sheen",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Msza Św. Sanktuarium Pasyjno-maryjne W Kalwarii Zebrzydowskiej",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Nieszpory",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Rozmowa Tygodnia Ewtn",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Słowo Ostrzejsze Niż Miecz Ks. Prof. Mariusz Rosik",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Rozmowa Tygodnia Ewtn",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Różaniec O Pokój",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Apel Jasnogórski Z Jasnej Góry",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Drogi Świętego Jakuba",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Po Prostu Katolik Chris Stefanick",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Kompleta Dobra Nowina Na Jutro",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:15:00.000Z"
+        },
+        {
+          "title": "Słowo Ostrzejsze Niż Miecz Ks. Prof. Mariusz Rosik",
+          "start": "2026-10-22T21:15:00.000Z",
+          "stop": "2026-10-22T21:45:00.000Z"
+        },
+        {
+          "title": "Projekt Life Polskie Stowarzyszenie Obrońców Życia Człowieka",
+          "start": "2026-10-22T21:45:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Ewtn Nocą",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "Ewtn Nocą",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "Ewtn Nocą",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T02:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Grjngo.pl",
+      "number": 1301029,
+      "name": "Grjngo",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/22c730ab-2e9f-47dc-b35a-ad8c081fec40-width200-quality90.jpeg",
+      "url": "https://b6c7c7d1020a4588982ca7c2625f85d1.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_GrjngoWesterny/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "HardKnocksFightingChampionship.pl",
+      "number": 1301030,
+      "name": "Hard Knocks Fighting Championship",
+      "logo": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/13b0a6c7-4307-4c8d-9fc4-df2a4f8e8b38-hard-knocks-fighting-1602077398-width200-quality90.jpeg",
+      "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Moconomy.pl",
+      "number": 1301032,
+      "name": "Moconomy",
+      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/9da0ec4d-85ea-45f4-b3f9-ae917d1714f9-width200-quality90.jpeg",
+      "url": "https://3ee905090d464be5a51478fd9c642e93.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Moconomy/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "NewTV.pl",
+      "number": 1301034,
+      "name": "NewTV",
+      "logo": "https://i.imgur.com/fH8rKs3.png",
+      "url": "https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T09:15:00.000Z",
+          "stop": "2026-10-22T09:42:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T09:42:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:20:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T10:20:00.000Z",
+          "stop": "2026-10-22T10:45:00.000Z"
+        },
+        {
+          "title": "Teledyski/bez komentarza",
+          "start": "2026-10-22T10:45:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Powtórka programu",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:15:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T11:15:00.000Z",
+          "stop": "2026-10-22T11:42:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T11:42:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:20:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T12:20:00.000Z",
+          "stop": "2026-10-22T12:45:00.000Z"
+        },
+        {
+          "title": "Teledyski/bez komentarza",
+          "start": "2026-10-22T12:45:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Powtórka programu",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:15:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T13:15:00.000Z",
+          "stop": "2026-10-22T13:42:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T13:42:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:20:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T14:20:00.000Z",
+          "stop": "2026-10-22T14:45:00.000Z"
+        },
+        {
+          "title": "Teledyski/bez komentarza",
+          "start": "2026-10-22T14:45:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Powtórka programu",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:15:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T15:15:00.000Z",
+          "stop": "2026-10-22T15:42:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T15:42:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:20:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T16:20:00.000Z",
+          "stop": "2026-10-22T16:45:00.000Z"
+        },
+        {
+          "title": "Teledyski/bez komentarza",
+          "start": "2026-10-22T16:45:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Powtórka programu",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:15:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T17:15:00.000Z",
+          "stop": "2026-10-22T17:42:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T17:42:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:20:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T18:20:00.000Z",
+          "stop": "2026-10-22T18:45:00.000Z"
+        },
+        {
+          "title": "Teledyski/bez komentarza",
+          "start": "2026-10-22T18:45:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Powtórka programu",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:15:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T19:15:00.000Z",
+          "stop": "2026-10-22T19:42:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T19:42:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:20:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T20:20:00.000Z",
+          "stop": "2026-10-22T20:45:00.000Z"
+        },
+        {
+          "title": "Teledyski/bez komentarza",
+          "start": "2026-10-22T20:45:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Powtórka programu",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:15:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T21:15:00.000Z",
+          "stop": "2026-10-22T21:42:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T21:42:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T22:20:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T22:20:00.000Z",
+          "stop": "2026-10-22T22:45:00.000Z"
+        },
+        {
+          "title": "Teledyski/bez komentarza",
+          "start": "2026-10-22T22:45:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Powtórka programu",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:15:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-22T23:15:00.000Z",
+          "stop": "2026-10-22T23:42:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-22T23:42:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "Raport lubelski",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T00:20:00.000Z"
+        },
+        {
+          "title": "Prognoza pogody",
+          "start": "2026-10-23T00:20:00.000Z",
+          "stop": "2026-10-23T00:45:00.000Z"
+        },
+        {
+          "title": "Teledyski/bez komentarza",
+          "start": "2026-10-23T00:45:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "Powtórka programu",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T02:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Polonia1.pl",
+      "number": 1301037,
+      "name": "Polonia 1",
+      "logo": "https://i.imgur.com/4TVDMGD.png",
+      "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8",
+      "categories": [],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Gorączka w mieście | S01E16",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Gorączka w mieście | S01E21",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Kobra – oddział specjalny | S01E17",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:05:00.000Z"
+        },
+        {
+          "title": "Kobra – oddział specjalny | S01E18",
+          "start": "2026-10-22T12:05:00.000Z",
+          "stop": "2026-10-22T13:05:00.000Z"
+        },
+        {
+          "title": "Klejnot TV",
+          "start": "2026-10-22T13:05:00.000Z",
+          "stop": "2026-10-22T15:05:00.000Z"
+        },
+        {
+          "title": "Francja od kuchni | E01",
+          "start": "2026-10-22T15:05:00.000Z",
+          "stop": "2026-10-22T15:55:00.000Z"
+        },
+        {
+          "title": "Uśmiechnij się 3 | S03E05",
+          "start": "2026-10-22T15:55:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Klejnot TV",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Zagadka tygodnia",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:40:00.000Z"
+        },
+        {
+          "title": "Więzienne dziewczyny – Orange Is the New Black 2 – Właściwa wielkość doniczek | S02E08",
+          "start": "2026-10-22T19:40:00.000Z",
+          "stop": "2026-10-22T20:50:00.000Z"
+        },
+        {
+          "title": "Zagadka tygodnia",
+          "start": "2026-10-22T20:50:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "Kabaretowy szał bis – Kabaret Łowcy.B | E22",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T22:25:00.000Z"
+        },
+        {
+          "title": "Kabaretowy szał – Kabaret Młodych Panów | S05E12",
+          "start": "2026-10-22T22:25:00.000Z",
+          "stop": "2026-10-22T23:15:00.000Z"
+        },
+        {
+          "title": "Kabaretowy szał – Jurki | S03E03",
+          "start": "2026-10-22T23:15:00.000Z",
+          "stop": "2026-10-23T00:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "PolsatJimJam.pl",
+      "number": 1301044,
+      "name": "Polsat JimJam",
+      "logo": "https://i.imgur.com/GjppUlg.png",
+      "url": "http://185.227.34.179:8080/jimjam/index.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Króliczek Bing 2 , odc. 14",
+          "start": "2026-10-22T09:25:00.000Z",
+          "stop": "2026-10-22T09:35:00.000Z"
+        },
+        {
+          "title": "Ciekawski George 13 , odc. 9",
+          "start": "2026-10-22T09:35:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Ciekawski George 13 , odc. 10",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Nawet nie wiesz, jak bardzo Cię kocham , odc. 43",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T10:40:00.000Z"
+        },
+        {
+          "title": "Nawet nie wiesz, jak bardzo Cię kocham , odc. 44",
+          "start": "2026-10-22T10:40:00.000Z",
+          "stop": "2026-10-22T10:55:00.000Z"
+        },
+        {
+          "title": "Basia i Bartek 5 , odc. 8",
+          "start": "2026-10-22T10:55:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Basia i Bartek 5 , odc. 9",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:05:00.000Z"
+        },
+        {
+          "title": "Basia i Bartek 5 , odc. 10",
+          "start": "2026-10-22T11:05:00.000Z",
+          "stop": "2026-10-22T11:20:00.000Z"
+        },
+        {
+          "title": "Króliczek Bing 4 , odc. 15",
+          "start": "2026-10-22T11:20:00.000Z",
+          "stop": "2026-10-22T11:25:00.000Z"
+        },
+        {
+          "title": "Króliczek Bing 4 , odc. 16",
+          "start": "2026-10-22T11:25:00.000Z",
+          "stop": "2026-10-22T11:35:00.000Z"
+        },
+        {
+          "title": "Króliczek Bing 4 , odc. 17",
+          "start": "2026-10-22T11:35:00.000Z",
+          "stop": "2026-10-22T11:45:00.000Z"
+        },
+        {
+          "title": "Króliczek Bing 4 , odc. 18",
+          "start": "2026-10-22T11:45:00.000Z",
+          "stop": "2026-10-22T11:55:00.000Z"
+        },
+        {
+          "title": "Miffy i jej przyjaciele , odc. 13",
+          "start": "2026-10-22T11:55:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Miffy i jej przyjaciele , odc. 14",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:15:00.000Z"
+        },
+        {
+          "title": "Szczenięce lata Clifforda 2 , odc. 8",
+          "start": "2026-10-22T12:15:00.000Z",
+          "stop": "2026-10-22T12:45:00.000Z"
+        },
+        {
+          "title": "Franklin i przyjaciele 2 , odc. 9",
+          "start": "2026-10-22T12:45:00.000Z",
+          "stop": "2026-10-22T13:05:00.000Z"
+        },
+        {
+          "title": "Ciekawski George , odc. 24",
+          "start": "2026-10-22T13:05:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Ciekawski George , odc. 25",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T13:55:00.000Z"
+        },
+        {
+          "title": "Króliczek Bing 3 , odc. 24",
+          "start": "2026-10-22T13:55:00.000Z",
+          "stop": "2026-10-22T14:05:00.000Z"
+        },
+        {
+          "title": "Króliczek Bing 3 , odc. 25",
+          "start": "2026-10-22T14:05:00.000Z",
+          "stop": "2026-10-22T14:15:00.000Z"
+        },
+        {
+          "title": "Króliczek Bing 3 , odc. 26",
+          "start": "2026-10-22T14:15:00.000Z",
+          "stop": "2026-10-22T14:25:00.000Z"
+        },
+        {
+          "title": "Vida i zwierzaki 2 , odc. 35",
+          "start": "2026-10-22T14:25:00.000Z",
+          "stop": "2026-10-22T14:40:00.000Z"
+        },
+        {
+          "title": "Vida i zwierzaki 2 , odc. 36",
+          "start": "2026-10-22T14:40:00.000Z",
+          "stop": "2026-10-22T14:55:00.000Z"
+        },
+        {
+          "title": "Basia i Bartek 2 , odc. 1",
+          "start": "2026-10-22T14:55:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Basia i Bartek 2 , odc. 2",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:05:00.000Z"
+        },
+        {
+          "title": "Basia i Bartek 2 , odc. 3",
+          "start": "2026-10-22T15:05:00.000Z",
+          "stop": "2026-10-22T15:20:00.000Z"
+        },
+        {
+          "title": "Charley kocha przyrodę , odc. 1",
+          "start": "2026-10-22T15:20:00.000Z",
+          "stop": "2026-10-22T15:25:00.000Z"
+        },
+        {
+          "title": "Charley kocha przyrodę , odc. 2",
+          "start": "2026-10-22T15:25:00.000Z",
+          "stop": "2026-10-22T15:40:00.000Z"
+        },
+        {
+          "title": "Trojaczki , odc. 41",
+          "start": "2026-10-22T15:40:00.000Z",
+          "stop": "2026-10-22T15:45:00.000Z"
+        },
+        {
+          "title": "Trojaczki , odc. 42",
+          "start": "2026-10-22T15:45:00.000Z",
+          "stop": "2026-10-22T15:55:00.000Z"
+        },
+        {
+          "title": "Woolly i Pip , odc. 37",
+          "start": "2026-10-22T15:55:00.000Z",
+          "stop": "2026-10-22T16:05:00.000Z"
+        },
+        {
+          "title": "Zapytaj Vidę , odc. 7",
+          "start": "2026-10-22T16:05:00.000Z",
+          "stop": "2026-10-22T16:15:00.000Z"
+        },
+        {
+          "title": "Klub małej Kasztanki 3 , odc. 13",
+          "start": "2026-10-22T16:15:00.000Z",
+          "stop": "2026-10-22T16:20:00.000Z"
+        },
+        {
+          "title": "Kadeci z Badanamu , odc. 29",
+          "start": "2026-10-22T16:20:00.000Z",
+          "stop": "2026-10-22T16:25:00.000Z"
+        },
+        {
+          "title": "Kadeci z Badanamu , odc. 31",
+          "start": "2026-10-22T16:25:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Lego Duplo Nursery Rhymes",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T16:35:00.000Z"
+        },
+        {
+          "title": "Lego Duplo Nursery Rhymes",
+          "start": "2026-10-22T16:35:00.000Z",
+          "stop": "2026-10-22T16:40:00.000Z"
+        },
+        {
+          "title": "Małpka wie - nauczy cię , odc. 23",
+          "start": "2026-10-22T16:40:00.000Z",
+          "stop": "2026-10-22T16:45:00.000Z"
+        },
+        {
+          "title": "Szymon , odc. 26",
+          "start": "2026-10-22T16:45:00.000Z",
+          "stop": "2026-10-22T16:50:00.000Z"
+        },
+        {
+          "title": "Szymon , odc. 27",
+          "start": "2026-10-22T16:50:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Miffy i jej przyjaciele , odc. 7",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:05:00.000Z"
+        },
+        {
+          "title": "Miffy i jej przyjaciele , odc. 8",
+          "start": "2026-10-22T17:05:00.000Z",
+          "stop": "2026-10-22T17:20:00.000Z"
+        },
+        {
+          "title": "Ciekawski George 3 , odc. 9",
+          "start": "2026-10-22T17:20:00.000Z",
+          "stop": "2026-10-22T17:40:00.000Z"
+        },
+        {
+          "title": "Ciekawski George 3 , odc. 10",
+          "start": "2026-10-22T17:40:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        },
+        {
+          "title": "Clifford - wielki czerwony pies , odc. 14",
+          "start": "2026-10-22T18:15:00.000Z",
+          "stop": "2026-10-22T18:45:00.000Z"
+        },
+        {
+          "title": "Szczenięce lata Clifforda 2 , odc. 9",
+          "start": "2026-10-22T18:45:00.000Z",
+          "stop": "2026-10-22T19:15:00.000Z"
+        },
+        {
+          "title": "Króliczek Bing , odc. 26",
+          "start": "2026-10-22T19:15:00.000Z",
+          "stop": "2026-10-22T19:25:00.000Z"
+        },
+        {
+          "title": "Króliczek Bing 2 , odc. 1",
+          "start": "2026-10-22T19:25:00.000Z",
+          "stop": "2026-10-22T19:35:00.000Z"
+        },
+        {
+          "title": "Króliczek Bing 2 , odc. 2",
+          "start": "2026-10-22T19:35:00.000Z",
+          "stop": "2026-10-22T19:40:00.000Z"
+        },
+        {
+          "title": "Króliczek Bing 2 , odc. 3",
+          "start": "2026-10-22T19:40:00.000Z",
+          "stop": "2026-10-22T19:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Puls2.pl",
+      "number": 1301058,
+      "name": "Puls 2",
+      "logo": "https://i.imgur.com/EOnzPiZ.png",
+      "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RadiowaCzworka.pl",
+      "number": 1301060,
+      "name": "Radiowa Czworka",
+      "logo": "https://i.imgur.com/VAtxF7k.png",
+      "url": "https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RedCarpetTVInternational.pl",
+      "number": 1301061,
+      "name": "Red Carpet TV International",
+      "logo": "https://i.imgur.com/xf7UXCA.png",
+      "url": "https://fast-rakuten.okast.tv/fa2e8c4385712f9a9076eaf728c751de/channels/1a6ecfaa-40c6-41b8-8634-595c424f856e/21f67fd1-4d21-43ba-8ad8-3afac9982c25/master.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Royalworld.pl",
+      "number": 1301063,
+      "name": "Royalworld",
+      "logo": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/39438460-99ba-412e-ac19-9342249384af-width200-quality90.jpeg",
+      "url": "https://ac76260b1102416c93f3d20958bfeb4b.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Royalworld/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SferaTV.pl",
+      "number": 1301064,
+      "name": "Sfera TV",
+      "logo": "https://i.imgur.com/aK7xfKi.png",
+      "url": "https://stream.sferatv.pl/sferatvlive/live.m3u8",
+      "categories": [],
+      "quality": "480p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TelewizjaBiznesowa.pl",
+      "number": 1301074,
+      "name": "Telewizja Biznesowa",
+      "logo": "https://i.imgur.com/XC7i7ZL.png",
+      "url": "https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8",
+      "categories": [
+        "business"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TelewizjaiTTV.pl",
+      "number": 1301075,
+      "name": "Telewizja iTTV",
+      "logo": "https://www.ittv.pl/media/images/ittv-logo.png",
+      "url": "https://5d84fe297ee2b.streamlock.net/sercanie/scj_florek.stream_aac/playlist.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TelewizjaJaslo.pl",
+      "number": 1301076,
+      "name": "Telewizja Jaslo",
+      "logo": "https://i.imgur.com/nV2jQQP.png",
+      "url": "https://cdn01.aztv.pl/live_tvjaslo/live_tvjaslo.stream/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TelewizjaLuban.pl",
+      "number": 1301077,
+      "name": "Telewizja Luban",
+      "logo": "https://i.imgur.com/t2BGp0G.jpeg",
+      "url": "http://stream.herissons.cloud/hls/tvluban.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TelewizjaRegionalnaZary.pl",
+      "number": 1301078,
+      "name": "Telewizja Regionalna Zary",
+      "logo": "https://i.imgur.com/FB9H8DO.png",
+      "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TNAWrestlingChannel.pl",
+      "number": 1301082,
+      "name": "TNA Wrestling Channel",
+      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/11e7c52e-a7fd-48f3-b4c4-9f25dd37c36b-width200-quality90.jpeg",
+      "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "TNA iMPACT!",
+          "start": "2026-10-22T09:01:00.000Z",
+          "stop": "2026-10-22T11:01:00.000Z"
+        },
+        {
+          "title": "TNA iMPACT!",
+          "start": "2026-10-22T11:01:00.000Z",
+          "stop": "2026-10-22T13:03:00.000Z"
+        },
+        {
+          "title": "TNA iMPACT!",
+          "start": "2026-10-22T13:03:00.000Z",
+          "stop": "2026-10-22T14:59:00.000Z"
+        },
+        {
+          "title": "TNA Wrestling's Greatest Matches",
+          "start": "2026-10-22T14:59:00.000Z",
+          "stop": "2026-10-22T17:03:00.000Z"
+        },
+        {
+          "title": "TNA Victory Road",
+          "start": "2026-10-22T17:03:00.000Z",
+          "stop": "2026-10-22T21:03:00.000Z"
+        },
+        {
+          "title": "TNA iMPACT!",
+          "start": "2026-10-22T21:03:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "TNA Wrestling's Greatest Matches",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-23T01:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TOPBarca.pl",
+      "number": 1301083,
+      "name": "TOP Barca",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg",
+      "url": "https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "El 9",
+          "start": "2026-10-22T08:55:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "LaLiga",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:03:00.000Z"
+        },
+        {
+          "title": "UEFA Youth League",
+          "start": "2026-10-22T10:03:00.000Z",
+          "stop": "2026-10-22T11:50:00.000Z"
+        },
+        {
+          "title": "LaLiga",
+          "start": "2026-10-22T11:50:00.000Z",
+          "stop": "2026-10-22T12:23:00.000Z"
+        },
+        {
+          "title": "Goles",
+          "start": "2026-10-22T12:23:00.000Z",
+          "stop": "2026-10-22T14:11:00.000Z"
+        },
+        {
+          "title": "Goles",
+          "start": "2026-10-22T14:11:00.000Z",
+          "stop": "2026-10-22T14:58:00.000Z"
+        },
+        {
+          "title": "Todos los goles",
+          "start": "2026-10-22T14:58:00.000Z",
+          "stop": "2026-10-22T15:53:00.000Z"
+        },
+        {
+          "title": "HIGHLIGHTS | PSG - FC Barcelona | Champions 2026/2027",
+          "start": "2026-10-22T15:53:00.000Z",
+          "stop": "2026-10-22T16:25:00.000Z"
+        },
+        {
+          "title": "Todos los goles",
+          "start": "2026-10-22T16:25:00.000Z",
+          "stop": "2026-10-22T17:45:00.000Z"
+        },
+        {
+          "title": "LaLiga",
+          "start": "2026-10-22T17:45:00.000Z",
+          "stop": "2026-10-22T19:35:00.000Z"
+        },
+        {
+          "title": "HIGHLIGHTS | Betis - FC Barcelona | La Liga 2026/2027",
+          "start": "2026-10-22T19:35:00.000Z",
+          "stop": "2026-10-22T20:07:00.000Z"
+        },
+        {
+          "title": "Todos los goles",
+          "start": "2026-10-22T20:07:00.000Z",
+          "stop": "2026-10-22T20:56:00.000Z"
+        },
+        {
+          "title": "HIGHLIGHTS | PSG - FC Barcelona | UYL 2026/2027",
+          "start": "2026-10-22T20:56:00.000Z",
+          "stop": "2026-10-22T21:27:00.000Z"
+        },
+        {
+          "title": "Todos los goles",
+          "start": "2026-10-22T21:27:00.000Z",
+          "stop": "2026-10-22T22:24:00.000Z"
+        },
+        {
+          "title": "LaLiga",
+          "start": "2026-10-22T22:24:00.000Z",
+          "stop": "2026-10-23T00:15:00.000Z"
+        },
+        {
+          "title": "HIGHLIGHTS | PSG - FC Barcelona | Champions 2026/2027",
+          "start": "2026-10-23T00:15:00.000Z",
+          "stop": "2026-10-23T00:46:00.000Z"
+        },
+        {
+          "title": "Todos los goles",
+          "start": "2026-10-23T00:46:00.000Z",
+          "stop": "2026-10-23T01:12:00.000Z"
+        },
+        {
+          "title": "Orígenes",
+          "start": "2026-10-23T01:12:00.000Z",
+          "stop": "2026-10-23T01:55:00.000Z"
+        },
+        {
+          "title": "LaLiga",
+          "start": "2026-10-23T01:55:00.000Z",
+          "stop": "2026-10-23T03:46:00.000Z"
+        },
+        {
+          "title": "LaLiga",
+          "start": "2026-10-23T03:46:00.000Z",
+          "stop": "2026-10-23T04:57:00.000Z"
+        },
+        {
+          "title": "HIGHLIGHTS | PSG - FC Barcelona | Champions 2026/2027",
+          "start": "2026-10-23T04:57:00.000Z",
+          "stop": "2026-10-23T05:29:00.000Z"
+        },
+        {
+          "title": "Todos los goles",
+          "start": "2026-10-23T05:29:00.000Z",
+          "stop": "2026-10-23T06:21:00.000Z"
+        },
+        {
+          "title": "LaLiga",
+          "start": "2026-10-23T06:21:00.000Z",
+          "stop": "2026-10-23T08:02:00.000Z"
+        },
+        {
+          "title": "LaLiga",
+          "start": "2026-10-23T06:21:00.000Z",
+          "stop": "2026-10-23T08:02:00.000Z"
+        },
+        {
+          "title": "Todos los goles",
+          "start": "2026-10-23T08:02:00.000Z",
+          "stop": "2026-10-23T08:52:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVASTA.pl",
+      "number": 1301087,
+      "name": "TV ASTA",
+      "logo": "https://i.imgur.com/5g7lq9N.png",
+      "url": "https://5cce8c6f0e84c.streamlock.net/LiveCast/smil:PlayStream9.smil/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Własnymi ścieżkami",
+          "start": "2026-10-22T09:20:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Rozkład Jazdy",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T09:35:00.000Z"
+        },
+        {
+          "title": "Tajemnice historii : Cudowna broń Hitlera",
+          "start": "2026-10-22T09:35:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Informacje",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:15:00.000Z"
+        },
+        {
+          "title": "Rozmowa dnia",
+          "start": "2026-10-22T10:15:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Flesz złotowski",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T10:45:00.000Z"
+        },
+        {
+          "title": "Dobra Natura Krajenki",
+          "start": "2026-10-22T10:45:00.000Z",
+          "stop": "2026-10-22T10:50:00.000Z"
+        },
+        {
+          "title": "Kuźnik - rezerwat przyrody",
+          "start": "2026-10-22T10:50:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Prosto z mostu",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Informacje",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T11:45:00.000Z"
+        },
+        {
+          "title": "Rozmowa dnia",
+          "start": "2026-10-22T11:45:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Magazyn Motowizja",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:15:00.000Z"
+        },
+        {
+          "title": "Po drugiej stronie siatki",
+          "start": "2026-10-22T12:15:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Rozkład Jazdy",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T12:35:00.000Z"
+        },
+        {
+          "title": "Tajemnice historii : Cudowna broń Hitlera",
+          "start": "2026-10-22T12:35:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Karnet Kulturalny",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Projekt mieszkanie",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Praktycznie o nieruchomościach",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Nadleśnictwo Okonek. Z natury różnorodne",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:20:00.000Z"
+        },
+        {
+          "title": "Własnymi ścieżkami",
+          "start": "2026-10-22T15:20:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Justyna poleca",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T15:45:00.000Z"
+        },
+        {
+          "title": "Razem dla Złotowa",
+          "start": "2026-10-22T15:45:00.000Z",
+          "stop": "2026-10-22T15:50:00.000Z"
+        },
+        {
+          "title": "Dobra Natura Krajenki",
+          "start": "2026-10-22T15:50:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Informacje - Premiera",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:15:00.000Z"
+        },
+        {
+          "title": "Rozmowa dnia - Premiera",
+          "start": "2026-10-22T16:15:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Flesz pilski - Premiera",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T16:45:00.000Z"
+        },
+        {
+          "title": "Szydłowska TV",
+          "start": "2026-10-22T16:45:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Debata polityczna",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Informacje",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T17:45:00.000Z"
+        },
+        {
+          "title": "Rozmowa dnia",
+          "start": "2026-10-22T17:45:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Nasza historia, nasza kultura - Premiera",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Wielkopolska na Weekend - Premiera",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Informacje",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:15:00.000Z"
+        },
+        {
+          "title": "Rozmowa dnia",
+          "start": "2026-10-22T19:15:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Flesz pilski",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "Justyna poleca",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Debata polityczna",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "Informacje",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T20:45:00.000Z"
+        },
+        {
+          "title": "Rozmowa dnia",
+          "start": "2026-10-22T20:45:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Nasza historia, nasza kultura",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "Wielkopolska na Weekend",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Informacje",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T22:15:00.000Z"
+        },
+        {
+          "title": "Rozmowa dnia",
+          "start": "2026-10-22T22:15:00.000Z",
+          "stop": "2026-10-22T22:30:00.000Z"
+        },
+        {
+          "title": "Flesz pilski",
+          "start": "2026-10-22T22:30:00.000Z",
+          "stop": "2026-10-22T22:45:00.000Z"
+        },
+        {
+          "title": "Justyna poleca",
+          "start": "2026-10-22T22:45:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Debata polityczna",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:30:00.000Z"
+        },
+        {
+          "title": "Informacje",
+          "start": "2026-10-22T23:30:00.000Z",
+          "stop": "2026-10-22T23:45:00.000Z"
+        },
+        {
+          "title": "Rozmowa dnia",
+          "start": "2026-10-22T23:45:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "Nasza historia, nasza kultura",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T00:30:00.000Z"
+        },
+        {
+          "title": "Wielkopolska na Weekend",
+          "start": "2026-10-23T00:30:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVKStella.pl",
+      "number": 1301088,
+      "name": "TVK Stella",
+      "logo": "https://www.tvkstella.pl/img/poster.png",
+      "url": "https://stream.tvkstella.pl/stella/stella.m3u8",
+      "categories": [
+        "general",
+        "news"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVKujawy.pl",
+      "number": 1301089,
+      "name": "TV Kujawy",
+      "logo": "https://i.imgur.com/dGP7cIW.png",
+      "url": "http://stream.tvkujawy.pl:8080/live/broadcast.m3u8",
+      "categories": [],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVP1.pl",
+      "number": 1301090,
+      "name": "TVP1",
+      "logo": "https://i.imgur.com/ewpSjBs.png",
+      "url": "http://91.226.96.110:5555/tvp1/index.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVPInfo.pl",
+      "number": 1301097,
+      "name": "TVP Info",
+      "logo": "https://i.imgur.com/qXrrNxv.png",
+      "url": "https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8",
+      "categories": [],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Pogoda Info",
+          "start": "2026-10-22T09:27:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Serwis Info Dzień",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T09:55:00.000Z"
+        },
+        {
+          "title": "Za pięć dwunasta",
+          "start": "2026-10-22T09:55:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Serwis Info Dzień",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:27:00.000Z"
+        },
+        {
+          "title": "Pogoda Info",
+          "start": "2026-10-22T11:27:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Serwis Info Dzień",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Serwis Info Dzień",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:25:00.000Z"
+        },
+        {
+          "title": "Pogoda Info",
+          "start": "2026-10-22T12:25:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Program informacyjny 14.30",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T12:50:00.000Z"
+        },
+        {
+          "title": "Serwis Info Dzień",
+          "start": "2026-10-22T12:50:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Serwis Info Dzień",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:27:00.000Z"
+        },
+        {
+          "title": "Pogoda Info",
+          "start": "2026-10-22T13:27:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Serwis Info Dzień",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T13:45:00.000Z"
+        },
+        {
+          "title": "Panorama",
+          "start": "2026-10-22T13:45:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Dzień w godzinę",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:55:00.000Z"
+        },
+        {
+          "title": "Sprawdzam to extra",
+          "start": "2026-10-22T14:55:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Teleexpress",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:15:00.000Z"
+        },
+        {
+          "title": "Teleexpress Extra",
+          "start": "2026-10-22T15:15:00.000Z",
+          "stop": "2026-10-22T15:35:00.000Z"
+        },
+        {
+          "title": "Panorama",
+          "start": "2026-10-22T15:35:00.000Z",
+          "stop": "2026-10-22T15:42:00.000Z"
+        },
+        {
+          "title": "Wykrywacz kłamstw",
+          "start": "2026-10-22T15:42:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Panorama",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Kontrapunkt",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:25:00.000Z"
+        },
+        {
+          "title": "Sprawdzam to extra",
+          "start": "2026-10-22T17:25:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Program informacyjny 19.30",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T17:58:00.000Z"
+        },
+        {
+          "title": "Pytanie dnia",
+          "start": "2026-10-22T17:58:00.000Z",
+          "stop": "2026-10-22T18:18:00.000Z"
+        },
+        {
+          "title": "Niebezpieczne związki",
+          "start": "2026-10-22T18:18:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Kwiatki polskie",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "Panorama",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T20:10:00.000Z"
+        },
+        {
+          "title": "Oko na świat",
+          "start": "2026-10-22T20:10:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "Program informacyjny 19.30",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T20:45:00.000Z"
+        },
+        {
+          "title": "112. Magazyn kryminalny",
+          "start": "2026-10-22T20:45:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Wydarzy się jutro",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:15:00.000Z"
+        },
+        {
+          "title": "Rewers – ciekawostki dnia",
+          "start": "2026-10-22T21:15:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "Wydarzy się w pogodzie",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T21:45:00.000Z"
+        },
+        {
+          "title": "Panorama dnia",
+          "start": "2026-10-22T21:45:00.000Z",
+          "stop": "2026-10-22T22:03:00.000Z"
+        },
+        {
+          "title": "Niebezpieczne związki",
+          "start": "2026-10-22T22:03:00.000Z",
+          "stop": "2026-10-22T22:51:00.000Z"
+        },
+        {
+          "title": "Pogoda Info",
+          "start": "2026-10-22T22:51:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Program informacyjny 19.30",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:28:00.000Z"
+        },
+        {
+          "title": "Pytanie dnia",
+          "start": "2026-10-22T23:28:00.000Z",
+          "stop": "2026-10-22T23:55:00.000Z"
+        },
+        {
+          "title": "112. Magazyn kryminalny",
+          "start": "2026-10-22T23:55:00.000Z",
+          "stop": "2026-10-23T00:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVPPolonia.pl",
+      "number": 1301101,
+      "name": "TVP Polonia",
+      "logo": null,
+      "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playlist.m3u8",
+      "categories": [],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Pytanie na śniadanie",
+          "start": "2026-10-22T05:55:00.000Z",
+          "stop": "2026-10-22T09:35:00.000Z"
+        },
+        {
+          "title": "Stacja innowacja",
+          "start": "2026-10-22T09:35:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Serwis Info",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:10:00.000Z"
+        },
+        {
+          "title": "Nad rozlewiskiem… | E8/13",
+          "start": "2026-10-22T10:10:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Nad rozlewiskiem… | E9/13",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:50:00.000Z"
+        },
+        {
+          "title": "Siostry od Aniołów w sercu Afryki",
+          "start": "2026-10-22T11:50:00.000Z",
+          "stop": "2026-10-22T12:45:00.000Z"
+        },
+        {
+          "title": "Słowo daję! – Hejt",
+          "start": "2026-10-22T12:45:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Serwis Info",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:10:00.000Z"
+        },
+        {
+          "title": "Zakochaj się w Polsce – Radomsko | E252",
+          "start": "2026-10-22T13:10:00.000Z",
+          "stop": "2026-10-22T13:35:00.000Z"
+        },
+        {
+          "title": "Słownik polsko@polski | E698",
+          "start": "2026-10-22T13:35:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Tamte lata, tamte dni – Sława Przybylska",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Barwy szczęścia | E3399",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Teleexpress",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:20:00.000Z"
+        },
+        {
+          "title": "Gra słów. Krzyżówka | E1164",
+          "start": "2026-10-22T15:20:00.000Z",
+          "stop": "2026-10-22T15:50:00.000Z"
+        },
+        {
+          "title": "Teleexpress Extra",
+          "start": "2026-10-22T15:50:00.000Z",
+          "stop": "2026-10-22T16:15:00.000Z"
+        },
+        {
+          "title": "Tańcząca ze światem – Tunezja – Sidi Bou Said | S01E8/10",
+          "start": "2026-10-22T16:15:00.000Z",
+          "stop": "2026-10-22T16:45:00.000Z"
+        },
+        {
+          "title": "Panorama",
+          "start": "2026-10-22T16:45:00.000Z",
+          "stop": "2026-10-22T17:20:00.000Z"
+        },
+        {
+          "title": "Niezwykłe miejsca – Nieborów – pracownia porcelany",
+          "start": "2026-10-22T17:20:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Program informacyjny 19.30",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T17:55:00.000Z"
+        },
+        {
+          "title": "Pytanie dnia",
+          "start": "2026-10-22T17:55:00.000Z",
+          "stop": "2026-10-22T18:10:00.000Z"
+        },
+        {
+          "title": "Sport",
+          "start": "2026-10-22T18:10:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        },
+        {
+          "title": "Pogoda",
+          "start": "2026-10-22T18:15:00.000Z",
+          "stop": "2026-10-22T18:25:00.000Z"
+        },
+        {
+          "title": "Ranczo 4 – Śluby i rozstania | S04E42",
+          "start": "2026-10-22T18:25:00.000Z",
+          "stop": "2026-10-22T19:20:00.000Z"
+        },
+        {
+          "title": "Polonia 24 Tygodnik",
+          "start": "2026-10-22T19:20:00.000Z",
+          "stop": "2026-10-22T20:25:00.000Z"
+        },
+        {
+          "title": "Ekstradycja 2 | S02E6/9",
+          "start": "2026-10-22T20:25:00.000Z",
+          "stop": "2026-10-22T21:20:00.000Z"
+        },
+        {
+          "title": "Panorama",
+          "start": "2026-10-22T21:20:00.000Z",
+          "stop": "2026-10-22T21:50:00.000Z"
+        },
+        {
+          "title": "Jerzy Popiełuszko. Posłaniec prawdy",
+          "start": "2026-10-22T21:50:00.000Z",
+          "stop": "2026-10-22T23:20:00.000Z"
+        },
+        {
+          "title": "Polacy światu – Maria Skłodowska-Curie",
+          "start": "2026-10-22T23:20:00.000Z",
+          "stop": "2026-10-22T23:30:00.000Z"
+        },
+        {
+          "title": "Program informacyjny 19.30",
+          "start": "2026-10-22T23:30:00.000Z",
+          "stop": "2026-10-22T23:55:00.000Z"
+        },
+        {
+          "title": "Pytanie dnia",
+          "start": "2026-10-22T23:55:00.000Z",
+          "stop": "2026-10-23T00:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVPRozrywka.pl",
+      "number": 1301102,
+      "name": "TVP Rozrywka",
+      "logo": "https://i.imgur.com/05Vx5px.png",
+      "url": "http://185.227.34.179:8080/tvp-rozrywka/index.m3u8",
+      "categories": [],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Postaw na milion | E152",
+          "start": "2026-10-22T08:45:00.000Z",
+          "stop": "2026-10-22T09:40:00.000Z"
+        },
+        {
+          "title": "Postaw na milion | E153",
+          "start": "2026-10-22T09:40:00.000Z",
+          "stop": "2026-10-22T10:40:00.000Z"
+        },
+        {
+          "title": "Familiada | E3095",
+          "start": "2026-10-22T10:40:00.000Z",
+          "stop": "2026-10-22T11:15:00.000Z"
+        },
+        {
+          "title": "Czarne chmury – Zaręczyny | E9/10",
+          "start": "2026-10-22T11:15:00.000Z",
+          "stop": "2026-10-22T12:15:00.000Z"
+        },
+        {
+          "title": "Pan Mama – Regulamin | E25",
+          "start": "2026-10-22T12:15:00.000Z",
+          "stop": "2026-10-22T12:50:00.000Z"
+        },
+        {
+          "title": "Pan Mama – Ukrywacz kłamstw | E26",
+          "start": "2026-10-22T12:50:00.000Z",
+          "stop": "2026-10-22T13:25:00.000Z"
+        },
+        {
+          "title": "Europa da się lubić – nowe pokolenie | E06",
+          "start": "2026-10-22T13:25:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Kabaretomaniacy | E30",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T15:25:00.000Z"
+        },
+        {
+          "title": "Va banque | E1067",
+          "start": "2026-10-22T15:25:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Koło fortuny | E2082",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:40:00.000Z"
+        },
+        {
+          "title": "Okrasa łamie przepisy – Warzywa ekologiczne",
+          "start": "2026-10-22T16:40:00.000Z",
+          "stop": "2026-10-22T17:15:00.000Z"
+        },
+        {
+          "title": "Okrasa łamie przepisy – Gotowanie na dziko",
+          "start": "2026-10-22T17:15:00.000Z",
+          "stop": "2026-10-22T17:45:00.000Z"
+        },
+        {
+          "title": "Jaka to melodia? | E5993",
+          "start": "2026-10-22T17:45:00.000Z",
+          "stop": "2026-10-22T18:25:00.000Z"
+        },
+        {
+          "title": "Do śmiechu! | E77",
+          "start": "2026-10-22T18:25:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Do śmiechu! | E29",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:25:00.000Z"
+        },
+        {
+          "title": "Malicki Laskowik. The Best of | E07",
+          "start": "2026-10-22T20:25:00.000Z",
+          "stop": "2026-10-22T21:05:00.000Z"
+        },
+        {
+          "title": "Postaw na milion | E154",
+          "start": "2026-10-22T21:05:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Postaw na milion | E155",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Koło fortuny | E2082",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:35:00.000Z"
+        },
+        {
+          "title": "Koło fortuny | E2056",
+          "start": "2026-10-22T23:35:00.000Z",
+          "stop": "2026-10-23T00:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVPSport.pl",
+      "number": 1301104,
+      "name": "TVP Sport",
+      "logo": "https://i.imgur.com/JUZDOCO.png",
+      "url": "http://91.226.96.110:5555/tvpsport/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Pływanie: Finał Grand Prix Polski – Szczecin 2026 – 3. dzień",
+          "start": "2026-10-22T08:25:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Magazyn 2. ligi piłkarskiej",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:40:00.000Z"
+        },
+        {
+          "title": "Koszykówka mężczyzn: NBA: Miami Heat – Minnesota Timberwolves",
+          "start": "2026-10-22T10:40:00.000Z",
+          "stop": "2026-10-22T12:50:00.000Z"
+        },
+        {
+          "title": "Piłka nożna: Liga Mistrzów UEFA: FC Bayern Monachium – Arsenal FC",
+          "start": "2026-10-22T12:50:00.000Z",
+          "stop": "2026-10-22T14:55:00.000Z"
+        },
+        {
+          "title": "Tenis stołowy: LOTTO Superliga: ORLEN Bogoria Grodzisk Mazowiecki – Bud-An ElectriCon Olimpia Grudziądz",
+          "start": "2026-10-22T14:55:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Kamerą TVP Sport – Zamknąć krąg. Odbudowa Polonii Warszawa",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Kamerą TVP Sport – Dzień z Rafałem Majką",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Ring TVP Sport",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:55:00.000Z"
+        },
+        {
+          "title": "Sportowy wieczór",
+          "start": "2026-10-22T19:55:00.000Z",
+          "stop": "2026-10-22T20:25:00.000Z"
+        },
+        {
+          "title": "Boks: MB Boxing Night 29: Next Step – waga średnia: Karol Welter – Stephen Danyo",
+          "start": "2026-10-22T20:25:00.000Z",
+          "stop": "2026-10-22T21:25:00.000Z"
+        },
+        {
+          "title": "Boks: KBN: Silesia Boxing Night – waga średnia: Fiodor Czerkaszyn – Mate Rudan",
+          "start": "2026-10-22T21:25:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Koszykówka mężczyzn: NBA: Miami Heat – Minnesota Timberwolves",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Koszykówka mężczyzn: NBA: Philadelphia 76ers – Cleveland Cavaliers",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-23T01:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVPuls.pl",
+      "number": 1301105,
+      "name": "TV Puls",
+      "logo": "https://i.imgur.com/gXA7pai.png",
+      "url": "https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Kotka | E57",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Nie igraj z aniołem | E188",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Wspaniałe stulecie | S04E30",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Rodzinny interes – Niezdrowa fascynacja | S01E23",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Lombard. Życie pod zastaw 12 | S12E616",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Lombard. Życie pod zastaw 12 | S12E617",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Rodzinny interes – Nowe życie | S01E24",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Lombard. Życie pod zastaw 19 | S19E1047",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Lombard. Życie pod zastaw 19 | S19E1048",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Brudna sprawiedliwość",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Detektyw Knight: Dzień Niepodległości",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T21:50:00.000Z"
+        },
+        {
+          "title": "Komornik 2",
+          "start": "2026-10-22T21:50:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVPWorld.pl",
+      "number": 1301106,
+      "name": "TVP World",
+      "logo": "https://i.imgur.com/lB4MgRI.png",
+      "url": "https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Eastern Express",
+          "start": "2026-10-22T09:10:00.000Z",
+          "stop": "2026-10-22T09:35:00.000Z"
+        },
+        {
+          "title": "World News Flash",
+          "start": "2026-10-22T09:35:00.000Z",
+          "stop": "2026-10-22T09:45:00.000Z"
+        },
+        {
+          "title": "Break the Fake",
+          "start": "2026-10-22T09:45:00.000Z",
+          "stop": "2026-10-22T09:55:00.000Z"
+        },
+        {
+          "title": "Weather",
+          "start": "2026-10-22T09:55:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "World News",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:10:00.000Z"
+        },
+        {
+          "title": "Weather",
+          "start": "2026-10-22T10:10:00.000Z",
+          "stop": "2026-10-22T10:15:00.000Z"
+        },
+        {
+          "title": "News in Depth | E298",
+          "start": "2026-10-22T10:15:00.000Z",
+          "stop": "2026-10-22T10:35:00.000Z"
+        },
+        {
+          "title": "World News Flash",
+          "start": "2026-10-22T10:35:00.000Z",
+          "stop": "2026-10-22T10:45:00.000Z"
+        },
+        {
+          "title": "World Talks",
+          "start": "2026-10-22T10:45:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "World News Flash",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:15:00.000Z"
+        },
+        {
+          "title": "1000 years of Poland",
+          "start": "2026-10-22T11:15:00.000Z",
+          "stop": "2026-10-22T11:40:00.000Z"
+        },
+        {
+          "title": "World News Flash",
+          "start": "2026-10-22T11:40:00.000Z",
+          "stop": "2026-10-22T11:50:00.000Z"
+        },
+        {
+          "title": "World News Online",
+          "start": "2026-10-22T11:50:00.000Z",
+          "stop": "2026-10-22T11:55:00.000Z"
+        },
+        {
+          "title": "Weather",
+          "start": "2026-10-22T11:55:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "World News",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:15:00.000Z"
+        },
+        {
+          "title": "World Talks",
+          "start": "2026-10-22T12:15:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "World News Flash",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T12:40:00.000Z"
+        },
+        {
+          "title": "Pulse of Culture | E409",
+          "start": "2026-10-22T12:40:00.000Z",
+          "stop": "2026-10-22T12:55:00.000Z"
+        },
+        {
+          "title": "Weather",
+          "start": "2026-10-22T12:55:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "World News Flash",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:15:00.000Z"
+        },
+        {
+          "title": "World Talks",
+          "start": "2026-10-22T13:15:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "World News Flash",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T13:40:00.000Z"
+        },
+        {
+          "title": "World Talks",
+          "start": "2026-10-22T13:40:00.000Z",
+          "stop": "2026-10-22T13:55:00.000Z"
+        },
+        {
+          "title": "Weather",
+          "start": "2026-10-22T13:55:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "World News",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:15:00.000Z"
+        },
+        {
+          "title": "World Talks",
+          "start": "2026-10-22T14:15:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Document",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "World News",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:10:00.000Z"
+        },
+        {
+          "title": "News in Depth | E299",
+          "start": "2026-10-22T15:10:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Weather",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T15:35:00.000Z"
+        },
+        {
+          "title": "World News Flash",
+          "start": "2026-10-22T15:35:00.000Z",
+          "stop": "2026-10-22T15:45:00.000Z"
+        },
+        {
+          "title": "Ukraine Brief",
+          "start": "2026-10-22T15:45:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "World News",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:10:00.000Z"
+        },
+        {
+          "title": "World Talks",
+          "start": "2026-10-22T16:10:00.000Z",
+          "stop": "2026-10-22T16:20:00.000Z"
+        },
+        {
+          "title": "Eastern Express",
+          "start": "2026-10-22T16:20:00.000Z",
+          "stop": "2026-10-22T16:45:00.000Z"
+        },
+        {
+          "title": "Pulse of Culture | E409",
+          "start": "2026-10-22T16:45:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "World News Flash",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:15:00.000Z"
+        },
+        {
+          "title": "World News Online",
+          "start": "2026-10-22T17:15:00.000Z",
+          "stop": "2026-10-22T17:20:00.000Z"
+        },
+        {
+          "title": "Break the Fake",
+          "start": "2026-10-22T17:20:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "World News German | E757",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T17:45:00.000Z"
+        },
+        {
+          "title": "World Talks",
+          "start": "2026-10-22T17:45:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "World News",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Weather",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T18:32:00.000Z"
+        },
+        {
+          "title": "You and AI | E32",
+          "start": "2026-10-22T18:32:00.000Z",
+          "stop": "2026-10-22T18:45:00.000Z"
+        },
+        {
+          "title": "World Talks",
+          "start": "2026-10-22T18:45:00.000Z",
+          "stop": "2026-10-22T18:55:00.000Z"
+        },
+        {
+          "title": "Weather",
+          "start": "2026-10-22T18:55:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "World News",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:10:00.000Z"
+        },
+        {
+          "title": "World News Online",
+          "start": "2026-10-22T19:10:00.000Z",
+          "stop": "2026-10-22T19:15:00.000Z"
+        },
+        {
+          "title": "World Talks",
+          "start": "2026-10-22T19:15:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "World News Flash",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T19:35:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVRegionalnaLubin.pl",
+      "number": 1301107,
+      "name": "TV Regionalna Lubin",
+      "logo": "https://i.imgur.com/2WVNt3f.png",
+      "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Reportaże i ludzie",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Psychiatria z ludzką twarzą",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Roman Happy World",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Kolej mirmur 2",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Reportaże i ludzie",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Psychiatria z ludzką twarzą",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Roman Happy World",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Kolej mirmur 2",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Reportaże i ludzie",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Psychiatria z ludzką twarzą",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Roman Happy World",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Kolej mirmur 2",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Reportaże i ludzie",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Psychiatria z ludzką twarzą",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Roman Happy World",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Kolej mirmur 2",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Nocny relaks",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "Reportaże i ludzie",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "Psychiatria z ludzką twarzą",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T02:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVTorun.pl",
+      "number": 1301109,
+      "name": "TV Torun",
+      "logo": "https://i.imgur.com/ZJ0yDWI.png",
+      "url": "http://217.173.176.107:1935/live/tvk.stream/playlist.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVTrwam.pl",
+      "number": 1301110,
+      "name": "TV Trwam",
+      "logo": "https://i.imgur.com/yq10wS5.png",
+      "url": "https://live-ch1.trwam.cf.insyscd.net/out/v1/b99041a282774d4a8fe84a54243af5de/trwamtv-live-ch1.mpd",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ViasatExploreClassic.pl",
+      "number": 1301112,
+      "name": "Viasat Explore Classic",
+      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/1f51bd5f-5c9a-486d-8720-800de7f73129-width200-quality90.jpeg",
+      "url": "https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "WorldBilliards.pl",
+      "number": 1301115,
+      "name": "World Billiards",
+      "logo": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/80af06f2-a12e-4406-bd13-b932fd69fffe-width200-quality90.png",
+      "url": "https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "3-Cushion World Cup Porto 2023",
+          "start": "2026-10-22T09:58:53.000Z",
+          "stop": "2026-10-22T11:35:37.000Z"
+        },
+        {
+          "title": "3-Cushion World Cup Porto 2023",
+          "start": "2026-10-22T11:35:37.000Z",
+          "stop": "2026-10-22T13:24:55.000Z"
+        },
+        {
+          "title": "75th World Championship 3-Cushion",
+          "start": "2026-10-22T13:24:55.000Z",
+          "stop": "2026-10-22T15:24:05.000Z"
+        },
+        {
+          "title": "75th World Championship 3-Cushion",
+          "start": "2026-10-22T15:24:05.000Z",
+          "stop": "2026-10-22T17:11:31.000Z"
+        },
+        {
+          "title": "75th World Championship 3-Cushion",
+          "start": "2026-10-22T17:11:31.000Z",
+          "stop": "2026-10-22T19:23:07.000Z"
+        },
+        {
+          "title": "75th World Championship 3-Cushion",
+          "start": "2026-10-22T19:23:07.000Z",
+          "stop": "2026-10-22T21:27:43.000Z"
+        },
+        {
+          "title": "3-Cushion World Cup Porto 2023",
+          "start": "2026-10-22T21:27:43.000Z",
+          "stop": "2026-10-22T23:42:53.000Z"
+        },
+        {
+          "title": "3-Cushion World Cup Porto 2023",
+          "start": "2026-10-22T23:42:53.000Z",
+          "stop": "2026-10-23T01:40:02.000Z"
+        }
+      ]
+    },
+    {
+      "id": "WPolscePL.pl",
+      "number": 1301116,
+      "name": "W Polsce PL",
+      "logo": "https://i.imgur.com/HQ8UyhL.png",
+      "url": "https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Popek Stanisławski. Do południa",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:50:00.000Z"
+        },
+        {
+          "title": "Pogoda",
+          "start": "2026-10-22T09:50:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Raport \"Wiadomości\"",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:50:00.000Z"
+        },
+        {
+          "title": "Pogoda",
+          "start": "2026-10-22T10:50:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Piątka Jakubowskiej",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:45:00.000Z"
+        },
+        {
+          "title": "Piątka wGospodarce",
+          "start": "2026-10-22T11:45:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Na linii ognia",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Raport \"Wiadomości\"",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T14:45:00.000Z"
+        },
+        {
+          "title": "Tele-Ekspres",
+          "start": "2026-10-22T14:45:00.000Z",
+          "stop": "2026-10-22T15:10:00.000Z"
+        },
+        {
+          "title": "Pyza i fakty",
+          "start": "2026-10-22T15:10:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Wierzbicki i Biedroń mówią, jak jest",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Wiadomości wPolsce24",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T18:02:00.000Z"
+        },
+        {
+          "title": "Pogoda",
+          "start": "2026-10-22T18:02:00.000Z",
+          "stop": "2026-10-22T18:05:00.000Z"
+        },
+        {
+          "title": "Małgorzata Gałka. Pytania o Polskę",
+          "start": "2026-10-22T18:05:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "Polityka na deser",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T21:05:00.000Z"
+        },
+        {
+          "title": "Kryminalny wieczór",
+          "start": "2026-10-22T21:05:00.000Z",
+          "stop": "2026-10-22T21:25:00.000Z"
+        },
+        {
+          "title": "Wiadomości wPolsce24",
+          "start": "2026-10-22T21:25:00.000Z",
+          "stop": "2026-10-22T22:05:00.000Z"
+        },
+        {
+          "title": "Wierzbicki i Biedroń mówią, jak jest",
+          "start": "2026-10-22T22:05:00.000Z",
+          "stop": "2026-10-22T23:10:00.000Z"
+        },
+        {
+          "title": "Tele-Ekspres",
+          "start": "2026-10-22T23:10:00.000Z",
+          "stop": "2026-10-22T23:35:00.000Z"
+        },
+        {
+          "title": "Małgorzata Gałka. Pytania o Polskę",
+          "start": "2026-10-22T23:35:00.000Z",
+          "stop": "2026-10-23T00:35:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "MusicBoxPolska.pl",
+      "number": 1301117,
+      "name": "Music Box Polska",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyN14NgigtUnImvVp9DqgbKY5c9Nsl-EqLkPX7PzYcl924yK77GycmSj2E&s=10",
+      "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=57&source=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9NdXNpYy1Cb3gvdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4P3Rva2VuPWV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpqYUdGdWJtVnNYMmxrSWpvMU55d2lZMmhoYm01bGJGOXVZVzFsSWpvaVRYVnphV01nUW05NElpd2lhWEFpT2lJeE56Z3VNVE0yTGpReUxqSXlNQ0lzSW1OdmRXNTBjbmtpT2lKVmEzSmhhVzVsSWl3aWRYTmxjbDlwWkNJNk56UXdOeXdpZFhObGNsOXdhRzl1WlNJNklpc3pPREE1TXpBNU5qYzBNak1pTENKMWMyVnlYM0p2YkdWeklqcGJJbU5zYVdWdWRDSmRMQ0p3Y205bWFXeGxYMmxrSWpvMk5EY3hMQ0p6WlhOemFXOXVYMmxrSWpvaVpEQXdPVFppWmpndE1qTmxOUzAwWldVMkxXSmxNelV0Wmpnd09ETTVaV1k1WkRnMElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hPRFV4TmpkOS5nYUo1WGRxTjJ3djY2SnFxYldnX0dGUzY3V3lZVEVOc0JQa3VpcU1sNTVN",
+      "categories": [
+        "music"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RACERInternational.pl",
+      "number": 1301118,
+      "name": "RACER International",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png",
+      "url": "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Vicari Auction Show",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dlaCiebietv.pl",
+      "number": 1301121,
+      "name": "dlaCiebie.tv",
+      "logo": "https://i.imgur.com/Tf32BJa.png",
+      "url": "https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Rzeczpospolita - rozmowy o polityce, prawie i biznesie",
+          "start": "2026-10-22T09:20:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "NIE-poprawnie - Audycja Danuty Noszczyńskiej",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T10:50:00.000Z"
+        },
+        {
+          "title": "Jaworzno Mało Znane",
+          "start": "2026-10-22T10:50:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Jaworexpress - wiadomości lokalne Jaworzno",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:15:00.000Z"
+        },
+        {
+          "title": "Informacje samorządu Województwa Śląskiego",
+          "start": "2026-10-22T11:15:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Informacje lokalne - Katowice, Chorzów, Bytom",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Kędzierzyn Koźle TV - Informacje lokalne",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:20:00.000Z"
+        },
+        {
+          "title": "Poznać, Pokochać, Chronić",
+          "start": "2026-10-22T12:20:00.000Z",
+          "stop": "2026-10-22T12:40:00.000Z"
+        },
+        {
+          "title": "Na osi",
+          "start": "2026-10-22T12:40:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Jaworexpress - wiadomości lokalne Jaworzno",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:15:00.000Z"
+        },
+        {
+          "title": "ITVM Mysłowice - Wiadomości lokalne",
+          "start": "2026-10-22T13:15:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Czyż Tak !",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T13:50:00.000Z"
+        },
+        {
+          "title": "Jaworzno Mało Znane",
+          "start": "2026-10-22T13:50:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Informacje lokalne - Katowice, Chorzów, Bytom",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:20:00.000Z"
+        },
+        {
+          "title": "Rozmowa Dnia w Radio Piekary",
+          "start": "2026-10-22T14:20:00.000Z",
+          "stop": "2026-10-22T14:40:00.000Z"
+        },
+        {
+          "title": "Rzeczpospolita - rozmowy o polityce, prawie i biznesie",
+          "start": "2026-10-22T14:40:00.000Z",
+          "stop": "2026-10-22T15:15:00.000Z"
+        },
+        {
+          "title": "Jaworexpress - wiadomości lokalne Jaworzno - premiera",
+          "start": "2026-10-22T15:15:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Informacje lokalne - Katowice, Chorzów, Bytom",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T15:50:00.000Z"
+        },
+        {
+          "title": "ITVM Mysłowice - Wiadomości lokalne",
+          "start": "2026-10-22T15:50:00.000Z",
+          "stop": "2026-10-22T16:10:00.000Z"
+        },
+        {
+          "title": "Jaworzno Mało Znane",
+          "start": "2026-10-22T16:10:00.000Z",
+          "stop": "2026-10-22T16:20:00.000Z"
+        },
+        {
+          "title": "Informacje samorządu Województwa Śląskiego",
+          "start": "2026-10-22T16:20:00.000Z",
+          "stop": "2026-10-22T16:35:00.000Z"
+        },
+        {
+          "title": "Czyż Tak !",
+          "start": "2026-10-22T16:35:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Kędzierzyn Koźle TV - Informacje lokalne",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:20:00.000Z"
+        },
+        {
+          "title": "Rozmowa Dnia w Radio Piekary",
+          "start": "2026-10-22T17:20:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Jaworexpress - wiadomości lokalne Jaworzno",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        },
+        {
+          "title": "ITVM Mysłowice - Wiadomości lokalne",
+          "start": "2026-10-22T18:15:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Poznać, Pokochać, Chronić",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T18:50:00.000Z"
+        },
+        {
+          "title": "Rzeczpospolita - rozmowy o polityce, prawie i biznesie",
+          "start": "2026-10-22T18:50:00.000Z",
+          "stop": "2026-10-22T19:10:00.000Z"
+        },
+        {
+          "title": "Pielgrzymi nadziei - rekolekcje wielkopostne",
+          "start": "2026-10-22T19:10:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "Rozmowy o książkach, które przeczytaliśmy",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Informacje samorządu Województwa Śląskiego",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:15:00.000Z"
+        },
+        {
+          "title": "Rzeczpospolita - rozmowy o polityce, prawie i biznesie",
+          "start": "2026-10-22T21:15:00.000Z",
+          "stop": "2026-10-22T21:50:00.000Z"
+        },
+        {
+          "title": "Jaworzno Mało Znane",
+          "start": "2026-10-22T21:50:00.000Z",
+          "stop": "2026-10-22T22:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "CBeebies.pl",
+      "number": 1301123,
+      "name": "CBeebies",
+      "logo": null,
+      "url": "https://gist.githubusercontent.com/xykt-fix/e01ce187bbad74d0a0c5a86e0fc1b885/raw/eb00491161b819c2321733e929a27aeb2972b416/cbeeb-stream.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "360p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Hej, Duggee: Klub Zucha , odc. 4",
+          "start": "2026-10-22T09:25:00.000Z",
+          "stop": "2026-10-22T09:35:00.000Z"
+        },
+        {
+          "title": "Hej, Duggee: Klub Zucha , odc. 5",
+          "start": "2026-10-22T09:35:00.000Z",
+          "stop": "2026-10-22T09:45:00.000Z"
+        },
+        {
+          "title": "Blue 3 , odc. 47 : Krykiet",
+          "start": "2026-10-22T09:45:00.000Z",
+          "stop": "2026-10-22T09:55:00.000Z"
+        },
+        {
+          "title": "Nikhil i Jay , odc. 11",
+          "start": "2026-10-22T09:55:00.000Z",
+          "stop": "2026-10-22T10:10:00.000Z"
+        },
+        {
+          "title": "Blue 3 , odc. 3 : Obietnice",
+          "start": "2026-10-22T10:10:00.000Z",
+          "stop": "2026-10-22T10:20:00.000Z"
+        },
+        {
+          "title": "Hej, Duggee: Klub Zucha , odc. 6",
+          "start": "2026-10-22T10:20:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Blue 2 , odc. 45 : Podróż",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T10:40:00.000Z"
+        },
+        {
+          "title": "Blue 2 , odc. 14 : Mamo-szkoła",
+          "start": "2026-10-22T10:40:00.000Z",
+          "stop": "2026-10-22T10:50:00.000Z"
+        },
+        {
+          "title": "Wieża zabaw , odc. 8",
+          "start": "2026-10-22T10:50:00.000Z",
+          "stop": "2026-10-22T11:20:00.000Z"
+        },
+        {
+          "title": "Blue 3 , odc. 9 : Magia",
+          "start": "2026-10-22T11:20:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Pirackie potyczki 8 , odc. 22",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T11:55:00.000Z"
+        },
+        {
+          "title": "Tosia i Tymek , odc. 62",
+          "start": "2026-10-22T11:55:00.000Z",
+          "stop": "2026-10-22T12:10:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 11 : Rower",
+          "start": "2026-10-22T12:10:00.000Z",
+          "stop": "2026-10-22T12:20:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 12 : Bob Wielkouch",
+          "start": "2026-10-22T12:20:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Tosia i Tymek , odc. 39",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T12:40:00.000Z"
+        },
+        {
+          "title": "Tosia i Tymek , odc. 40",
+          "start": "2026-10-22T12:40:00.000Z",
+          "stop": "2026-10-22T12:55:00.000Z"
+        },
+        {
+          "title": "Matklocki , odc. 10",
+          "start": "2026-10-22T12:55:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Piotruś Królik 2 , odc. 18",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:15:00.000Z"
+        },
+        {
+          "title": "Przeboje Superpyry , odc. 10",
+          "start": "2026-10-22T13:15:00.000Z",
+          "stop": "2026-10-22T13:20:00.000Z"
+        },
+        {
+          "title": "Blue 3 , odc. 22 : Tropem wieloryba",
+          "start": "2026-10-22T13:20:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Piotruś Królik , odc. 24",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T13:45:00.000Z"
+        },
+        {
+          "title": "Nikhil i Jay , odc. 34",
+          "start": "2026-10-22T13:45:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Oktonauci 2 , odc. 22 : Oktonauci i połykacze",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:15:00.000Z"
+        },
+        {
+          "title": "Przeboje Superpyry , odc. 8",
+          "start": "2026-10-22T14:15:00.000Z",
+          "stop": "2026-10-22T14:20:00.000Z"
+        },
+        {
+          "title": "Superpyra 2 , odc. 19",
+          "start": "2026-10-22T14:20:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 5 : Cienistym szlakiem",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T14:40:00.000Z"
+        },
+        {
+          "title": "Sara i Kaczorek 3 , odc. 13",
+          "start": "2026-10-22T14:40:00.000Z",
+          "stop": "2026-10-22T14:45:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 7 : Grill",
+          "start": "2026-10-22T14:45:00.000Z",
+          "stop": "2026-10-22T14:55:00.000Z"
+        },
+        {
+          "title": "Matklocki , odc. 12",
+          "start": "2026-10-22T14:55:00.000Z",
+          "stop": "2026-10-22T15:05:00.000Z"
+        },
+        {
+          "title": "Przeboje Superpyry , odc. 3",
+          "start": "2026-10-22T15:05:00.000Z",
+          "stop": "2026-10-22T15:10:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 9 : Zabawa w koniki",
+          "start": "2026-10-22T15:10:00.000Z",
+          "stop": "2026-10-22T15:20:00.000Z"
+        },
+        {
+          "title": "Yakka Dee: co tu widzisz? , odc. 14",
+          "start": "2026-10-22T15:20:00.000Z",
+          "stop": "2026-10-22T15:25:00.000Z"
+        },
+        {
+          "title": "Yakka Dee 7 , odc. 22",
+          "start": "2026-10-22T15:25:00.000Z",
+          "stop": "2026-10-22T15:35:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 11 : Rower",
+          "start": "2026-10-22T15:35:00.000Z",
+          "stop": "2026-10-22T15:45:00.000Z"
+        },
+        {
+          "title": "Odlotowcy - Go Jetters! , odc. 11",
+          "start": "2026-10-22T15:45:00.000Z",
+          "stop": "2026-10-22T15:55:00.000Z"
+        },
+        {
+          "title": "Odlotowcy - Go Jetters! , odc. 12",
+          "start": "2026-10-22T15:55:00.000Z",
+          "stop": "2026-10-22T16:10:00.000Z"
+        },
+        {
+          "title": "Odlotowcy - Go Jetters! , odc. 13",
+          "start": "2026-10-22T16:10:00.000Z",
+          "stop": "2026-10-22T16:25:00.000Z"
+        },
+        {
+          "title": "Blue 2 , odc. 52 : Wielkanoc",
+          "start": "2026-10-22T16:25:00.000Z",
+          "stop": "2026-10-22T16:40:00.000Z"
+        },
+        {
+          "title": "Wieża zabaw , odc. 8",
+          "start": "2026-10-22T16:40:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Teletubisie , odc. 54",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:15:00.000Z"
+        },
+        {
+          "title": "Blue 3 , odc. 39 : Ćwiczenia",
+          "start": "2026-10-22T17:15:00.000Z",
+          "stop": "2026-10-22T17:25:00.000Z"
+        },
+        {
+          "title": "Nikhil i Jay , odc. 16",
+          "start": "2026-10-22T17:25:00.000Z",
+          "stop": "2026-10-22T17:40:00.000Z"
+        },
+        {
+          "title": "Blue 3 , odc. 44 : Dzikuski",
+          "start": "2026-10-22T17:40:00.000Z",
+          "stop": "2026-10-22T17:50:00.000Z"
+        },
+        {
+          "title": "Kręciołki , odc. 11",
+          "start": "2026-10-22T17:50:00.000Z",
+          "stop": "2026-10-22T18:05:00.000Z"
+        },
+        {
+          "title": "Oktonauci 3 , odc. 18",
+          "start": "2026-10-22T18:05:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        },
+        {
+          "title": "Oktonauci 3 , odc. 19",
+          "start": "2026-10-22T18:15:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 13 : Szpiegowanie",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T18:40:00.000Z"
+        },
+        {
+          "title": "Piotruś Królik 2 , odc. 3",
+          "start": "2026-10-22T18:40:00.000Z",
+          "stop": "2026-10-22T18:55:00.000Z"
+        },
+        {
+          "title": "Nikhil i Jay , odc. 43",
+          "start": "2026-10-22T18:55:00.000Z",
+          "stop": "2026-10-22T19:10:00.000Z"
+        },
+        {
+          "title": "Blue 3 , odc. 42 : Przynieś i opowiedz",
+          "start": "2026-10-22T19:10:00.000Z",
+          "stop": "2026-10-22T19:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "BTB2.pl",
+      "number": 1301129,
+      "name": "BTB 2",
+      "logo": "https://i.imgur.com/C5g0ejM.png",
+      "url": "https://emisja.btb.j00r.us/iptv/session/2/hls.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "FILMBOXPlusComedy.pl",
+      "number": 1301131,
+      "name": "FILMBOX+ Comedy",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
+      "url": "http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "FILMBOXPlusEmotion.pl",
+      "number": 1301132,
+      "name": "FILMBOX+ Emotion",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
+      "url": "https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "FILMBOXPlusFestival.pl",
+      "number": 1301133,
+      "name": "FILMBOX+ Festival",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
+      "url": "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "FILMBOXPlusHits.pl",
+      "number": 1301134,
+      "name": "FILMBOX+ Hits",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
+      "url": "https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "FILMBOXPlusLoveCrime.pl",
+      "number": 1301135,
+      "name": "FILMBOX+ Love & Crime",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
+      "url": "https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "FILMBOXPlusOne.pl",
+      "number": 1301136,
+      "name": "FILMBOX+ One",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
+      "url": "http://213.91.179.28:8000/play/a06i",
+      "categories": [
+        "movies"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PolsatViasatHistory.pl",
+      "number": 1301148,
+      "name": "Polsat Viasat History",
+      "logo": "https://i.imgur.com/X16UGUf.png",
+      "url": "http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8",
+      "categories": [
+        "documentary"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Naziści: korzenie zła – Paulus i von Manstein | S01E13",
+          "start": "2026-10-22T09:05:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Czołg: najważniejsza broń II wojny światowej – Punkt zwrotny | S01E05",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:10:00.000Z"
+        },
+        {
+          "title": "Czołg: najważniejsza broń II wojny światowej – Wygrać wojnę | S01E06",
+          "start": "2026-10-22T11:10:00.000Z",
+          "stop": "2026-10-22T12:15:00.000Z"
+        },
+        {
+          "title": "II wojna światowa – wielkie bitwy w Europie – Bitwa o Skaldę | S01E05",
+          "start": "2026-10-22T12:15:00.000Z",
+          "stop": "2026-10-22T13:25:00.000Z"
+        },
+        {
+          "title": "II wojna światowa – wielkie bitwy w Europie – Bitwa o Linię Zygfryda | S01E06",
+          "start": "2026-10-22T13:25:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Wojna światowa: 1914-1945 – Zwyciężymy: 1929-1935 | S01E04",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T15:35:00.000Z"
+        },
+        {
+          "title": "Geografia wojny: II wojna światowa – Front wschodni | S01E03",
+          "start": "2026-10-22T15:35:00.000Z",
+          "stop": "2026-10-22T16:45:00.000Z"
+        },
+        {
+          "title": "Najważniejsze wydarzenia II wojny światowej w kolorze – Bitwa o Midway | E04",
+          "start": "2026-10-22T16:45:00.000Z",
+          "stop": "2026-10-22T17:50:00.000Z"
+        },
+        {
+          "title": "Przeklęte skarby | E06",
+          "start": "2026-10-22T17:50:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Tajne bazy nazistów 4 – Tajemniczy kanał | S04E01",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T20:10:00.000Z"
+        },
+        {
+          "title": "Cesarstwo Rzymskie: mity i fakty – Gladiator w czasach Kommodusa | S01E03",
+          "start": "2026-10-22T20:10:00.000Z",
+          "stop": "2026-10-22T21:15:00.000Z"
+        },
+        {
+          "title": "Naziści: korzenie zła – Erwin Rommel | S01E14",
+          "start": "2026-10-22T21:15:00.000Z",
+          "stop": "2026-10-22T22:15:00.000Z"
+        },
+        {
+          "title": "Czołg: najważniejsza broń II wojny światowej – Punkt zwrotny | S01E05",
+          "start": "2026-10-22T22:15:00.000Z",
+          "stop": "2026-10-22T23:15:00.000Z"
+        },
+        {
+          "title": "Czołg: najważniejsza broń II wojny światowej – Wygrać wojnę | S01E06",
+          "start": "2026-10-22T23:15:00.000Z",
+          "stop": "2026-10-23T00:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "DisneyChannel.pl",
+      "number": 1301151,
+      "name": "Disney Channel",
+      "logo": null,
+      "url": "http://185.227.34.179:8080/disney-channel-hd/index.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Miraculous: Biedronka i Czarny Kot 6 , odc. 153 : Lady Chaos",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Miraculous: Biedronka i Czarny Kot 6 , odc. 151 : Lekarka serc",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Miraculous: Biedronka i Czarny Kot 6 , odc. 154 : Smutnansi",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście 4 , odc. 107 : Nowe historie / Gokart rozczarowania",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście 4 , odc. 108 : Niecierpliwość / Dziwne zasady",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Chomi i Greta 2 , odc. 39 : Kto tu dowodzi?/ Głupie zaangażowanie",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Molly i Duch , odc. 38 : Nocny los",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:20:00.000Z"
+        },
+        {
+          "title": "Molly i Duch , odc. 18 : Wyprowadzka/ Tam dom twój, gdzie Strasz twój",
+          "start": "2026-10-22T12:20:00.000Z",
+          "stop": "2026-10-22T12:50:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście 4 , odc. 89 : Wartość pieniądza/ Wrodzina",
+          "start": "2026-10-22T12:50:00.000Z",
+          "stop": "2026-10-22T13:20:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście 4 , odc. 90 : Wieszcz/ Bez drogi ucieczki",
+          "start": "2026-10-22T13:20:00.000Z",
+          "stop": "2026-10-22T13:50:00.000Z"
+        },
+        {
+          "title": "Smoczy napastnik , odc. 6 : Gra bez szans",
+          "start": "2026-10-22T13:50:00.000Z",
+          "stop": "2026-10-22T14:20:00.000Z"
+        },
+        {
+          "title": "Miraculous: Biedronka i Czarny Kot 6 , odc. 157 : Nemezis",
+          "start": "2026-10-22T14:20:00.000Z",
+          "stop": "2026-10-22T14:50:00.000Z"
+        },
+        {
+          "title": "Miraculous: Biedronka i Czarny Kot 6 , odc. 151 : Lekarka serc",
+          "start": "2026-10-22T14:50:00.000Z",
+          "stop": "2026-10-22T15:20:00.000Z"
+        },
+        {
+          "title": "Fineasz i Ferb 5 , odc. 141 : Chip do weterynarza / Więcej niż stażysta",
+          "start": "2026-10-22T15:20:00.000Z",
+          "stop": "2026-10-22T15:50:00.000Z"
+        },
+        {
+          "title": "Fineasz i Ferb 5 , odc. 142 : Aurora Perry-Alis / Władca ognisk",
+          "start": "2026-10-22T15:50:00.000Z",
+          "stop": "2026-10-22T16:20:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście 4 , odc. 107 : Nowe historie / Gokart rozczarowania",
+          "start": "2026-10-22T16:20:00.000Z",
+          "stop": "2026-10-22T16:50:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście 4 , odc. 108 : Niecierpliwość / Dziwne zasady",
+          "start": "2026-10-22T16:50:00.000Z",
+          "stop": "2026-10-22T17:20:00.000Z"
+        },
+        {
+          "title": "ZOMBI: Serial Re-Animowany , odc. 9 : Ty psiapsi we mnie masz/ Jak wytresować psiaka",
+          "start": "2026-10-22T17:20:00.000Z",
+          "stop": "2026-10-22T17:50:00.000Z"
+        },
+        {
+          "title": "Czarodzieje z Waverly Place: nowy rozdział , odc. 35",
+          "start": "2026-10-22T17:50:00.000Z",
+          "stop": "2026-10-22T18:20:00.000Z"
+        },
+        {
+          "title": "Miraculous: Biedronka i Czarny Kot 6 , odc. 157 : Nemezis",
+          "start": "2026-10-22T18:20:00.000Z",
+          "stop": "2026-10-22T18:50:00.000Z"
+        },
+        {
+          "title": "Miraculous: Biedronka i Czarny Kot 6 , odc. 151 : Lekarka serc",
+          "start": "2026-10-22T18:50:00.000Z",
+          "stop": "2026-10-22T19:20:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście 4 , odc. 88 : Betonowa dżungla/ Pakiet startowy",
+          "start": "2026-10-22T19:20:00.000Z",
+          "stop": "2026-10-22T19:50:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście 4 , odc. 89 : Wartość pieniądza/ Wrodzina",
+          "start": "2026-10-22T19:50:00.000Z",
+          "stop": "2026-10-22T20:20:00.000Z"
+        },
+        {
+          "title": "Fineasz i Ferb , odc. 23 : Festyniarski festyn naukowy/ Festyniarski festyn naukowy - inna historia",
+          "start": "2026-10-22T20:20:00.000Z",
+          "stop": "2026-10-22T20:50:00.000Z"
+        },
+        {
+          "title": "Fineasz i Ferb 2 , odc. 28 : Wywiad z dziobakiem/ Końcówki świata",
+          "start": "2026-10-22T20:50:00.000Z",
+          "stop": "2026-10-22T21:15:00.000Z"
+        },
+        {
+          "title": "Dziewczyna, chłopak, itd. , odc. 50 : Koci włamywacz",
+          "start": "2026-10-22T21:15:00.000Z",
+          "stop": "2026-10-22T21:25:00.000Z"
+        },
+        {
+          "title": "Dziewczyna, chłopak, itd. , odc. 51 : Hasający chomik",
+          "start": "2026-10-22T21:25:00.000Z",
+          "stop": "2026-10-22T21:45:00.000Z"
+        },
+        {
+          "title": "Dziewczyna, chłopak, itd. , odc. 52 : Rodzinka na lodzie",
+          "start": "2026-10-22T21:45:00.000Z",
+          "stop": "2026-10-22T21:55:00.000Z"
+        },
+        {
+          "title": "Dziewczyna, chłopak, itd. 3 , odc. 105 : Bobasek",
+          "start": "2026-10-22T21:55:00.000Z",
+          "stop": "2026-10-22T22:10:00.000Z"
+        },
+        {
+          "title": "Jessie , odc. 25",
+          "start": "2026-10-22T22:10:00.000Z",
+          "stop": "2026-10-22T22:35:00.000Z"
+        },
+        {
+          "title": "Jessie 2 , odc. 28",
+          "start": "2026-10-22T22:35:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Jessie 2 , odc. 27",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:25:00.000Z"
+        },
+        {
+          "title": "Raven na chacie , odc. 92 : Prawda czy włosy",
+          "start": "2026-10-22T23:25:00.000Z",
+          "stop": "2026-10-22T23:50:00.000Z"
+        },
+        {
+          "title": "Raven na chacie , odc. 93 : Wiele jedzenia o nic",
+          "start": "2026-10-22T23:50:00.000Z",
+          "stop": "2026-10-23T00:10:00.000Z"
+        },
+        {
+          "title": "Raven na chacie , odc. 94 : Mieć i nie mieć",
+          "start": "2026-10-23T00:10:00.000Z",
+          "stop": "2026-10-23T00:35:00.000Z"
+        },
+        {
+          "title": "Obóz Kikiwaka 2 , odc. 42 : To nie my wznieciliśmy pożar",
+          "start": "2026-10-23T00:35:00.000Z",
+          "stop": "2026-10-23T00:55:00.000Z"
+        },
+        {
+          "title": "Obóz Kikiwaka 2 , odc. 34 : Granica",
+          "start": "2026-10-23T00:55:00.000Z",
+          "stop": "2026-10-23T01:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "DisneyXD.pl",
+      "number": 1301152,
+      "name": "Disney XD",
+      "logo": null,
+      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Greenowie w wielkim mieście 2 , odc. 51 : Czipokalipsa",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście 2 , odc. 52 : Wizyta rodziców/ Najlepszy basen w mieście",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście 2 , odc. 53 : Postanowienia noworoczne / Zima w Wielkim Mieście",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Dziewczyna, chłopak, itd. , odc. 11 : Kocia broda",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T10:40:00.000Z"
+        },
+        {
+          "title": "Dziewczyna, chłopak, itd. , odc. 12 : Mistrzowie kempingu",
+          "start": "2026-10-22T10:40:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Dziewczyna, chłopak, itd. , odc. 13 : Potworna pupa",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:10:00.000Z"
+        },
+        {
+          "title": "Dziewczyna, chłopak, itd. , odc. 14 : Przestępstwa przeciw rodzinie",
+          "start": "2026-10-22T11:10:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Miraculous: Biedronka i Czarny Kot 3 , odc. 76 : Ladybug",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Miraculous: Biedronka i Czarny Kot 3 , odc. 77 : Połykacz serc",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Dzieciak kontra Kot 2 , odc. 39",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Fineasz i Ferb 3 , odc. 82 : Rodzinne święta/ La-zima",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Fineasz i Ferb 3 , odc. 81 : Ferb łacina/ Festyn plackowy",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Wielka Szóstka , odc. 15 : Tydzień batalii",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Wielka Szóstka , odc. 16 : Mini-max",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście , odc. 18 : Tilly Tour/ Dinner Party",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście , odc. 20 : Coffee Quest/Phoenix Rises",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Greenowie w wielkim mieście , odc. 19 : CenoBijcy / Zakazany kotek",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Fineasz i Ferb 4 , odc. 115 : Strachy na lachy/ Ja to mam szczęście",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Fineasz i Ferb 4 , odc. 127 : Fineasz i Ferb ratują lato, część 1",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "The Doomies , odc. 13 : Rejs Terroru",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "The Doomies , odc. 14 : Latarnia Strachu",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Dziewczyna, chłopak, itd. 3 , odc. 126 : Uwaga, spoiler",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T18:40:00.000Z"
+        },
+        {
+          "title": "Dziewczyna, chłopak, itd. 3 , odc. 127 : Hycel",
+          "start": "2026-10-22T18:40:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Zig i Sharko 3 , odc. 17 : Skarb z dzieciństwa / Wycieczka windą / Mglisty dzień",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Miraculous: Biedronka i Czarny Kot 4 , odc. 94 : Hack-San",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Miraculous: Biedronka i Czarny Kot 4 , odc. 87 : Gabriel Agreste",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "Wodogrzmoty Małe , odc. 5 : Uwięziony turysta",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Wodogrzmoty Małe , odc. 1 : Legenda o potworze z jeziora",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:25:00.000Z"
+        },
+        {
+          "title": "The Doomies , odc. 14 : Latarnia Strachu",
+          "start": "2026-10-22T21:25:00.000Z",
+          "stop": "2026-10-22T21:50:00.000Z"
+        },
+        {
+          "title": "Ghostforce , odc. 2 : Śmiecioksyny / Mikrus",
+          "start": "2026-10-22T21:50:00.000Z",
+          "stop": "2026-10-22T22:20:00.000Z"
+        },
+        {
+          "title": "Ghostforce , odc. 3 : Mizuo / Reiknoswąd",
+          "start": "2026-10-22T22:20:00.000Z",
+          "stop": "2026-10-22T22:45:00.000Z"
+        },
+        {
+          "title": "Prawo Milo Murphy'ego , odc. 3 : Akta Doktora Zone/Karteczka",
+          "start": "2026-10-22T22:45:00.000Z",
+          "stop": "2026-10-22T23:10:00.000Z"
+        },
+        {
+          "title": "Prawo Milo Murphy'ego , odc. 4 : Niebezpieczna imprezka/Gładki operator",
+          "start": "2026-10-22T23:10:00.000Z",
+          "stop": "2026-10-22T23:35:00.000Z"
+        },
+        {
+          "title": "Taffy 2 , odc. 119 : Gość z reklamy",
+          "start": "2026-10-22T23:35:00.000Z",
+          "stop": "2026-10-22T23:45:00.000Z"
+        },
+        {
+          "title": "Taffy 2 , odc. 120 : Śledztwo Alexa",
+          "start": "2026-10-22T23:45:00.000Z",
+          "stop": "2026-10-22T23:50:00.000Z"
+        },
+        {
+          "title": "Taffy 2 , odc. 121 : Dom na sprzedaż",
+          "start": "2026-10-22T23:50:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "Taffy 2 , odc. 122 : Koszmar z wampirem",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T00:05:00.000Z"
+        },
+        {
+          "title": "Taffy 2 , odc. 123 : Narciarze",
+          "start": "2026-10-23T00:05:00.000Z",
+          "stop": "2026-10-23T00:15:00.000Z"
+        },
+        {
+          "title": "Duch i nas dwóch , odc. 16",
+          "start": "2026-10-23T00:15:00.000Z",
+          "stop": "2026-10-23T00:35:00.000Z"
+        },
+        {
+          "title": "Duch i nas dwóch , odc. 17",
+          "start": "2026-10-23T00:35:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "Kosmiczne kurczaki w kosmosie , odc. 11",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T02:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "PolsatX.pl",
+      "number": 1301162,
+      "name": "Polsat X",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8f/Polsat_X_2025_gradient_rekonstrukcja.svg/revision/latest?cb=20250424120345",
+      "url": "https://bingbang.kotmiuaczek.workers.dev/?id=1594464",
+      "categories": [],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CrimePlusInvestigationPolsat.pl",
+      "number": 1301163,
+      "name": "Crime + Investigation Polsat",
+      "logo": "https://i.imgur.com/kSZCvah.png",
+      "url": "http://185.227.34.179:8080/ci_polsat_hd/index.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Ktoś ma coś do ukrycia , odc. 1 : Dopóki śmierć nas nie rozłączy",
+          "start": "2026-10-22T09:20:00.000Z",
+          "stop": "2026-10-22T10:20:00.000Z"
+        },
+        {
+          "title": "Szokujące morderstwa: Atlanta 2 , odc. 6 : Zabójstwo w mieście uniwersyteckim",
+          "start": "2026-10-22T10:20:00.000Z",
+          "stop": "2026-10-22T11:15:00.000Z"
+        },
+        {
+          "title": "Szokujące morderstwa: Atlanta 2 , odc. 7 : Śmiertelny zwrot",
+          "start": "2026-10-22T11:15:00.000Z",
+          "stop": "2026-10-22T12:10:00.000Z"
+        },
+        {
+          "title": "Tajemnice sekt: poligamia , odc. 7 : Indoktrynacja",
+          "start": "2026-10-22T12:10:00.000Z",
+          "stop": "2026-10-22T13:05:00.000Z"
+        },
+        {
+          "title": "Zbrodnia po angielsku 5 , odc. 10 : Dunkley",
+          "start": "2026-10-22T13:05:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Ciemna strona miasta 9 , odc. 7 : Morderstwo w Małym Haiti",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Pogrzebani za domem 5 , odc. 4 : 30-metrowy grób",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Cała prawda o zbrodni 2 , odc. 3 : Śmierć Mistrza",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Cała prawda o zbrodni 2 , odc. 4 : Zabiła z premedytacją",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Morderstwo przy świątecznym stole , odc. 5 : Noc wigilijna",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Szokujące morderstwa: Atlanta 2 , odc. 9 : Ciało w jeziorze",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Morderstwo sobotniej nocy 2 , odc. 8 : Katie Sepich",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Potwór z autostrady: Aileen Wuornos , odc. 1",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Seryjni mordercy: zło z bliska , odc. 1 : Dorothea Puente - gospodyni domu śmierci",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:55:00.000Z"
+        },
+        {
+          "title": "Szokujące morderstwa: Atlanta 2 , odc. 6 : Zabójstwo w mieście uniwersyteckim",
+          "start": "2026-10-22T21:55:00.000Z",
+          "stop": "2026-10-22T22:50:00.000Z"
+        },
+        {
+          "title": "Szokujące morderstwa: Atlanta 2 , odc. 7 : Śmiertelny zwrot",
+          "start": "2026-10-22T22:50:00.000Z",
+          "stop": "2026-10-22T23:45:00.000Z"
+        },
+        {
+          "title": "Tajemnica mojej śmierci , odc. 5 : W zamknięciu",
+          "start": "2026-10-22T23:45:00.000Z",
+          "stop": "2026-10-23T00:40:00.000Z"
+        },
+        {
+          "title": "Gypsy Rose Blanchard: życie od nowa , odc. 2 : Niezależność jest straszna",
+          "start": "2026-10-23T00:40:00.000Z",
+          "stop": "2026-10-23T01:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "DisneyJunior.pl",
+      "number": 1301167,
+      "name": "Disney Junior",
+      "logo": null,
+      "url": "http://111.88.7.92:8000/play/a00o/index.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Jej Wysokość Zosia: Królewska Szkoła Magii , odc. 3 : Taniec stepowaniec/ Królewskie mażoretki",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Psia Brygada 2 , odc. 47 : Brygada strażaków / Sklep z narzędziami",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Spidey i superkumple 4 , odc. 92 : Zaginiona kryjówka Sieciobrodego / Kapitan Gobby",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 3 : Niespadajka",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T10:40:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 4 : Tato robot",
+          "start": "2026-10-22T10:40:00.000Z",
+          "stop": "2026-10-22T10:50:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 5 : Cienistym szlakiem",
+          "start": "2026-10-22T10:50:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 6 : Weekend",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:10:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 7 : Grill",
+          "start": "2026-10-22T11:10:00.000Z",
+          "stop": "2026-10-22T11:20:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 8 : Nietoperz owocowy",
+          "start": "2026-10-22T11:20:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Klub Myszki Miki Plus , odc. 9 : Pocztowe zamieszanie",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Superkoty , odc. 14 : Astrokotka / Kradzież klejnotu",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Jej Wysokość Zosia: Królewska Szkoła Magii 2 , odc. 6 : Nowa szkoła, nowy koń/ Zielonooki potwór",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Iron Man i super ekipa , odc. 1",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Spidey i superkumple , odc. 23 : Stać! Tu Pajęcza Drużyna/ Klejący problem",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 37 : Przygoda",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:10:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 38 : Papugowanie",
+          "start": "2026-10-22T14:10:00.000Z",
+          "stop": "2026-10-22T14:20:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 39 : Nocowanko",
+          "start": "2026-10-22T14:20:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 40 : Wcześniaczek",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T14:40:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 41 : Mamusie i tatusiowie",
+          "start": "2026-10-22T14:40:00.000Z",
+          "stop": "2026-10-22T14:50:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 42 : Zabawa w chowanego",
+          "start": "2026-10-22T14:50:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Klub Myszki Miki Plus , odc. 8 : Uroczysta kolacja Minnie",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Jej Wysokość Zosia: Królewska Szkoła Magii 2 , odc. 7 : Zaklęcie \"Słodkich snów\"/ Bohater Zane",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Spidey i superkumple , odc. 24 : Mackorożec/ Dyńko problem",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Superkoty , odc. 13 : Superkoty i astrokotka / Superkoty i kradzież klejnotu",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Klub Myszki Miki Plus , odc. 7 : Niewesołe pszczoły",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 18 : U lekarza",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T17:40:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 19 : Łapacz",
+          "start": "2026-10-22T17:40:00.000Z",
+          "stop": "2026-10-22T17:50:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 20 : Na targu",
+          "start": "2026-10-22T17:50:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 21 : Góry Błękitne",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:10:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 22 : Basen",
+          "start": "2026-10-22T18:10:00.000Z",
+          "stop": "2026-10-22T18:20:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 23 : Sklep",
+          "start": "2026-10-22T18:20:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Spidey i superkumple , odc. 25 : Panika na paradzie/ Złodziejka książkowej wiedzy",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Jej Wysokość Zosia: Królewska Szkoła Magii 2 , odc. 8 : Draka w warzywniku / Liliognom",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Superkoty , odc. 12 : Borówkowa bonanza / Śnieżny dzień",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Psia Brygada 2 , odc. 38 : Dużo zachodu o buty / Na ratunek rodzicom",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 24 : Wagonikowa przejażdżka",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T20:40:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 25 : Taxi",
+          "start": "2026-10-22T20:40:00.000Z",
+          "stop": "2026-10-22T20:50:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 26 : Plaża",
+          "start": "2026-10-22T20:50:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 27 : Piraci",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:10:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 28 : Babunie",
+          "start": "2026-10-22T21:10:00.000Z",
+          "stop": "2026-10-22T21:20:00.000Z"
+        },
+        {
+          "title": "Blue , odc. 29 : Strumyk",
+          "start": "2026-10-22T21:20:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "Klub Myszki Miki Plus , odc. 13 : Lodowa zagadka",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Klub Myszki Miki Plus , odc. 14 : Powiedz \"ser\"",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T22:30:00.000Z"
+        },
+        {
+          "title": "Superkoty 2 , odc. 38 : Zamieszanie na łodzi/ Ulubione ciasto",
+          "start": "2026-10-22T22:30:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Superkoty 2 , odc. 39 : Latająca świnka/ Obrona strefy",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:30:00.000Z"
+        },
+        {
+          "title": "Spidey i superkumple 2 , odc. 30 : Mały Hulk! / Niespodziankowa niespodzianka!",
+          "start": "2026-10-22T23:30:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "Spidey i superkumple 2 , odc. 31 : Nieustanne tańce / Mrówki-złodziejki",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T00:25:00.000Z"
+        },
+        {
+          "title": "Spidey i superkumple 2 , odc. 32 : Pułapka z pisaku / Co za dużo, to niezdrowo",
+          "start": "2026-10-23T00:25:00.000Z",
+          "stop": "2026-10-23T00:50:00.000Z"
+        },
+        {
+          "title": "RoboGobo 2 , odc. 26 : Robo-Pojazdy / Super Robo-Szopy!",
+          "start": "2026-10-23T00:50:00.000Z",
+          "stop": "2026-10-23T01:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ParamountNetwork.pl",
+      "number": 1301189,
+      "name": "Paramount Network",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8",
+      "categories": [
+        "series",
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Przyznaj się, Fletch",
+          "start": "2026-10-22T08:55:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Czarodziejki 6 , odc. 9 : Małe potwory",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Czarodziejki 6 , odc. 10 : Rozgryźć Chrisa",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:55:00.000Z"
+        },
+        {
+          "title": "Pełzaki w Paryżu",
+          "start": "2026-10-22T12:55:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Transformers: Wiek zagłady",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Żywioł. Deepwater Horizon",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T20:10:00.000Z"
+        },
+        {
+          "title": "Jestem Bogiem",
+          "start": "2026-10-22T20:10:00.000Z",
+          "stop": "2026-10-22T22:15:00.000Z"
+        },
+        {
+          "title": "Memento",
+          "start": "2026-10-22T22:15:00.000Z",
+          "stop": "2026-10-23T00:45:00.000Z"
+        },
+        {
+          "title": "Uśmiechnij się",
+          "start": "2026-10-23T00:45:00.000Z",
+          "stop": "2026-10-23T01:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "HBO2.pl",
+      "number": 1301205,
+      "name": "HBO 2",
+      "logo": "https://i.imgur.com/2e3muOJ.png",
+      "url": "http://185.227.34.179:8080/hbo-2-hd/index.m3u8",
+      "categories": [
+        "movies",
+        "series"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Iluminacja 2 – The Key | S02E01",
+          "start": "2026-10-22T09:20:00.000Z",
+          "stop": "2026-10-22T09:45:00.000Z"
+        },
+        {
+          "title": "Iluminacja 2 – Revenge Play | S02E02",
+          "start": "2026-10-22T09:45:00.000Z",
+          "stop": "2026-10-22T10:15:00.000Z"
+        },
+        {
+          "title": "Kolejna zwyczajna przysługa",
+          "start": "2026-10-22T10:15:00.000Z",
+          "stop": "2026-10-22T12:10:00.000Z"
+        },
+        {
+          "title": "Jane Austen zrujnowała mi życie",
+          "start": "2026-10-22T12:10:00.000Z",
+          "stop": "2026-10-22T13:45:00.000Z"
+        },
+        {
+          "title": "Tak się poznaliśmy",
+          "start": "2026-10-22T13:45:00.000Z",
+          "stop": "2026-10-22T15:20:00.000Z"
+        },
+        {
+          "title": "Wartość sentymentalna",
+          "start": "2026-10-22T15:20:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Blue Moon",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T19:05:00.000Z"
+        },
+        {
+          "title": "Mortal Kombat",
+          "start": "2026-10-22T19:05:00.000Z",
+          "stop": "2026-10-22T20:50:00.000Z"
+        },
+        {
+          "title": "Odwilż 3 | S03E05",
+          "start": "2026-10-22T20:50:00.000Z",
+          "stop": "2026-10-22T21:35:00.000Z"
+        },
+        {
+          "title": "Outlander: Krew z krwi 2 | S02E02",
+          "start": "2026-10-22T21:35:00.000Z",
+          "stop": "2026-10-22T22:35:00.000Z"
+        },
+        {
+          "title": "The Pitt 2 | S02E14",
+          "start": "2026-10-22T22:35:00.000Z",
+          "stop": "2026-10-22T23:15:00.000Z"
+        },
+        {
+          "title": "Kocham LA | E08",
+          "start": "2026-10-22T23:15:00.000Z",
+          "stop": "2026-10-22T23:50:00.000Z"
+        },
+        {
+          "title": "Ostatni pojedynek",
+          "start": "2026-10-22T23:50:00.000Z",
+          "stop": "2026-10-23T02:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "SuperExpressTV.pl",
+      "number": 1301218,
+      "name": "Super Express TV",
+      "logo": "https://i.imgur.com/HuIsALV.png",
+      "url": "https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Polsat1.pl",
+      "number": 1301223,
+      "name": "Polsat 1",
+      "logo": null,
+      "url": "https://kotmruk.github.io/polish-potato/polsat1.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Chłopaki do wzięcia , odc. 309",
+          "start": "2026-10-22T09:05:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Chłopaki do wzięcia , odc. 310",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T09:55:00.000Z"
+        },
+        {
+          "title": "Świat według Kiepskich , odc. 139 : Happy Family",
+          "start": "2026-10-22T09:55:00.000Z",
+          "stop": "2026-10-22T10:20:00.000Z"
+        },
+        {
+          "title": "Świat według Kiepskich , odc. 140 : Cios w nos",
+          "start": "2026-10-22T10:20:00.000Z",
+          "stop": "2026-10-22T10:45:00.000Z"
+        },
+        {
+          "title": "Disco Gramy",
+          "start": "2026-10-22T10:45:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Dlaczego ja? , odc. 1509 : Dwie siostry",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:15:00.000Z"
+        },
+        {
+          "title": "Sekrety rodziny , odc. 184 : Jak kamień w wodę",
+          "start": "2026-10-22T12:15:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Nasz nowy dom , odc. 305",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:45:00.000Z"
+        },
+        {
+          "title": "Więzienie , odc. 174",
+          "start": "2026-10-22T13:45:00.000Z",
+          "stop": "2026-10-22T14:05:00.000Z"
+        },
+        {
+          "title": "Na ratunek 112 , odc. 486 : Dzieciaki z osiedla",
+          "start": "2026-10-22T14:05:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Budowlańcy , odc. 71",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T14:55:00.000Z"
+        },
+        {
+          "title": "Poszukiwacze historii , odc. 179",
+          "start": "2026-10-22T14:55:00.000Z",
+          "stop": "2026-10-22T15:20:00.000Z"
+        },
+        {
+          "title": "Podglądacze przyrody 2 , odc. 15 : Pójdźki",
+          "start": "2026-10-22T15:20:00.000Z",
+          "stop": "2026-10-22T15:45:00.000Z"
+        },
+        {
+          "title": "Złomiarze , odc. 41",
+          "start": "2026-10-22T15:45:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "48h. Zaginieni , odc. 176 : Syn kryminalisty",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:20:00.000Z"
+        },
+        {
+          "title": "Policjantki i Policjanci , odc. 1131",
+          "start": "2026-10-22T17:20:00.000Z",
+          "stop": "2026-10-22T18:05:00.000Z"
+        },
+        {
+          "title": "Polacy za granicą , odc. 135 : Kanton",
+          "start": "2026-10-22T18:05:00.000Z",
+          "stop": "2026-10-22T18:55:00.000Z"
+        },
+        {
+          "title": "Wydarzenia",
+          "start": "2026-10-22T18:55:00.000Z",
+          "stop": "2026-10-22T19:25:00.000Z"
+        },
+        {
+          "title": "Gość \"Wydarzeń\"",
+          "start": "2026-10-22T19:25:00.000Z",
+          "stop": "2026-10-22T19:40:00.000Z"
+        },
+        {
+          "title": "Sport",
+          "start": "2026-10-22T19:40:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "Pogoda",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T19:50:00.000Z"
+        },
+        {
+          "title": "Pierwsza miłość , odc. 4265",
+          "start": "2026-10-22T19:50:00.000Z",
+          "stop": "2026-10-22T20:25:00.000Z"
+        },
+        {
+          "title": "Świat według Kiepskich , odc. 265 : Impreza",
+          "start": "2026-10-22T20:25:00.000Z",
+          "stop": "2026-10-22T20:50:00.000Z"
+        },
+        {
+          "title": "Dlaczego ja? , odc. 1510 : Zaufanie",
+          "start": "2026-10-22T20:50:00.000Z",
+          "stop": "2026-10-22T21:40:00.000Z"
+        },
+        {
+          "title": "Uroczysko , odc. 169",
+          "start": "2026-10-22T21:40:00.000Z",
+          "stop": "2026-10-22T22:05:00.000Z"
+        },
+        {
+          "title": "Trudne sprawy , odc. 1342",
+          "start": "2026-10-22T22:05:00.000Z",
+          "stop": "2026-10-22T22:55:00.000Z"
+        },
+        {
+          "title": "Policjantki i Policjanci , odc. 1131",
+          "start": "2026-10-22T22:55:00.000Z",
+          "stop": "2026-10-22T23:40:00.000Z"
+        },
+        {
+          "title": "Gliniarze , odc. 1130 : Myśliwy",
+          "start": "2026-10-22T23:40:00.000Z",
+          "stop": "2026-10-23T00:30:00.000Z"
+        },
+        {
+          "title": "Wydarzenia wieczorne",
+          "start": "2026-10-23T00:30:00.000Z",
+          "stop": "2026-10-23T01:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVN.pl",
+      "number": 1301224,
+      "name": "TVN",
+      "logo": "https://i.imgur.com/PeUsth6.png",
+      "url": "http://91.226.96.110:5555/tvn/index.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RADIOCLUBDJTV.pl",
+      "number": 1301225,
+      "name": "RADIO CLUB DJ TV",
+      "logo": "https://radioclubdj.pro/studio/logo.png",
+      "url": "https://radioclubdj.pro/stream/tv.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TBNPolska.pl",
+      "number": 1301226,
+      "name": "TBN Polska",
+      "logo": "https://ocdn.eu/ptv2-images-transforms/1/4fPkrxsb2dvLW1pZ3JhdGVkL3Ribi1wb2xza2EucG5nkpUCZADCw5UCACjCww",
+      "url": "https://prx-y5cf8.mediatool.tv/playout/tbn-abr67/index.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "The Chosen - Kulisy , odc. 8",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Zwolnij tempo , odc. 5 : Praktykowanie Bożej obecności w codziennym życiu",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Druga szansa , odc. 4 : Przebudzenie w amerykańskich więzieniach",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Podróż przez historię 4 , odc. 14",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Bóg dla reszty z nas , odc. 3",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "W pościgu za lwem , odc. 7",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Dlaczego Izrael ma znaczenie , odc. 10",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Kalendarz historii chrześcijaństwa , odc. 11 : Listopad",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Czy mogę ufać Biblii?",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Więcej niż fan , odc. 1 : Fan czy naśladowca?",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Zdrowie. Nauka. Życie , odc. 2 : Nanotechnologia",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Codzienna radość życia 2 : Bądź o krok przed diabłem, część 2",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Kierunkowskazy 2 , odc. 6",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Jak żyć , odc. 6 : Teologia małżeństwa",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Rachunek za przyszłość , odc. 6",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T17:45:00.000Z"
+        },
+        {
+          "title": "Reguły życia , odc. 1",
+          "start": "2026-10-22T17:45:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Słowa miłości 2 , odc. 6",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Siła Wyższa , odc. 7",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Kwadransik z Marcinem Zielińskim 5 , odc. 79",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Po prostu mądrze 5 , odc. 10",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "D-Day: Lądowanie w Normandii , odc. 8",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "Kalendarz historii chrześcijaństwa , odc. 11 : Listopad",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "Piosenka , odc. 3",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Druga szansa , odc. 4 : Przebudzenie w amerykańskich więzieniach",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Codzienna radość życia 2 : Bądź o krok przed diabłem, część 2",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:30:00.000Z"
+        },
+        {
+          "title": "Kierunkowskazy 2 , odc. 6",
+          "start": "2026-10-22T23:30:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "Jak żyć , odc. 6 : Teologia małżeństwa",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T00:30:00.000Z"
+        },
+        {
+          "title": "Rachunek za przyszłość , odc. 6",
+          "start": "2026-10-23T00:30:00.000Z",
+          "stop": "2026-10-23T00:45:00.000Z"
+        },
+        {
+          "title": "Życie: Małżeństwo",
+          "start": "2026-10-23T00:45:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "Słowa miłości 2 , odc. 6",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T02:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TelewizjaImperium.pl",
+      "number": 1301227,
+      "name": "Telewizja Imperium",
+      "logo": "https://i.ibb.co/k2jQkHq/Cropped-mperiumczarne-768x243-1-1.png",
+      "url": "https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVKSMNT.pl",
+      "number": 1301228,
+      "name": "TVK SMNT",
+      "logo": "https://i.ibb.co/XZ3m8kr1/logotvk.png",
+      "url": "https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TTV.pl",
+      "number": 1301229,
+      "name": "TTV",
+      "logo": "https://i.imgur.com/MrWB4Gc.png",
+      "url": "http://91.226.96.110:5555/TTV/index.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVN7.pl",
+      "number": 1301230,
+      "name": "TVN 7",
+      "logo": null,
+      "url": "http://91.226.96.110:5555/tvn7/index.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVN24.pl",
+      "number": 1301231,
+      "name": "TVN24",
+      "logo": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fp1.hiclipart.com%2Fpreview%2F195%2F904%2F981%2Ftvn24-blue-poland-tvn24-bis-television-logo-tvn24-international-metro-tvn-7-png-clipart.jpg&f=1&nofb=1&ipt=a2e8f083123fd618e74150cceb67c57cb0bd524a352fc7a4421ff7cef58b7f56",
+      "url": "http://91.226.96.110:5555/tvn24/index.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVNFabula.pl",
+      "number": 1301232,
+      "name": "TVN Fabula",
+      "logo": "https://ocdn.eu/ptv2-images-transforms/1/et0krxsb2dvLW1pZ3JhdGVkL3R2bi1mYWJ1bGEucG5nkpUCZADCw5UCACjCww",
+      "url": "http://91.226.96.110:5555/tvnfabula/index.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Magda M. , odc. 4/15",
+          "start": "2026-10-22T08:55:00.000Z",
+          "stop": "2026-10-22T09:55:00.000Z"
+        },
+        {
+          "title": "Zapukaj do moich drzwi , odc. 144/161",
+          "start": "2026-10-22T09:55:00.000Z",
+          "stop": "2026-10-22T10:55:00.000Z"
+        },
+        {
+          "title": "Zapukaj do moich drzwi , odc. 145/161",
+          "start": "2026-10-22T10:55:00.000Z",
+          "stop": "2026-10-22T11:55:00.000Z"
+        },
+        {
+          "title": "Młode gliny , odc. 35/50",
+          "start": "2026-10-22T11:55:00.000Z",
+          "stop": "2026-10-22T12:55:00.000Z"
+        },
+        {
+          "title": "Detektywi , odc. 682 : Boję się",
+          "start": "2026-10-22T12:55:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Detektywi , odc. 683 : Kaśka i Magda",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:05:00.000Z"
+        },
+        {
+          "title": "Na Wspólnej , odc. 136/215",
+          "start": "2026-10-22T14:05:00.000Z",
+          "stop": "2026-10-22T14:40:00.000Z"
+        },
+        {
+          "title": "Na Wspólnej , odc. 137/215",
+          "start": "2026-10-22T14:40:00.000Z",
+          "stop": "2026-10-22T15:10:00.000Z"
+        },
+        {
+          "title": "Superbohaterowie , odc. 2/8",
+          "start": "2026-10-22T15:10:00.000Z",
+          "stop": "2026-10-22T15:50:00.000Z"
+        },
+        {
+          "title": "Istoty fantastyczne",
+          "start": "2026-10-22T15:50:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Superman: Powrót",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T21:10:00.000Z"
+        },
+        {
+          "title": "Nostalgia anioła",
+          "start": "2026-10-22T21:10:00.000Z",
+          "stop": "2026-10-22T23:50:00.000Z"
+        },
+        {
+          "title": "Szeregowiec Ryan",
+          "start": "2026-10-22T23:50:00.000Z",
+          "stop": "2026-10-23T00:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVNStyle.pl",
+      "number": 1301233,
+      "name": "TVN Style",
+      "logo": null,
+      "url": "http://91.226.96.110:5555/tvnstyle/index.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Poukładani 2 , odc. 1/8",
+          "start": "2026-10-22T09:20:00.000Z",
+          "stop": "2026-10-22T10:20:00.000Z"
+        },
+        {
+          "title": "Ugotowani , odc. 8/15",
+          "start": "2026-10-22T10:20:00.000Z",
+          "stop": "2026-10-22T11:25:00.000Z"
+        },
+        {
+          "title": "Kuchenne rewolucje , odc. 7/13 : Grodzisk Wielkopolski - Alexandria",
+          "start": "2026-10-22T11:25:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Kuchenne rewolucje , odc. 6/13 : Komorniki - Pod Dębami",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T13:35:00.000Z"
+        },
+        {
+          "title": "Ugotowani , odc. 3/10",
+          "start": "2026-10-22T13:35:00.000Z",
+          "stop": "2026-10-22T14:40:00.000Z"
+        },
+        {
+          "title": "Babski biznes , odc. 1/8",
+          "start": "2026-10-22T14:40:00.000Z",
+          "stop": "2026-10-22T15:40:00.000Z"
+        },
+        {
+          "title": "Kuchenne rewolucje , odc. 9/12 : Łódź - Hot Devil Pizza",
+          "start": "2026-10-22T15:40:00.000Z",
+          "stop": "2026-10-22T16:45:00.000Z"
+        },
+        {
+          "title": "Kuchenne rewolucje , odc. 10/12 : Tarnów",
+          "start": "2026-10-22T16:45:00.000Z",
+          "stop": "2026-10-22T17:50:00.000Z"
+        },
+        {
+          "title": "Kuchenne rewolucje , odc. 11/12 : Łódź - Burger i Spółka",
+          "start": "2026-10-22T17:50:00.000Z",
+          "stop": "2026-10-22T18:50:00.000Z"
+        },
+        {
+          "title": "Zgłoś remont 10 , odc. 2/10",
+          "start": "2026-10-22T18:50:00.000Z",
+          "stop": "2026-10-22T19:50:00.000Z"
+        },
+        {
+          "title": "Jestem z Polski , odc. 9/15",
+          "start": "2026-10-22T19:50:00.000Z",
+          "stop": "2026-10-22T20:50:00.000Z"
+        },
+        {
+          "title": "Hotel Paradise 13 , odc. 34/48",
+          "start": "2026-10-22T20:50:00.000Z",
+          "stop": "2026-10-22T21:45:00.000Z"
+        },
+        {
+          "title": "Kochaj albo wróć , odc. 1/11",
+          "start": "2026-10-22T21:45:00.000Z",
+          "stop": "2026-10-22T22:45:00.000Z"
+        },
+        {
+          "title": "Pojedynek na podróże , odc. 4/8",
+          "start": "2026-10-22T22:45:00.000Z",
+          "stop": "2026-10-22T23:45:00.000Z"
+        },
+        {
+          "title": "Kto tu mieszka? , odc. 1/8",
+          "start": "2026-10-22T23:45:00.000Z",
+          "stop": "2026-10-23T00:35:00.000Z"
+        },
+        {
+          "title": "Wiem, co jem i wiem, co kupuję , odc. 12",
+          "start": "2026-10-23T00:35:00.000Z",
+          "stop": "2026-10-23T01:35:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TVNTurbo.pl",
+      "number": 1301234,
+      "name": "TVN Turbo",
+      "logo": "https://i.imgur.com/4qtR66S.png",
+      "url": "http://91.226.96.110:5555/tvnturbo/index.m3u8",
+      "categories": [
+        "auto"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ATMRozrywka.pl",
+      "number": 1301236,
+      "name": "ATM Rozrywka",
+      "logo": "https://i.ibb.co/gFHkLXfh/IMG-606df70d-9cf1-4a79-8e7c-a769b81af9ed.jpg",
+      "url": "https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

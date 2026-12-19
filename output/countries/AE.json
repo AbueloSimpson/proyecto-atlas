@@ -1,0 +1,1280 @@
+{
+  "code": "AE",
+  "name": "United Arab Emirates",
+  "channels": [
+    {
+      "id": "AjmanTV.ae",
+      "number": 5601000,
+      "name": "Ajman TV",
+      "logo": "https://i.imgur.com/hVNIwgE.png",
+      "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Alarabiya.ae",
+      "number": 5601001,
+      "name": "Alarabiya",
+      "logo": "https://i.imgur.com/NXFkYFj.png",
+      "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlArabiyaBusiness.ae",
+      "number": 5601002,
+      "name": "Al Arabiya Business",
+      "logo": "https://i.imgur.com/eEV4r6J.jpg",
+      "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
+      "categories": [
+        "business"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "الاسواق العربية",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "غداء عمل",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "الاسواق العربية",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "جرس الإغلاق",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "أخبار العربية",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "الاسواق العربية",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "النشرة الاقتصادية",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:08:00.000Z"
+        },
+        {
+          "title": "الدرجة الاولى موسم 2026 حلقة 16",
+          "start": "2026-10-22T15:08:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "أخبار العربية",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:05:00.000Z"
+        },
+        {
+          "title": "جدول البرامج غير متاح",
+          "start": "2026-10-22T16:05:00.000Z",
+          "stop": "2026-10-22T23:59:59.000Z"
+        }
+      ]
+    },
+    {
+      "id": "AlArabiyaPrograms.ae",
+      "number": 5601003,
+      "name": "Al Arabiya Programs",
+      "logo": "https://i.imgur.com/Hoc3cfO.png",
+      "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
+      "categories": [
+        "documentary",
+        "news"
+      ],
+      "quality": "1280p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "جدول البرامج غير متاح",
+          "start": "2026-10-22T00:00:00.000Z",
+          "stop": "2026-10-22T23:59:59.000Z"
+        }
+      ]
+    },
+    {
+      "id": "AlQamarTV.ae",
+      "number": 5601004,
+      "name": "Al Qamar TV",
+      "logo": "https://i.imgur.com/zkBT0C8.png",
+      "url": "https://streamer3.premio.link/alqamar/playlist.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlShallalTV.ae",
+      "number": 5601005,
+      "name": "Al Shallal TV",
+      "logo": "https://i.imgur.com/otAHLRo.png",
+      "url": "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlSharqiyaMinKabla.ae",
+      "number": 5601006,
+      "name": "Al Sharqiya Min Kabla",
+      "logo": "https://i.imgur.com/m4qheI4.png",
+      "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlWoustaTV.ae",
+      "number": 5601007,
+      "name": "Al Wousta TV",
+      "logo": "https://i.imgur.com/zgMqQPQ.png",
+      "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlYaumTV.ae",
+      "number": 5601008,
+      "name": "Al Yaum TV",
+      "logo": "https://i.imgur.com/rBixF3P.png",
+      "url": "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CNBCArabiya.ae",
+      "number": 5601009,
+      "name": "CNBC Arabiya",
+      "logo": null,
+      "url": "https://cnbc-live.akamaized.net/cnbc/master.m3u8",
+      "categories": [
+        "business"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MBC1.ae",
+      "number": 5601012,
+      "name": "MBC 1",
+      "logo": "https://i.imgur.com/CiA3plN.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "أحلى نصيب",
+          "start": "2026-10-22T09:15:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "مولانا",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "عين سحرية",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "من كثر حبي لك",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "كويت رياض كويت",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Uzak Sehir S3",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "أحلى نصيب",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "أخبار MBC",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "حفلات موسم الرياض: عبدالمجيد عبدالله",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "برنامج نادينا",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "MBC4.ae",
+      "number": 5601013,
+      "name": "MBC 4",
+      "logo": "https://i.imgur.com/BcXASJp.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MBC5.ae",
+      "number": 5601014,
+      "name": "MBC 5",
+      "logo": "https://i.imgur.com/fRWaDyF.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
+      "categories": [
+        "family"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MBCBollywood.ae",
+      "number": 5601015,
+      "name": "MBC Bollywood",
+      "logo": "https://i.imgur.com/TTAGFHG.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MBCDrama.ae",
+      "number": 5601016,
+      "name": "MBC Drama",
+      "logo": "https://i.imgur.com/g5PWnqp.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MBCFM.ae",
+      "number": 5601017,
+      "name": "MBC FM",
+      "logo": "https://i.imgur.com/lF8UxvR.png",
+      "url": "https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MBCPersia.ae",
+      "number": 5601018,
+      "name": "MBC Persia",
+      "logo": "https://i.imgur.com/4FXiyjn.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "وتبقى ليلة موسم 1 حلقة 78",
+          "start": "2026-10-22T09:15:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "فيلمز & ستارز",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "حلم أشرف موسم 2 حلقة 156",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T10:59:00.000Z"
+        },
+        {
+          "title": "حلم أشرف موسم 2 حلقة 157",
+          "start": "2026-10-22T10:59:00.000Z",
+          "stop": "2026-10-22T11:29:00.000Z"
+        },
+        {
+          "title": "حلم أشرف موسم 2 حلقة 158",
+          "start": "2026-10-22T11:29:00.000Z",
+          "stop": "2026-10-22T11:56:00.000Z"
+        },
+        {
+          "title": "حلم أشرف موسم 2 حلقة 159",
+          "start": "2026-10-22T11:56:00.000Z",
+          "stop": "2026-10-22T12:22:00.000Z"
+        },
+        {
+          "title": "حلم أشرف موسم 2 حلقة 160",
+          "start": "2026-10-22T12:22:00.000Z",
+          "stop": "2026-10-22T12:56:00.000Z"
+        },
+        {
+          "title": "حلم أشرف موسم 2 حلقة 161",
+          "start": "2026-10-22T12:56:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "حلم أشرف موسم 2 حلقة 162",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:02:00.000Z"
+        },
+        {
+          "title": "حلم أشرف موسم 2 حلقة 163",
+          "start": "2026-10-22T14:02:00.000Z",
+          "stop": "2026-10-22T14:34:00.000Z"
+        },
+        {
+          "title": "حلم أشرف موسم 2 حلقة 164",
+          "start": "2026-10-22T14:34:00.000Z",
+          "stop": "2026-10-22T14:59:00.000Z"
+        },
+        {
+          "title": "حلم أشرف موسم 2 حلقة 165",
+          "start": "2026-10-22T14:59:00.000Z",
+          "stop": "2026-10-22T15:24:00.000Z"
+        },
+        {
+          "title": "المحتالون موسم 1 حلقة 105",
+          "start": "2026-10-22T15:24:00.000Z",
+          "stop": "2026-10-22T15:58:00.000Z"
+        },
+        {
+          "title": "المحتالون موسم 1 حلقة 106",
+          "start": "2026-10-22T15:58:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "المدينة البعيدة",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:06:00.000Z"
+        },
+        {
+          "title": "المدينة البعيدة",
+          "start": "2026-10-22T17:06:00.000Z",
+          "stop": "2026-10-22T17:35:00.000Z"
+        },
+        {
+          "title": "باني بت: ذا جريت بيتريال",
+          "start": "2026-10-22T17:35:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "نوب",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T22:35:00.000Z"
+        },
+        {
+          "title": "المحتالون موسم 1 حلقة 105",
+          "start": "2026-10-22T22:35:00.000Z",
+          "stop": "2026-10-22T23:07:00.000Z"
+        },
+        {
+          "title": "المحتالون موسم 1 حلقة 106",
+          "start": "2026-10-22T23:07:00.000Z",
+          "stop": "2026-10-22T23:35:00.000Z"
+        },
+        {
+          "title": "المدينة البعيدة",
+          "start": "2026-10-22T23:35:00.000Z",
+          "stop": "2026-10-23T00:08:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "NourTV.ae",
+      "number": 5601019,
+      "name": "Nour TV",
+      "logo": null,
+      "url": "https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PeaceTVBangla.ae",
+      "number": 5601020,
+      "name": "Peace TV Bangla",
+      "logo": "https://i.imgur.com/1ztVXUi.png",
+      "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PeaceTVChinese.ae",
+      "number": 5601021,
+      "name": "Peace TV Chinese",
+      "logo": "https://github.com/fawazahmed0/tiger/raw/master/peace/chinese.jpg",
+      "url": "https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PeaceTVEnglish.ae",
+      "number": 5601022,
+      "name": "Peace TV English",
+      "logo": "https://i.imgur.com/rjgCM2B.png",
+      "url": "https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PeaceTVUrdu.ae",
+      "number": 5601023,
+      "name": "Peace TV Urdu",
+      "logo": "https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg",
+      "url": "https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PMC.ae",
+      "number": 5601024,
+      "name": "PMC",
+      "logo": "https://i.imgur.com/AbrHI7K.png",
+      "url": "https://pmchls.wns.live/hls/stream.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PMCRoyale.ae",
+      "number": 5601025,
+      "name": "PMC Royale",
+      "logo": null,
+      "url": "https://pmcrohls.wns.live/hls/stream.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Pulse95Radio.ae",
+      "number": 5601026,
+      "name": "Pulse95 Radio",
+      "logo": "https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png",
+      "url": "https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Sharjah2.ae",
+      "number": 5601027,
+      "name": "Sharjah 2",
+      "logo": "https://i.imgur.com/Wd3Xvd1.png",
+      "url": "https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SharjahRadio.ae",
+      "number": 5601028,
+      "name": "Sharjah Radio",
+      "logo": "https://i.imgur.com/q7GGALe.png",
+      "url": "https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SharjahRadioQuran.ae",
+      "number": 5601029,
+      "name": "Sharjah Radio Quran",
+      "logo": "https://i.imgur.com/MxZlOvc.png",
+      "url": "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SharjahTV.ae",
+      "number": 5601030,
+      "name": "Sharjah TV",
+      "logo": "https://i.imgur.com/Oz2bPOt.png",
+      "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SkyNewsArabia.ae",
+      "number": 5601031,
+      "name": "Sky News Arabia",
+      "logo": "https://i.imgur.com/SvjU4h6.png",
+      "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SkyNewsArabiaVertical.ae",
+      "number": 5601032,
+      "name": "Sky News Arabia Vertical",
+      "logo": "https://i.imgur.com/FjtzQQs.png",
+      "url": "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SpacetoonArabic.ae",
+      "number": 5601033,
+      "name": "Spacetoon Arabic",
+      "logo": null,
+      "url": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8",
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "WatarRadio.ae",
+      "number": 5601034,
+      "name": "Watar Radio",
+      "logo": "https://maraya.faulio.com/storage/mediagallery/33/d7/fullhd_b25ca838c984b6ee2a9a254560f1e7bc1b04aa33.png",
+      "url": "https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlMashhad.ae",
+      "number": 5601036,
+      "name": "Al Mashhad",
+      "logo": "https://i.imgur.com/6G6fxs5.png",
+      "url": "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CartoonNetworkArabic.ae",
+      "number": 5601037,
+      "name": "Cartoon Network Arabic",
+      "logo": null,
+      "url": "http://149.100.11.252:8000/play/a056/index.m3u8",
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "NickelodeonArabia.ae",
+      "number": 5601038,
+      "name": "Nickelodeon Arabia",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "1080i",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "StarWorldMiddleEast.ae",
+      "number": 5601039,
+      "name": "Star World Middle East",
+      "logo": "https://i.imgur.com/TD8d1eQ.png",
+      "url": "http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "NTVUAEHD.ae",
+      "number": 5601040,
+      "name": "NTV UAE HD",
+      "logo": "https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",
+      "url": "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Fatafeat.ae",
+      "number": 5601041,
+      "name": "Fatafeat",
+      "logo": "https://i.imgur.com/jCsUXTk.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8",
+      "categories": [
+        "cooking"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "ذا بالس ويز فرانسين",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "بلومبيرج بريف",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "بلومبرج سيرفيلانس",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "بلومبيرج أوبن إنترست",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "ذا ديفيد روبنشتاين شو (موسم 12، حلقة2)",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "بلومبرج نيكست أفريقيا",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "بلومبرج تكنولوجي",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "بلومبرج ريل ييلد",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "بلومبيرج: بلانس أوف باور",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "بلومبيرج بيزنس ويك",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "بلومبرج : ذا كلوز",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "MBC3.ae",
+      "number": 5601042,
+      "name": "MBC 3",
+      "logo": "https://i.imgur.com/PVt8OPN.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MBCPlusPower.ae",
+      "number": 5601043,
+      "name": "MBC+ Power",
+      "logo": "https://i.imgur.com/SWa6PX4.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MBCPlusVariety.ae",
+      "number": 5601044,
+      "name": "MBC+ Variety",
+      "logo": "https://i.imgur.com/SfA0YaR.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "NickJrArabia.ae",
+      "number": 5601045,
+      "name": "Nick Jr. Arabia",
+      "logo": null,
+      "url": "http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "NicktoonsArabia.ae",
+      "number": 5601046,
+      "name": "Nicktoons Arabia",
+      "logo": null,
+      "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "1080i",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlYawm.ae",
+      "number": 5601047,
+      "name": "Al Yawm",
+      "logo": "https://i.imgur.com/0HYTK6w.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Cinema1.ae",
+      "number": 5601048,
+      "name": "Cinema 1",
+      "logo": "https://i.imgur.com/qvfmqE1.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "540p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Cinema2.ae",
+      "number": 5601049,
+      "name": "Cinema 2",
+      "logo": "https://i.imgur.com/rOvgTZf.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "540p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Fann.ae",
+      "number": 5601050,
+      "name": "Fann",
+      "logo": "https://i.imgur.com/bQWhS0W.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "StarMoviesMiddleEast.ae",
+      "number": 5601051,
+      "name": "Star Movies Middle East",
+      "logo": "https://i.imgur.com/JhT3k6R.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "إيليانز",
+          "start": "2026-10-22T07:45:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "ذا منيو",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:45:00.000Z"
+        },
+        {
+          "title": "ماري",
+          "start": "2026-10-22T11:45:00.000Z",
+          "stop": "2026-10-22T13:10:00.000Z"
+        },
+        {
+          "title": "ذا آيس رود",
+          "start": "2026-10-22T13:10:00.000Z",
+          "stop": "2026-10-22T14:55:00.000Z"
+        },
+        {
+          "title": "هوتيل أرتميس",
+          "start": "2026-10-22T14:55:00.000Z",
+          "stop": "2026-10-22T16:25:00.000Z"
+        },
+        {
+          "title": "كود إيت",
+          "start": "2026-10-22T16:25:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "إيليان ريزيريكشن",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "كينجس أوف ايجيبت",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "OSNFamily.ae",
+      "number": 5601052,
+      "name": "OSN Family",
+      "logo": "https://i.imgur.com/UHKrdBL.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8",
+      "categories": [
+        "family"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "OSNMezze.ae",
+      "number": 5601053,
+      "name": "OSN Mezze",
+      "logo": "https://i.imgur.com/BGypWYj.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8",
+      "categories": [
+        "documentary"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "OSNMoviesAction.ae",
+      "number": 5601054,
+      "name": "OSN Movies Action",
+      "logo": "https://i.imgur.com/uOzyKup.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "شيرلوك هولمز: أيه غيم أوف شادوز",
+          "start": "2026-10-22T07:25:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "جاستيس ليغ",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "شازام",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T13:40:00.000Z"
+        },
+        {
+          "title": "أكوامان",
+          "start": "2026-10-22T13:40:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "عودة باتمان - باتمان ريتيرنز",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T18:05:00.000Z"
+        },
+        {
+          "title": "بودي أوف لايز",
+          "start": "2026-10-22T18:05:00.000Z",
+          "stop": "2026-10-22T20:15:00.000Z"
+        },
+        {
+          "title": "ون فور ذا موني",
+          "start": "2026-10-22T20:15:00.000Z",
+          "stop": "2026-10-22T21:50:00.000Z"
+        },
+        {
+          "title": "جورني تو ذا سنتر أوف ذا إرث",
+          "start": "2026-10-22T21:50:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "OSNMoviesHollywood.ae",
+      "number": 5601055,
+      "name": "OSN Movies Hollywood",
+      "logo": "https://i.imgur.com/ygywH3O.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "OSNMoviesPremiere.ae",
+      "number": 5601056,
+      "name": "OSN Movies Premiere",
+      "logo": "https://i.imgur.com/2MomHqn.png",
+      "url": "http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "جون ويك: الجزء 4",
+          "start": "2026-10-22T07:55:00.000Z",
+          "stop": "2026-10-22T10:40:00.000Z"
+        },
+        {
+          "title": "ذا لاست فوياج أوف ذا ديميتر",
+          "start": "2026-10-22T10:40:00.000Z",
+          "stop": "2026-10-22T12:35:00.000Z"
+        },
+        {
+          "title": "حيوات سابقة - باست لايفز",
+          "start": "2026-10-22T12:35:00.000Z",
+          "stop": "2026-10-22T14:25:00.000Z"
+        },
+        {
+          "title": "بيردس أوف براي",
+          "start": "2026-10-22T14:25:00.000Z",
+          "stop": "2026-10-22T16:15:00.000Z"
+        },
+        {
+          "title": "ذا ويتشز",
+          "start": "2026-10-22T16:15:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "ماي ديد فريند زوي",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T19:40:00.000Z"
+        },
+        {
+          "title": "ميكي 17",
+          "start": "2026-10-22T19:40:00.000Z",
+          "stop": "2026-10-22T21:55:00.000Z"
+        },
+        {
+          "title": "نو أذر تشويس",
+          "start": "2026-10-22T21:55:00.000Z",
+          "stop": "2026-10-23T00:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "OSNSeriesPrime.ae",
+      "number": 5601057,
+      "name": "OSN Series Prime",
+      "logo": "https://i.imgur.com/5UO3QHi.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "OSNShowcase.ae",
+      "number": 5601058,
+      "name": "OSN Showcase",
+      "logo": "https://i.imgur.com/o43yDem.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "من الأرض إلى القمر - فروم ذي إيرث تو ذا مون",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:55:00.000Z"
+        },
+        {
+          "title": "اكبح حماسك - كيرب يور إنثوزيازم",
+          "start": "2026-10-22T09:55:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "اكبح حماسك - كيرب يور إنثوزيازم",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "فييب",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "باري",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "غرفة 104 - روم 104",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "غرفة 104 - روم 104",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "فلايت أوف ذا كونكوردز",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "فلايت أوف ذا كونكوردز",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "إرما فيب",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "من الأرض إلى القمر - فروم ذي إيرث تو ذا مون",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "اكبح حماسك - كيرب يور إنثوزيازم",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "فييب",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "باري",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "اللوتس الأبيض - ذا وايت لوتس",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "لايف، لاري آند ذا برسوت أوف أنهابينس",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:35:00.000Z"
+        },
+        {
+          "title": "لايف، لاري آند ذا برسوت أوف أنهابينس",
+          "start": "2026-10-22T19:35:00.000Z",
+          "stop": "2026-10-22T20:10:00.000Z"
+        },
+        {
+          "title": "روم",
+          "start": "2026-10-22T20:10:00.000Z",
+          "stop": "2026-10-22T21:10:00.000Z"
+        },
+        {
+          "title": "تشيلين آيلاند",
+          "start": "2026-10-22T21:10:00.000Z",
+          "stop": "2026-10-22T21:35:00.000Z"
+        },
+        {
+          "title": "تشيلين آيلاند",
+          "start": "2026-10-22T21:35:00.000Z",
+          "stop": "2026-10-22T22:05:00.000Z"
+        },
+        {
+          "title": "اللوتس الأبيض - ذا وايت لوتس",
+          "start": "2026-10-22T22:05:00.000Z",
+          "stop": "2026-10-22T23:05:00.000Z"
+        },
+        {
+          "title": "نيكي غلايزر: سمداي يول داي",
+          "start": "2026-10-22T23:05:00.000Z",
+          "stop": "2026-10-23T00:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "OSNYahala.ae",
+      "number": 5601059,
+      "name": "OSN Yahala",
+      "logo": "https://i.imgur.com/FHyYEDC.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "OSNYahalaBilArabi.ae",
+      "number": 5601060,
+      "name": "OSN Yahala Bil Arabi",
+      "logo": "https://i.imgur.com/963jtZb.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlSafwa.ae",
+      "number": 5601061,
+      "name": "Al Safwa",
+      "logo": "https://i.imgur.com/bMk4O5E.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8",
+      "categories": [
+        "news",
+        "culture"
+      ],
+      "quality": "540p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "OSNShowcaseClassics.ae",
+      "number": 5601062,
+      "name": "OSN Showcase Classics",
+      "logo": "https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "code": "GQ",
+  "name": "Equatorial Guinea",
+  "channels": [
+    {
+      "id": "SolTV.gq",
+      "number": 15901000,
+      "name": "SolTV",
+      "logo": "https://i.imgur.com/TJHk6Va.png",
+      "url": "https://stream.solmediaeg.com/soltv/soltv.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVGEInternacional.gq",
+      "number": 15901002,
+      "name": "TVGE Internacional",
+      "logo": "https://i.imgur.com/nwaiGER.png",
+      "url": "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

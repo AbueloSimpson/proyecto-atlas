@@ -1,0 +1,1947 @@
+{
+  "code": "QA",
+  "name": "Qatar",
+  "channels": [
+    {
+      "id": "AlArabyTV2.qa",
+      "number": 6101000,
+      "name": "Al Araby TV 2",
+      "logo": "https://i.imgur.com/Gp5mNea.png",
+      "url": "https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlArabyTV.qa",
+      "number": 6101001,
+      "name": "Al Araby TV",
+      "logo": "https://i.imgur.com/YMqWEe4.png",
+      "url": "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlJazeera2.qa",
+      "number": 6101002,
+      "name": "Al Jazeera 2",
+      "logo": "https://i.imgur.com/miq8O1Q.png",
+      "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "شبكات",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:45:00.000Z"
+        },
+        {
+          "title": "النشرة الرياضية",
+          "start": "2026-10-22T18:45:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:05:00.000Z"
+        },
+        {
+          "title": "من واشنطن",
+          "start": "2026-10-22T19:05:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "ما وراء الخبر",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T22:05:00.000Z"
+        },
+        {
+          "title": "سيناريوهات",
+          "start": "2026-10-22T22:05:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-23T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "AlJazeera.qa",
+      "number": 6101003,
+      "name": "Al Jazeera",
+      "logo": "https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540",
+      "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T08:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T22:05:00.000Z"
+        },
+        {
+          "title": "ساعة نقاش",
+          "start": "2026-10-22T22:05:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "نشرة الأخبار",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "AlJazeeraMubasher24.qa",
+      "number": 6101004,
+      "name": "Al Jazeera Mubasher 24",
+      "logo": "https://i.imgur.com/DfJI4t5.png",
+      "url": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlJazeeraMubasher.qa",
+      "number": 6101005,
+      "name": "Al Jazeera Mubasher",
+      "logo": "https://i.imgur.com/DfJI4t5.png",
+      "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlJazeeraMubasherBroadcast2.qa",
+      "number": 6101006,
+      "name": "Al Jazeera Mubasher Broadcast 2",
+      "logo": "https://i.imgur.com/DfJI4t5.png",
+      "url": "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlkassFour.qa",
+      "number": 6101007,
+      "name": "Alkass Four",
+      "logo": "https://i.imgur.com/iDL65Wu.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "أخبار",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "جرايد",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "تواصل",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا للنخبة",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "جولمانيا",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "أخبار",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:15:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا للنخبة",
+          "start": "2026-10-22T13:15:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا 2",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا 2",
+          "start": "2026-10-22T18:15:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "AlkassOne.qa",
+      "number": 6101008,
+      "name": "Alkass One",
+      "logo": "https://i.imgur.com/10mmlha.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlkassSHOOF2.qa",
+      "number": 6101009,
+      "name": "Alkass SHOOF 2",
+      "logo": "https://shoof.alkass.net/assets/images/shoof2.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlkassSHOOF.qa",
+      "number": 6101010,
+      "name": "Alkass SHOOF",
+      "logo": "https://shoof.alkass.net/assets/images/shoof.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlkassSix.qa",
+      "number": 6101011,
+      "name": "Alkass Six",
+      "logo": "https://i.imgur.com/CrPSPSC.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "أخبار",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "جرايد",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "تواصل",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا للنخبة",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "جولمانيا",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "أخبار",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:15:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا للنخبة",
+          "start": "2026-10-22T13:15:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا 2",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا 2",
+          "start": "2026-10-22T18:15:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "AlkassThree.qa",
+      "number": 6101012,
+      "name": "Alkass Three",
+      "logo": "https://i.imgur.com/d57BdFh.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlkassTwo.qa",
+      "number": 6101013,
+      "name": "Alkass Two",
+      "logo": "https://i.imgur.com/8w61kFX.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlMaarefTV.qa",
+      "number": 6101014,
+      "name": "Al Maaref TV",
+      "logo": "https://i.imgur.com/QFnztgo.png",
+      "url": "https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlRayyanOldTV.qa",
+      "number": 6101015,
+      "name": "Al Rayyan Old TV",
+      "logo": "https://i.imgur.com/4qB5iN0.png",
+      "url": "https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlRayyanTV.qa",
+      "number": 6101016,
+      "name": "Al Rayyan TV",
+      "logo": "https://i.imgur.com/Ts3RjTV.png",
+      "url": "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "QatarTelevision2.qa",
+      "number": 6101018,
+      "name": "Qatar Television 2",
+      "logo": "https://i.imgur.com/iWJxDUm.png",
+      "url": "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "QatarTelevision.qa",
+      "number": 6101019,
+      "name": "Qatar Television",
+      "logo": "https://i.imgur.com/N5RB4sp.png",
+      "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beIN4K.qa",
+      "number": 6101020,
+      "name": "beIN 4K",
+      "logo": "https://i.imgur.com/TTxh9tZ.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "2160p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Newcastle United v Aston Villa - English Premier League 2026/2027",
+          "start": "2026-10-22T09:04:00.000Z",
+          "stop": "2026-10-22T11:02:00.000Z"
+        },
+        {
+          "title": "Leeds United v Manchester United - English Premier League 2026/2027",
+          "start": "2026-10-22T11:02:00.000Z",
+          "stop": "2026-10-22T12:59:00.000Z"
+        },
+        {
+          "title": "Main Race - F1 Singapore Grand Prix - FIA Formula 1 World Championship 2026",
+          "start": "2026-10-22T12:59:00.000Z",
+          "stop": "2026-10-22T15:15:00.000Z"
+        },
+        {
+          "title": "Everton v Chelsea - English Premier League 2026/2027",
+          "start": "2026-10-22T15:15:00.000Z",
+          "stop": "2026-10-22T17:11:00.000Z"
+        },
+        {
+          "title": "Newcastle United v Aston Villa - English Premier League 2026/2027",
+          "start": "2026-10-22T17:11:00.000Z",
+          "stop": "2026-10-22T19:14:00.000Z"
+        },
+        {
+          "title": "Leeds United v Manchester United - English Premier League 2026/2027",
+          "start": "2026-10-22T19:14:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Main Race - F1 Singapore Grand Prix - FIA Formula 1 World Championship 2026",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T23:16:00.000Z"
+        },
+        {
+          "title": "Everton v Chelsea - English Premier League 2026/2027",
+          "start": "2026-10-22T23:16:00.000Z",
+          "stop": "2026-10-23T01:12:00.000Z"
+        },
+        {
+          "title": "Newcastle United v Aston Villa - English Premier League 2026/2027",
+          "start": "2026-10-23T01:12:00.000Z",
+          "stop": "2026-10-23T03:15:00.000Z"
+        },
+        {
+          "title": "Leeds United v Manchester United - English Premier League 2026/2027",
+          "start": "2026-10-23T03:15:00.000Z",
+          "stop": "2026-10-23T04:59:00.000Z"
+        },
+        {
+          "title": "Everton v Chelsea - English Premier League 2026/2027",
+          "start": "2026-10-23T04:59:00.000Z",
+          "stop": "2026-10-23T07:00:00.000Z"
+        },
+        {
+          "title": "Newcastle United v Aston Villa - English Premier League 2026/2027",
+          "start": "2026-10-23T07:00:00.000Z",
+          "stop": "2026-10-23T08:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "QatarTVTheHolyQuran.qa",
+      "number": 6101021,
+      "name": "Qatar TV The Holy Quran",
+      "logo": "https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg",
+      "url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "QBC.qa",
+      "number": 6101022,
+      "name": "QBC",
+      "logo": "https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg",
+      "url": "https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8",
+      "categories": [
+        "business",
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSports1.qa",
+      "number": 6101024,
+      "name": "beIN Sports 1",
+      "logo": "https://i.imgur.com/Vtk2cGI.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Almaty Day 4",
+          "start": "2026-10-22T06:30:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Djokovic v Nadal 2009",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Almaty Evening 4",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Sampras v Kuerten 2000",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Federer v Nadal 2010",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Federer v Nadal 2013",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "Djokovic's Miami 3-peat",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T20:45:00.000Z"
+        },
+        {
+          "title": "Champions of Miami 2018-2019",
+          "start": "2026-10-22T20:45:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Episode Number 41",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "Brussels Day 4",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-23T00:30:00.000Z"
+        },
+        {
+          "title": "Almaty Day 4",
+          "start": "2026-10-23T00:30:00.000Z",
+          "stop": "2026-10-23T05:00:00.000Z"
+        },
+        {
+          "title": "Almaty Evening 4",
+          "start": "2026-10-23T05:00:00.000Z",
+          "stop": "2026-10-23T06:30:00.000Z"
+        },
+        {
+          "title": "Almaty Day QFs",
+          "start": "2026-10-23T06:30:00.000Z",
+          "stop": "2026-10-23T13:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beINSports2.qa",
+      "number": 6101025,
+      "name": "beIN Sports 2",
+      "logo": "https://i.imgur.com/vUJZSvs.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSports3.qa",
+      "number": 6101026,
+      "name": "beIN Sports 3",
+      "logo": "https://i.imgur.com/UYSMao3.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSports4.qa",
+      "number": 6101027,
+      "name": "beIN Sports 4",
+      "logo": "https://i.imgur.com/vwAgJNi.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSports5.qa",
+      "number": 6101028,
+      "name": "beIN Sports 5",
+      "logo": "https://i.imgur.com/2Rha5aY.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSports6.qa",
+      "number": 6101029,
+      "name": "beIN Sports 6",
+      "logo": "https://i.imgur.com/0wBdLYb.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Australia vs Chile - FIFA U-17 Women's World Cup 2026",
+          "start": "2026-10-22T08:30:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Sporting CP vs LASK - UEFA Champions League 2026-2027 - MD3",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Japan vs France - FIFA U-17 Women's World Cup 2026",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Porto vs PSV - UEFA Champions League 2026-2027 - MD3",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T16:35:00.000Z"
+        },
+        {
+          "title": "Ararat-Armenia vs AZ - UEFA Europa League 2026/2027 - MD 3",
+          "start": "2026-10-22T16:35:00.000Z",
+          "stop": "2026-10-22T18:50:00.000Z"
+        },
+        {
+          "title": "Celtic vs Celta de Vigo - UEFA Europa League 2026/2027 - MD 3",
+          "start": "2026-10-22T18:50:00.000Z",
+          "stop": "2026-10-22T18:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beINSports7.qa",
+      "number": 6101030,
+      "name": "beIN Sports 7",
+      "logo": "https://i.imgur.com/iODFwZi.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Gauthier Onclin (BEL) vs Jan-Lennard Struff (GER) - ATP 250 BNP Paribas Fortis European Open 2026",
+          "start": "2026-10-22T08:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Jacob Fearnley (GBR) vs Hugo Gaston (FRA) - ATP 250 BNP Paribas Fortis European Open 2026",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Raphael Collignon (BEL) vs Jiri Lehecka (CZE) - ATP 250 BNP Paribas Fortis European Open 2026",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "David Goffin (BEL) vs Alex Michelsen (USA) - ATP 250 BNP Paribas Fortis European Open 2026",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Damir Dzumhur (BIH) vs Zizou Bergs (BEL) - ATP 250 BNP Paribas Fortis European Open 2026",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Atlanta vs Golden State - Finals-Game 2 - Women's National Basketball Association - WNBA",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Sete vs Chaumont - Alterna Volstar Volleyball French league",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beINSports8.qa",
+      "number": 6101031,
+      "name": "beIN Sports 8",
+      "logo": "https://i.imgur.com/CaFEyVn.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSports9.qa",
+      "number": 6101032,
+      "name": "beIN Sports 9",
+      "logo": "https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Longines Global Champions Tour - Mexico City Jumping - GCL R2 – Competition Team",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Longines Global Champions Tour - Mexico City Jumping - Trofeo banorte Against the clock with Jump Of",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T12:45:00.000Z"
+        },
+        {
+          "title": "Longines Global Champions Tour - Mexico City Jumping - Grand Prix",
+          "start": "2026-10-22T12:45:00.000Z",
+          "stop": "2026-10-22T15:20:00.000Z"
+        },
+        {
+          "title": "Longines Global Champions Tour - Cairo Round Jumping - Round 1 Competition Team",
+          "start": "2026-10-22T15:20:00.000Z",
+          "stop": "2026-10-22T17:15:00.000Z"
+        },
+        {
+          "title": "GCL R2 – Competition Team - Shanghai Tour Highlights",
+          "start": "2026-10-22T17:15:00.000Z",
+          "stop": "2026-10-22T18:05:00.000Z"
+        },
+        {
+          "title": "Longines Global Champions Tour - Cairo Round Jumping - Round 2 Competition Team",
+          "start": "2026-10-22T18:05:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "HL – CSI5* - Against the Coolock with Jump Off",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beINSportsEnglish1.qa",
+      "number": 6101033,
+      "name": "beIN Sports English 1",
+      "logo": "https://i.imgur.com/uqVwDrB.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSports.qa",
+      "number": 6101036,
+      "name": "beIN Sports",
+      "logo": "https://i.imgur.com/RLrMBlm.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Morning Session - World Athletics Indoor Champions 2026",
+          "start": "2026-10-22T06:45:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Caen vs Paris - Daikin StarLigue - French Handball - 2026",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Morocco vs Germany - FIFA U-17 Women's World Cup 2026",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Evening Session - World Athletics Indoor Champions 2026",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T18:10:00.000Z"
+        },
+        {
+          "title": "Montpellier vs Limoges - Daikin StarLigue - French Handball - 2026",
+          "start": "2026-10-22T18:10:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "QAT vs IRI - Padel - Asian Games Aichi-Nagoya 2026 - M",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T21:15:00.000Z"
+        },
+        {
+          "title": "PHI vs INA - Volleyball Men's - Asian Games Aichi-Nagoya 2026",
+          "start": "2026-10-22T21:15:00.000Z",
+          "stop": "2026-10-22T23:25:00.000Z"
+        },
+        {
+          "title": "Archery - Recurve Team Final - Asian Games Aichi-Nagoya 2026 - M",
+          "start": "2026-10-22T23:25:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "THA vs QAT - Volleyball Men's - M - Classification (5-8th) - Asian Games Aichi-Nagoya 2026",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T03:15:00.000Z"
+        },
+        {
+          "title": "Montpellier vs Limoges - Daikin StarLigue - French Handball - 2026",
+          "start": "2026-10-23T03:15:00.000Z",
+          "stop": "2026-10-23T05:00:00.000Z"
+        },
+        {
+          "title": "QAT vs IRI - Padel - Asian Games Aichi-Nagoya 2026 - M",
+          "start": "2026-10-23T05:00:00.000Z",
+          "stop": "2026-10-23T06:30:00.000Z"
+        },
+        {
+          "title": "Morning Session - World Athletics Indoor Champions 2026",
+          "start": "2026-10-23T06:30:00.000Z",
+          "stop": "2026-10-23T10:35:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Baraem.qa",
+      "number": 6101037,
+      "name": "Baraem",
+      "logo": "https://i.imgur.com/7woV4Cz.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINDrama1.qa",
+      "number": 6101038,
+      "name": "beIN Drama 1",
+      "logo": "https://i.imgur.com/d6AGFro.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINGourmet.qa",
+      "number": 6101039,
+      "name": "beIN Gourmet",
+      "logo": "https://i.imgur.com/Iqvl7GS.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8",
+      "categories": [
+        "cooking"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINMovies1Premiere.qa",
+      "number": 6101040,
+      "name": "beIN Movies 1 Premiere",
+      "logo": "https://i.imgur.com/SmAq8yM.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "لغة الحرب",
+          "start": "2026-10-22T07:29:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "السلاح المجرد",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "تشبث بإيمانك!",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:45:00.000Z"
+        },
+        {
+          "title": "عدالة الجدة",
+          "start": "2026-10-22T12:45:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "السلاح المجرد",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "نشأة لد زبلين",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T17:59:00.000Z"
+        },
+        {
+          "title": "الشريحة القاتلة",
+          "start": "2026-10-22T17:59:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "ربما في ديسمبر",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beINMovies2Action.qa",
+      "number": 6101041,
+      "name": "beIN Movies 2 Action",
+      "logo": "https://i.imgur.com/jMGd93V.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "قطار السرعة",
+          "start": "2026-10-22T07:45:00.000Z",
+          "stop": "2026-10-22T09:59:00.000Z"
+        },
+        {
+          "title": "الرجل العنكبوت المذهل",
+          "start": "2026-10-22T09:59:00.000Z",
+          "stop": "2026-10-22T12:15:00.000Z"
+        },
+        {
+          "title": "الرجل العنكبوت المذهل 2",
+          "start": "2026-10-22T12:15:00.000Z",
+          "stop": "2026-10-22T14:45:00.000Z"
+        },
+        {
+          "title": "قطار السرعة",
+          "start": "2026-10-22T14:45:00.000Z",
+          "stop": "2026-10-22T16:59:00.000Z"
+        },
+        {
+          "title": "أبطال مجهولون",
+          "start": "2026-10-22T16:59:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "المقامر",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beINMovies3Drama.qa",
+      "number": 6101042,
+      "name": "beIN Movies 3 Drama",
+      "logo": "https://i.imgur.com/STmIWSa.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "منزل أبي 2",
+          "start": "2026-10-22T07:44:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "فوق في الجو",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T11:16:00.000Z"
+        },
+        {
+          "title": "منزل أبي",
+          "start": "2026-10-22T11:16:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "منزل أبي 2",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T14:45:00.000Z"
+        },
+        {
+          "title": "مقابلة عائلية",
+          "start": "2026-10-22T14:45:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "12 الأيتام الأقوياء",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "تقليص الحجم",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T20:45:00.000Z"
+        },
+        {
+          "title": "Memoirs of a Geisha",
+          "start": "2026-10-22T20:45:00.000Z",
+          "stop": "2026-10-22T20:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beINMovies4Family.qa",
+      "number": 6101043,
+      "name": "beIN Movies 4 Family",
+      "logo": "https://i.imgur.com/CjFA3mj.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "سبونج بوب: سبونج على اليابسة",
+          "start": "2026-10-22T08:44:00.000Z",
+          "stop": "2026-10-22T10:15:00.000Z"
+        },
+        {
+          "title": "السنافر: القرية المفقودة",
+          "start": "2026-10-22T10:15:00.000Z",
+          "stop": "2026-10-22T11:45:00.000Z"
+        },
+        {
+          "title": "مغامرات إلمو في غروشلاند",
+          "start": "2026-10-22T11:45:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "سبونج بوب: سبونج على اليابسة",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "السنافر: القرية المفقودة",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "الغيوم وكرات اللحم الطائرة",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "سجلات سبايدرويك",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T19:15:00.000Z"
+        },
+        {
+          "title": "السنافر",
+          "start": "2026-10-22T19:15:00.000Z",
+          "stop": "2026-10-22T19:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beINSeries1.qa",
+      "number": 6101044,
+      "name": "beIN Series 1",
+      "logo": "https://i.imgur.com/nCkbPOD.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSeries2.qa",
+      "number": 6101045,
+      "name": "beIN Series 2",
+      "logo": "https://i.imgur.com/c0B8bmf.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSportsNews.qa",
+      "number": 6101046,
+      "name": "beIN Sports News",
+      "logo": "https://i.imgur.com/ZNjQzR5.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Al Hassad",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "All Games",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "News Bulletin",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Al Hassila - 22/10/26",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "All Games",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "News Bulletin",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Special Interview - 22/10/26",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "News Bulletin",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "The summary 1 - 22/10/26",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T14:45:00.000Z"
+        },
+        {
+          "title": "Where Are They ?",
+          "start": "2026-10-22T14:45:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Six O'Clock bulletin",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Al Jawla - Live Studio",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:15:00.000Z"
+        },
+        {
+          "title": "The summary 1 - 22/10/26",
+          "start": "2026-10-22T16:15:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Special Interview - 22/10/26",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "News Bulletin",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "La Liga Highlights 2026/2027 EP.9",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Nine O'Clock bulletin",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Al Jawla",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:15:00.000Z"
+        },
+        {
+          "title": "The summary 1 - 22/10/26",
+          "start": "2026-10-22T19:15:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Special Interview - 22/10/26",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "News Bulletin",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "La Liga Highlights 2026/2027 EP.9",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Numbers",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Al Hassad",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "News Bulletin",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:30:00.000Z"
+        },
+        {
+          "title": "Al Hassila - 23/10/26",
+          "start": "2026-10-22T23:30:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "Numbers",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "Al Hassad",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T02:00:00.000Z"
+        },
+        {
+          "title": "News Bulletin",
+          "start": "2026-10-23T02:00:00.000Z",
+          "stop": "2026-10-23T02:30:00.000Z"
+        },
+        {
+          "title": "La Liga Highlights 2026/2027 EP.9",
+          "start": "2026-10-23T02:30:00.000Z",
+          "stop": "2026-10-23T03:00:00.000Z"
+        },
+        {
+          "title": "Al Hassad",
+          "start": "2026-10-23T03:00:00.000Z",
+          "stop": "2026-10-23T04:00:00.000Z"
+        },
+        {
+          "title": "News Bulletin",
+          "start": "2026-10-23T04:00:00.000Z",
+          "stop": "2026-10-23T04:30:00.000Z"
+        },
+        {
+          "title": "Special Interview - 22/10/26",
+          "start": "2026-10-23T04:30:00.000Z",
+          "stop": "2026-10-23T05:00:00.000Z"
+        },
+        {
+          "title": "News Bulletin",
+          "start": "2026-10-23T05:00:00.000Z",
+          "stop": "2026-10-23T05:30:00.000Z"
+        },
+        {
+          "title": "Al Hassila - 23/10/26",
+          "start": "2026-10-23T05:30:00.000Z",
+          "stop": "2026-10-23T06:00:00.000Z"
+        },
+        {
+          "title": "Numbers",
+          "start": "2026-10-23T06:00:00.000Z",
+          "stop": "2026-10-23T07:00:00.000Z"
+        },
+        {
+          "title": "Al Hassad",
+          "start": "2026-10-23T07:00:00.000Z",
+          "stop": "2026-10-23T08:00:00.000Z"
+        },
+        {
+          "title": "News Bulletin",
+          "start": "2026-10-23T08:00:00.000Z",
+          "stop": "2026-10-23T08:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beINSportsXtra1.qa",
+      "number": 6101047,
+      "name": "beIN Sports Xtra 1",
+      "logo": "https://i.imgur.com/O9lTxQA.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:10:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T16:10:00.000Z",
+          "stop": "2026-10-22T16:20:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T16:20:00.000Z",
+          "stop": "2026-10-22T16:35:00.000Z"
+        },
+        {
+          "title": "OFI vs Bayer 04 Leverkusen - UEFA Europa League 2026/2027 - MD 3",
+          "start": "2026-10-22T16:35:00.000Z",
+          "stop": "2026-10-22T18:50:00.000Z"
+        },
+        {
+          "title": "Omonia Nicosia vs Benfica - UEFA Europa League 2026/2027 - MD 3",
+          "start": "2026-10-22T18:50:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T02:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T02:00:00.000Z",
+          "stop": "2026-10-23T03:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T03:00:00.000Z",
+          "stop": "2026-10-23T04:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T04:00:00.000Z",
+          "stop": "2026-10-23T05:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T05:00:00.000Z",
+          "stop": "2026-10-23T06:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T06:00:00.000Z",
+          "stop": "2026-10-23T07:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T07:00:00.000Z",
+          "stop": "2026-10-23T08:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T08:00:00.000Z",
+          "stop": "2026-10-23T09:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beINSportsXtra2.qa",
+      "number": 6101048,
+      "name": "beIN Sports Xtra 2",
+      "logo": "https://i.imgur.com/08Y2CW1.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:10:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T16:10:00.000Z",
+          "stop": "2026-10-22T16:20:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T16:20:00.000Z",
+          "stop": "2026-10-22T16:35:00.000Z"
+        },
+        {
+          "title": "Dinamo Zagreb vs NEC - UEFA Europa League 2026/2027 - MD 3",
+          "start": "2026-10-22T16:35:00.000Z",
+          "stop": "2026-10-22T18:50:00.000Z"
+        },
+        {
+          "title": "Lillestrøm vs Real Sociedad - UEFA Europa League 2026/2027 - MD 3",
+          "start": "2026-10-22T18:50:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T00:00:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T02:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T02:00:00.000Z",
+          "stop": "2026-10-23T03:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T03:00:00.000Z",
+          "stop": "2026-10-23T04:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T04:00:00.000Z",
+          "stop": "2026-10-23T05:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T05:00:00.000Z",
+          "stop": "2026-10-23T06:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T06:00:00.000Z",
+          "stop": "2026-10-23T07:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T07:00:00.000Z",
+          "stop": "2026-10-23T08:00:00.000Z"
+        },
+        {
+          "title": "beIN SPORTS XTRA For Live And Exclusive Coverage of Premium Sporting Events - October - 2026",
+          "start": "2026-10-23T08:00:00.000Z",
+          "stop": "2026-10-23T09:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "JeemTV.qa",
+      "number": 6101049,
+      "name": "JeemTV",
+      "logo": "https://i.imgur.com/dvCrNQ8.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8",
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlkassEight.qa",
+      "number": 6101050,
+      "name": "Alkass Eight",
+      "logo": "https://i.imgur.com/ADQkn9l.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlkassFive.qa",
+      "number": 6101051,
+      "name": "Alkass Five",
+      "logo": "https://i.imgur.com/6RGNGsM.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "أخبار",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "جرايد",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "عالم السرعة",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "كرة السلة العالمية",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا 2",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "أخبار",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:15:00.000Z"
+        },
+        {
+          "title": "الدوري الماسي لألعاب القوى",
+          "start": "2026-10-22T13:15:00.000Z",
+          "stop": "2026-10-22T15:15:00.000Z"
+        },
+        {
+          "title": "دوري أبطال الخليج للأندية",
+          "start": "2026-10-22T15:15:00.000Z",
+          "stop": "2026-10-22T18:25:00.000Z"
+        },
+        {
+          "title": "أسرار الرياضة",
+          "start": "2026-10-22T18:25:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "بطولة الوصل لكرة السلة",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "AlkassNine.qa",
+      "number": 6101052,
+      "name": "Alkass Nine",
+      "logo": "https://i.imgur.com/HZmyKrS.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlkassSeven.qa",
+      "number": 6101053,
+      "name": "Alkass Seven",
+      "logo": "https://i.imgur.com/3eyHP3S.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "أخبار",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "جرايد",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "عالم السرعة",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "كرة السلة العالمية",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا 2",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "أخبار",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:15:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا للنخبة",
+          "start": "2026-10-22T13:15:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا 2",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        },
+        {
+          "title": "دوري أبطال آسيا 2",
+          "start": "2026-10-22T18:15:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "AlkassTen.qa",
+      "number": 6101054,
+      "name": "Alkass Ten",
+      "logo": "https://i.imgur.com/zbWYks3.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlkassSHOOF3.qa",
+      "number": 6101055,
+      "name": "Alkass SHOOF 3",
+      "logo": "https://shoof.alkass.net/assets/images/shoof3.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSportsXtra3.qa",
+      "number": 6101056,
+      "name": "beIN Sports Xtra 3",
+      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSportsXtra4.qa",
+      "number": 6101057,
+      "name": "beIN Sports Xtra 4",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSportsXtra5.qa",
+      "number": 6101058,
+      "name": "beIN Sports Xtra 5",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSportsXtra6.qa",
+      "number": 6101059,
+      "name": "beIN Sports Xtra 6",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSportsXtra7.qa",
+      "number": 6101060,
+      "name": "beIN Sports Xtra 7",
+      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSportsXtra8.qa",
+      "number": 6101061,
+      "name": "beIN Sports Xtra 8",
+      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "beINSportsXtra9.qa",
+      "number": 6101062,
+      "name": "beIN Sports Xtra 9",
+      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}
