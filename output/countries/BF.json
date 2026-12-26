@@ -1,0 +1,32 @@
+{
+  "code": "BF",
+  "name": "Burkina Faso",
+  "channels": [
+    {
+      "id": "FilinfoTV.bf",
+      "number": 10501001,
+      "name": "Filinfo TV",
+      "logo": "https://i.imgur.com/KG93Tvn.png",
+      "url": "https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RTB3.bf",
+      "number": 10501004,
+      "name": "RTB 3",
+      "logo": "https://i.imgur.com/OFZm8ic.png",
+      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8",
+      "categories": [
+        "culture"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

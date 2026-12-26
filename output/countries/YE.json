@@ -1,0 +1,106 @@
+{
+  "code": "YE",
+  "name": "Yemen",
+  "channels": [
+    {
+      "id": "AlMasirah.ye",
+      "number": 6601000,
+      "name": "Al Masirah",
+      "logo": "https://i.imgur.com/V055t5e.png",
+      "url": "https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlMasirahMubacher.ye",
+      "number": 6601001,
+      "name": "Al Masirah Mubacher",
+      "logo": "https://i.imgur.com/0xHb3XM.jpg",
+      "url": "https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "642p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlSahatTV.ye",
+      "number": 6601002,
+      "name": "Al-Sahat TV",
+      "logo": "https://i.imgur.com/UVndAta.png",
+      "url": "https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "YemenTodayTV.ye",
+      "number": 6601003,
+      "name": "Yemen Today TV",
+      "logo": "https://i.imgur.com/8TzcJu5.png",
+      "url": "https://video.yementdy.tv/hls/yementoday.m3u8",
+      "categories": [],
+      "quality": "480p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AdenTV.ye",
+      "number": 6601005,
+      "name": "Aden TV",
+      "logo": "https://i.imgur.com/ut3fI8D.png",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "YemenShababChannel.ye",
+      "number": 6601006,
+      "name": "Yemen Shabab Channel",
+      "logo": "https://i.imgur.com/H5Oi2NS.png",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8",
+      "categories": [
+        "culture"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AICTV.ye",
+      "number": 6601007,
+      "name": "AIC TV",
+      "logo": "https://i.imgur.com/klCgyAL.png",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlHawyah.ye",
+      "number": 6601008,
+      "name": "Al-Hawyah",
+      "logo": "https://i.imgur.com/PbzccXt.png",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8",
+      "categories": [],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}
