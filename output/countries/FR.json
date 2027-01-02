@@ -1,0 +1,5178 @@
+{
+  "code": "FR",
+  "name": "France",
+  "channels": [
+    {
+      "id": "4Kurd.fr",
+      "number": 1401000,
+      "name": "4Kurd",
+      "logo": null,
+      "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "4Music.fr",
+      "number": 1401001,
+      "name": "4 Music",
+      "logo": null,
+      "url": "https://musichls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Action.fr",
+      "number": 1401003,
+      "name": "Action",
+      "logo": "https://i.imgur.com/Zv9VsVq.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "540p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Freaks",
+          "start": "2026-10-22T09:11:00.000Z",
+          "stop": "2026-10-22T10:55:00.000Z"
+        },
+        {
+          "title": "Opération Delta",
+          "start": "2026-10-22T10:55:00.000Z",
+          "stop": "2026-10-22T12:52:00.000Z"
+        },
+        {
+          "title": "Overdose",
+          "start": "2026-10-22T12:52:00.000Z",
+          "stop": "2026-10-22T14:48:00.000Z"
+        },
+        {
+          "title": "Les rivières pourpres 2 : les anges de l'Apocalypse",
+          "start": "2026-10-22T14:48:00.000Z",
+          "stop": "2026-10-22T16:26:00.000Z"
+        },
+        {
+          "title": "Chouans !",
+          "start": "2026-10-22T16:26:00.000Z",
+          "stop": "2026-10-22T18:50:00.000Z"
+        },
+        {
+          "title": "Il faut sauver le soldat Ryan",
+          "start": "2026-10-22T18:50:00.000Z",
+          "stop": "2026-10-22T21:33:00.000Z"
+        },
+        {
+          "title": "Rogue",
+          "start": "2026-10-22T21:33:00.000Z",
+          "stop": "2026-10-22T23:18:00.000Z"
+        },
+        {
+          "title": "La guerre des polices",
+          "start": "2026-10-22T23:18:00.000Z",
+          "stop": "2026-10-23T00:58:00.000Z"
+        },
+        {
+          "title": "Une vierge chez les morts vivants",
+          "start": "2026-10-23T00:58:00.000Z",
+          "stop": "2026-10-23T02:30:00.000Z"
+        },
+        {
+          "title": "La fille de Dracula",
+          "start": "2026-10-23T02:30:00.000Z",
+          "stop": "2026-10-23T03:00:00.000Z"
+        },
+        {
+          "title": "Fin des programmes",
+          "start": "2026-10-23T03:00:00.000Z",
+          "stop": "2026-10-23T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ADNTVPlus.fr",
+      "number": 1401004,
+      "name": "ADN TV+",
+      "logo": "https://i.imgur.com/HQZQyWt.png",
+      "url": "https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8",
+      "categories": [
+        "animation"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Africa24.fr",
+      "number": 1401005,
+      "name": "Africa 24",
+      "logo": "https://africa24tv.com/wp-content/uploads/2021/09/logo.png",
+      "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Africa24English.fr",
+      "number": 1401006,
+      "name": "Africa 24 English",
+      "logo": "https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png",
+      "url": "https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Africa24Sport.fr",
+      "number": 1401007,
+      "name": "Africa 24 Sport",
+      "logo": "https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1",
+      "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8",
+      "categories": [
+        "news",
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AfricanewsEnglish.fr",
+      "number": 1401008,
+      "name": "Africanews English",
+      "logo": null,
+      "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AfricanewsFrench.fr",
+      "number": 1401009,
+      "name": "Africanews French",
+      "logo": "https://i.imgur.com/5UxU4zc.png",
+      "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AlpedHuezTV.fr",
+      "number": 1401010,
+      "name": "Alpe d'Huez TV",
+      "logo": "https://i.imgur.com/090tCQ5.png",
+      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "BFM2.fr",
+      "number": 1401011,
+      "name": "BFM2",
+      "logo": "https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg",
+      "url": "https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Le direct BFM2",
+          "start": "2026-10-22T07:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Face à face",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Le match d'Arnaud Direct",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T11:45:00.000Z"
+        },
+        {
+          "title": "L'invité d'Arnaud Direct",
+          "start": "2026-10-22T11:45:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "L'invité du Midi BFM",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:15:00.000Z"
+        },
+        {
+          "title": "Le direct BFM2",
+          "start": "2026-10-22T12:15:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "L'intégrale BFM2",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "L'invité de Sonia Mabrouk",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "L'invité d'Hedwige Chevrillon",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "100% Podcasts",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "La nuit BFM2",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-23T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "BFMBusiness.fr",
+      "number": 1401012,
+      "name": "BFM Business",
+      "logo": "https://i.imgur.com/psqIHn4.png",
+      "url": "https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8",
+      "categories": [
+        "business",
+        "news"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "BFMLyon.fr",
+      "number": 1401013,
+      "name": "BFM Lyon",
+      "logo": "https://i.imgur.com/0uiiZRo.png",
+      "url": "https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "BFMTV.fr",
+      "number": 1401014,
+      "name": "BFM TV",
+      "logo": "https://i.imgur.com/YJCcczD.png",
+      "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "BrionnaisTV.fr",
+      "number": 1401015,
+      "name": "Brionnais TV",
+      "logo": "https://i.imgur.com/y94bhqX.jpg",
+      "url": "https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Caillou.fr",
+      "number": 1401016,
+      "name": "Caillou",
+      "logo": "https://i.imgur.com/RgKaoe4.png",
+      "url": "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T09:04:00.000Z",
+          "stop": "2026-10-22T09:31:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T09:31:00.000Z",
+          "stop": "2026-10-22T09:57:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T09:57:00.000Z",
+          "stop": "2026-10-22T10:23:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T10:23:00.000Z",
+          "stop": "2026-10-22T10:49:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T10:49:00.000Z",
+          "stop": "2026-10-22T11:15:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T11:15:00.000Z",
+          "stop": "2026-10-22T11:41:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T11:41:00.000Z",
+          "stop": "2026-10-22T12:07:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T12:07:00.000Z",
+          "stop": "2026-10-22T12:33:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T12:33:00.000Z",
+          "stop": "2026-10-22T12:59:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T12:59:00.000Z",
+          "stop": "2026-10-22T13:26:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T13:26:00.000Z",
+          "stop": "2026-10-22T13:52:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T13:52:00.000Z",
+          "stop": "2026-10-22T14:18:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T14:18:00.000Z",
+          "stop": "2026-10-22T14:44:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T14:44:00.000Z",
+          "stop": "2026-10-22T15:10:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T15:10:00.000Z",
+          "stop": "2026-10-22T15:36:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T15:36:00.000Z",
+          "stop": "2026-10-22T16:02:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T16:02:00.000Z",
+          "stop": "2026-10-22T16:28:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T16:28:00.000Z",
+          "stop": "2026-10-22T16:54:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T16:54:00.000Z",
+          "stop": "2026-10-22T17:21:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T17:21:00.000Z",
+          "stop": "2026-10-22T17:47:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T17:47:00.000Z",
+          "stop": "2026-10-22T18:13:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T18:13:00.000Z",
+          "stop": "2026-10-22T18:39:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T18:39:00.000Z",
+          "stop": "2026-10-22T19:05:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T19:05:00.000Z",
+          "stop": "2026-10-22T19:31:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T19:31:00.000Z",
+          "stop": "2026-10-22T19:57:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T19:57:00.000Z",
+          "stop": "2026-10-22T20:23:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T20:23:00.000Z",
+          "stop": "2026-10-22T20:49:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T20:49:00.000Z",
+          "stop": "2026-10-22T21:16:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T21:16:00.000Z",
+          "stop": "2026-10-22T21:42:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T21:42:00.000Z",
+          "stop": "2026-10-22T22:08:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T22:08:00.000Z",
+          "stop": "2026-10-22T22:34:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T22:34:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:26:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T23:26:00.000Z",
+          "stop": "2026-10-22T23:52:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-22T23:52:00.000Z",
+          "stop": "2026-10-23T00:18:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T00:18:00.000Z",
+          "stop": "2026-10-23T00:44:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T00:44:00.000Z",
+          "stop": "2026-10-23T01:11:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T01:11:00.000Z",
+          "stop": "2026-10-23T01:37:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T01:37:00.000Z",
+          "stop": "2026-10-23T02:03:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T02:03:00.000Z",
+          "stop": "2026-10-23T02:29:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T02:29:00.000Z",
+          "stop": "2026-10-23T02:55:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T02:55:00.000Z",
+          "stop": "2026-10-23T03:21:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T03:21:00.000Z",
+          "stop": "2026-10-23T03:47:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T03:47:00.000Z",
+          "stop": "2026-10-23T04:13:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T04:13:00.000Z",
+          "stop": "2026-10-23T04:39:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T04:39:00.000Z",
+          "stop": "2026-10-23T05:06:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T05:06:00.000Z",
+          "stop": "2026-10-23T05:32:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T05:32:00.000Z",
+          "stop": "2026-10-23T05:58:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T05:58:00.000Z",
+          "stop": "2026-10-23T06:24:00.000Z"
+        },
+        {
+          "title": "Caillou",
+          "start": "2026-10-23T06:24:00.000Z",
+          "stop": "2026-10-23T06:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "CannesLerinsTV.fr",
+      "number": 1401021,
+      "name": "Cannes Lerins TV",
+      "logo": "https://i.imgur.com/atlgnum.png",
+      "url": "https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Lérins actu",
+          "start": "2026-10-22T08:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Lérins Pédagogie",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Direct Lérins",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Rétro Lérins",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Musique Non Stop",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-23T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "CineNanar.fr",
+      "number": 1401022,
+      "name": "Cine Nanar",
+      "logo": "https://i.imgur.com/YnUZd3W.png",
+      "url": "https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Never Back Down - La Révolte",
+          "start": "2026-10-22T08:38:53.000Z",
+          "stop": "2026-10-22T10:24:28.000Z"
+        },
+        {
+          "title": "Battle Drone",
+          "start": "2026-10-22T10:24:28.000Z",
+          "stop": "2026-10-22T12:12:07.000Z"
+        },
+        {
+          "title": "La Division",
+          "start": "2026-10-22T12:12:07.000Z",
+          "stop": "2026-10-22T14:52:22.000Z"
+        },
+        {
+          "title": "Killerman",
+          "start": "2026-10-22T14:52:22.000Z",
+          "stop": "2026-10-22T16:59:20.000Z"
+        },
+        {
+          "title": "TAI CHI HERO",
+          "start": "2026-10-22T16:59:20.000Z",
+          "stop": "2026-10-22T18:58:33.000Z"
+        },
+        {
+          "title": "Far away: les soldats de l'espoir",
+          "start": "2026-10-22T18:58:33.000Z",
+          "stop": "2026-10-22T21:41:58.000Z"
+        },
+        {
+          "title": "HYENA ROAD",
+          "start": "2026-10-22T21:41:58.000Z",
+          "stop": "2026-10-23T00:06:41.000Z"
+        },
+        {
+          "title": "La Prison",
+          "start": "2026-10-23T00:06:41.000Z",
+          "stop": "2026-10-23T02:27:04.000Z"
+        },
+        {
+          "title": "Manipulation Criminelle",
+          "start": "2026-10-23T02:27:04.000Z",
+          "stop": "2026-10-23T04:49:33.000Z"
+        },
+        {
+          "title": "L'Affaire CIA",
+          "start": "2026-10-23T04:49:33.000Z",
+          "stop": "2026-10-23T06:40:11.000Z"
+        },
+        {
+          "title": "Mega Piranha",
+          "start": "2026-10-23T06:40:11.000Z",
+          "stop": "2026-10-23T08:31:48.000Z"
+        }
+      ]
+    },
+    {
+      "id": "CineWestern.fr",
+      "number": 1401025,
+      "name": "Cine Western",
+      "logo": "https://i.imgur.com/tteOFkL.png",
+      "url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Adios Gringo",
+          "start": "2026-10-22T08:51:08.000Z",
+          "stop": "2026-10-22T10:38:54.000Z"
+        },
+        {
+          "title": "Planques toi minable, Trinita arrive...",
+          "start": "2026-10-22T10:38:54.000Z",
+          "stop": "2026-10-22T12:21:33.000Z"
+        },
+        {
+          "title": "A Soldier's Revenge",
+          "start": "2026-10-22T12:21:33.000Z",
+          "stop": "2026-10-22T15:06:06.000Z"
+        },
+        {
+          "title": "Les Vengeurs de l'Ave Maria",
+          "start": "2026-10-22T15:06:06.000Z",
+          "stop": "2026-10-22T16:48:30.000Z"
+        },
+        {
+          "title": "Peyrol le boucanier",
+          "start": "2026-10-22T16:48:30.000Z",
+          "stop": "2026-10-22T18:57:22.000Z"
+        },
+        {
+          "title": "No Name &amp; Dynamite",
+          "start": "2026-10-22T18:57:22.000Z",
+          "stop": "2026-10-22T20:45:32.000Z"
+        },
+        {
+          "title": "Corsicana",
+          "start": "2026-10-22T20:45:32.000Z",
+          "stop": "2026-10-22T22:47:09.000Z"
+        },
+        {
+          "title": "Les Impitoyables",
+          "start": "2026-10-22T22:47:09.000Z",
+          "stop": "2026-10-23T00:39:11.000Z"
+        },
+        {
+          "title": "Le retour de Billy the Kid",
+          "start": "2026-10-23T00:39:11.000Z",
+          "stop": "2026-10-23T01:43:13.000Z"
+        },
+        {
+          "title": "La Charge des Cosaques",
+          "start": "2026-10-23T01:43:13.000Z",
+          "stop": "2026-10-23T03:31:34.000Z"
+        },
+        {
+          "title": "On continue à l'appeller Trinita",
+          "start": "2026-10-23T03:31:34.000Z",
+          "stop": "2026-10-23T05:38:02.000Z"
+        },
+        {
+          "title": "Buckaroo ne pardonne pas",
+          "start": "2026-10-23T05:38:02.000Z",
+          "stop": "2026-10-23T07:21:52.000Z"
+        },
+        {
+          "title": "Bonanza",
+          "start": "2026-10-23T07:21:52.000Z",
+          "stop": "2026-10-23T08:20:31.000Z"
+        },
+        {
+          "title": "Black Killer",
+          "start": "2026-10-23T08:20:31.000Z",
+          "stop": "2026-10-23T10:07:55.000Z"
+        }
+      ]
+    },
+    {
+      "id": "CNews.fr",
+      "number": 1401026,
+      "name": "CNews",
+      "logo": "https://i.imgur.com/sSNhk2g.png",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CStar.fr",
+      "number": 1401027,
+      "name": "C Star",
+      "logo": "https://i.imgur.com/w4kAX1V.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "DBMTV.fr",
+      "number": 1401028,
+      "name": "DBM TV",
+      "logo": "https://i.imgur.com/ab6p2SW.png",
+      "url": "https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EmotionL.fr",
+      "number": 1401029,
+      "name": "Emotion L",
+      "logo": "https://i.imgur.com/MP34aaj.png",
+      "url": "https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Un hiver à Central Park",
+          "start": "2026-10-22T09:43:03.000Z",
+          "stop": "2026-10-22T11:41:07.000Z"
+        },
+        {
+          "title": "Ville-Marie",
+          "start": "2026-10-22T11:41:07.000Z",
+          "stop": "2026-10-22T13:35:32.000Z"
+        },
+        {
+          "title": "Becky",
+          "start": "2026-10-22T13:35:32.000Z",
+          "stop": "2026-10-22T15:24:46.000Z"
+        },
+        {
+          "title": "Présomption d'Innocence",
+          "start": "2026-10-22T15:24:46.000Z",
+          "stop": "2026-10-22T17:10:04.000Z"
+        },
+        {
+          "title": "Love &amp; Radio Star",
+          "start": "2026-10-22T17:10:04.000Z",
+          "stop": "2026-10-22T18:59:23.000Z"
+        },
+        {
+          "title": "Après Lucia",
+          "start": "2026-10-22T18:59:23.000Z",
+          "stop": "2026-10-22T20:57:17.000Z"
+        },
+        {
+          "title": "Le Noël du cœur",
+          "start": "2026-10-22T20:57:17.000Z",
+          "stop": "2026-10-22T22:43:29.000Z"
+        },
+        {
+          "title": "La liberté à tout prix",
+          "start": "2026-10-22T22:43:29.000Z",
+          "stop": "2026-10-23T01:11:30.000Z"
+        },
+        {
+          "title": "La montagne du silence",
+          "start": "2026-10-23T01:11:30.000Z",
+          "stop": "2026-10-23T02:58:55.000Z"
+        },
+        {
+          "title": "Flirt et Passe-Passe",
+          "start": "2026-10-23T02:58:55.000Z",
+          "stop": "2026-10-23T04:46:57.000Z"
+        },
+        {
+          "title": "De l'Italie avec Amore",
+          "start": "2026-10-23T04:46:57.000Z",
+          "stop": "2026-10-23T06:37:25.000Z"
+        },
+        {
+          "title": "Une Pluie sans Fin",
+          "start": "2026-10-23T06:37:25.000Z",
+          "stop": "2026-10-23T08:54:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Equidia.fr",
+      "number": 1401030,
+      "name": "Equidia",
+      "logo": "https://i.imgur.com/QPpbRcZ.png",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EuronewsEnglish.fr",
+      "number": 1401031,
+      "name": "Euronews English",
+      "logo": null,
+      "url": "https://dash4.antik.sk/live/test_euronews/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EuronewsFrench.fr",
+      "number": 1401032,
+      "name": "Euronews French",
+      "logo": "https://i.imgur.com/5A0Wnrv.png",
+      "url": "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EuronewsGerman.fr",
+      "number": 1401033,
+      "name": "Euronews German",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://575b7833.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0RldXRzY2hfSExT/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EuronewsGreek.fr",
+      "number": 1401034,
+      "name": "Euronews Greek",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EuronewsHungarian.fr",
+      "number": 1401035,
+      "name": "Euronews Hungarian",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T08:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T08:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Euronews műsora",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "EuronewsItalian.fr",
+      "number": 1401036,
+      "name": "Euronews Italian",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EuronewsPortuguese.fr",
+      "number": 1401037,
+      "name": "Euronews Portuguese",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EuronewsRussian.fr",
+      "number": 1401038,
+      "name": "Euronews Russian",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EuronewsSpanish.fr",
+      "number": 1401039,
+      "name": "Euronews Spanish",
+      "logo": null,
+      "url": "https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "FashionTVParisLOriginal.fr",
+      "number": 1401040,
+      "name": "FashionTV Paris L'Original",
+      "logo": "https://i.imgur.com/GFTAN5Q.png",
+      "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
+      "categories": [
+        "lifestyle"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "FashionTVSecrets.fr",
+      "number": 1401041,
+      "name": "FashionTV Secrets",
+      "logo": "https://i.ibb.co/fVGJyCC8/w512.png",
+      "url": "https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1",
+      "categories": [
+        "lifestyle"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "France2.fr",
+      "number": 1401042,
+      "name": "France 2",
+      "logo": null,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "France5.fr",
+      "number": 1401043,
+      "name": "France 5",
+      "logo": null,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "France24.fr",
+      "number": 1401044,
+      "name": "France 24",
+      "logo": "https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540",
+      "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "France In Focus",
+          "start": "2026-10-22T09:16:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Bulletin",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T09:45:00.000Z"
+        },
+        {
+          "title": "Introduction",
+          "start": "2026-10-22T09:45:00.000Z",
+          "stop": "2026-10-22T09:46:00.000Z"
+        },
+        {
+          "title": "Reporters",
+          "start": "2026-10-22T09:46:00.000Z",
+          "stop": "2026-10-22T09:58:00.000Z"
+        },
+        {
+          "title": "Fermeture De Tranche",
+          "start": "2026-10-22T09:58:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:15:00.000Z"
+        },
+        {
+          "title": "Introduction",
+          "start": "2026-10-22T10:15:00.000Z",
+          "stop": "2026-10-22T10:16:00.000Z"
+        },
+        {
+          "title": "Arts24",
+          "start": "2026-10-22T10:16:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Bulletin",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T10:45:00.000Z"
+        },
+        {
+          "title": "Introduction",
+          "start": "2026-10-22T10:45:00.000Z",
+          "stop": "2026-10-22T10:46:00.000Z"
+        },
+        {
+          "title": "Focus Semaine",
+          "start": "2026-10-22T10:46:00.000Z",
+          "stop": "2026-10-22T10:51:00.000Z"
+        },
+        {
+          "title": "Sports Matin",
+          "start": "2026-10-22T10:51:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:22:00.000Z"
+        },
+        {
+          "title": "Business",
+          "start": "2026-10-22T11:22:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T11:40:00.000Z"
+        },
+        {
+          "title": "Focus Semaine",
+          "start": "2026-10-22T11:40:00.000Z",
+          "stop": "2026-10-22T11:45:00.000Z"
+        },
+        {
+          "title": "Entre Nous",
+          "start": "2026-10-22T11:45:00.000Z",
+          "stop": "2026-10-22T11:51:00.000Z"
+        },
+        {
+          "title": "French Connections",
+          "start": "2026-10-22T11:51:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:15:00.000Z"
+        },
+        {
+          "title": "Chronique Culture",
+          "start": "2026-10-22T12:15:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T12:45:00.000Z"
+        },
+        {
+          "title": "Tech24",
+          "start": "2026-10-22T12:45:00.000Z",
+          "stop": "2026-10-22T12:50:00.000Z"
+        },
+        {
+          "title": "Focus Semaine",
+          "start": "2026-10-22T12:50:00.000Z",
+          "stop": "2026-10-22T12:57:00.000Z"
+        },
+        {
+          "title": "Fermeture De Tranche",
+          "start": "2026-10-22T12:57:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:42:00.000Z"
+        },
+        {
+          "title": "Across Africa",
+          "start": "2026-10-22T13:42:00.000Z",
+          "stop": "2026-10-22T13:54:00.000Z"
+        },
+        {
+          "title": "Short Cuts",
+          "start": "2026-10-22T13:54:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T14:45:00.000Z"
+        },
+        {
+          "title": "People & Profit",
+          "start": "2026-10-22T14:45:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:15:00.000Z"
+        },
+        {
+          "title": "Introduction",
+          "start": "2026-10-22T15:15:00.000Z",
+          "stop": "2026-10-22T15:16:00.000Z"
+        },
+        {
+          "title": "Arts24",
+          "start": "2026-10-22T15:16:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Bulletin",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T15:45:00.000Z"
+        },
+        {
+          "title": "Introduction",
+          "start": "2026-10-22T15:45:00.000Z",
+          "stop": "2026-10-22T15:46:00.000Z"
+        },
+        {
+          "title": "French Connections",
+          "start": "2026-10-22T15:46:00.000Z",
+          "stop": "2026-10-22T15:52:00.000Z"
+        },
+        {
+          "title": "The Observers",
+          "start": "2026-10-22T15:52:00.000Z",
+          "stop": "2026-10-22T15:58:00.000Z"
+        },
+        {
+          "title": "Fermeture De Tranche",
+          "start": "2026-10-22T15:58:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:15:00.000Z"
+        },
+        {
+          "title": "Top Story",
+          "start": "2026-10-22T16:15:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T16:45:00.000Z"
+        },
+        {
+          "title": "Business Prod B",
+          "start": "2026-10-22T16:45:00.000Z",
+          "stop": "2026-10-22T16:51:00.000Z"
+        },
+        {
+          "title": "Sports Prod B",
+          "start": "2026-10-22T16:51:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:10:00.000Z"
+        },
+        {
+          "title": "The Debate",
+          "start": "2026-10-22T17:10:00.000Z",
+          "stop": "2026-10-22T17:53:00.000Z"
+        },
+        {
+          "title": "Short Cuts",
+          "start": "2026-10-22T17:53:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:20:00.000Z"
+        },
+        {
+          "title": "Sports Prod B",
+          "start": "2026-10-22T18:20:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "News",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T18:45:00.000Z"
+        },
+        {
+          "title": "Truth Or Fake",
+          "start": "2026-10-22T18:45:00.000Z",
+          "stop": "2026-10-22T18:51:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "FrequenceNovelas.fr",
+      "number": 1401046,
+      "name": "Frequence Novelas",
+      "logo": "https://i.imgur.com/fEjNAps.png",
+      "url": "https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Teresa",
+          "start": "2026-10-22T09:09:15.000Z",
+          "stop": "2026-10-22T09:59:57.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-22T09:59:57.000Z",
+          "stop": "2026-10-22T10:50:29.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-22T10:50:29.000Z",
+          "stop": "2026-10-22T11:41:01.000Z"
+        },
+        {
+          "title": "Peau Sauvage",
+          "start": "2026-10-22T11:41:01.000Z",
+          "stop": "2026-10-22T12:35:19.000Z"
+        },
+        {
+          "title": "Peau Sauvage",
+          "start": "2026-10-22T12:35:19.000Z",
+          "stop": "2026-10-22T13:29:55.000Z"
+        },
+        {
+          "title": "Sortilège",
+          "start": "2026-10-22T13:29:55.000Z",
+          "stop": "2026-10-22T14:18:59.000Z"
+        },
+        {
+          "title": "Peau Sauvage",
+          "start": "2026-10-22T14:18:59.000Z",
+          "stop": "2026-10-22T15:13:20.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-22T15:13:20.000Z",
+          "stop": "2026-10-22T16:03:06.000Z"
+        },
+        {
+          "title": "Sortilège",
+          "start": "2026-10-22T16:03:06.000Z",
+          "stop": "2026-10-22T16:52:10.000Z"
+        },
+        {
+          "title": "Peau Sauvage",
+          "start": "2026-10-22T16:52:10.000Z",
+          "stop": "2026-10-22T17:46:32.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-22T17:46:32.000Z",
+          "stop": "2026-10-22T18:36:18.000Z"
+        },
+        {
+          "title": "Sortilège",
+          "start": "2026-10-22T18:36:18.000Z",
+          "stop": "2026-10-22T19:25:22.000Z"
+        },
+        {
+          "title": "Peau Sauvage",
+          "start": "2026-10-22T19:25:22.000Z",
+          "stop": "2026-10-22T20:19:43.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-22T20:19:43.000Z",
+          "stop": "2026-10-22T21:09:29.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-22T21:09:29.000Z",
+          "stop": "2026-10-22T21:59:56.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-22T21:59:56.000Z",
+          "stop": "2026-10-22T22:52:25.000Z"
+        },
+        {
+          "title": "La Vengeance de Veronica",
+          "start": "2026-10-22T22:52:25.000Z",
+          "stop": "2026-10-22T23:45:24.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-22T23:45:24.000Z",
+          "stop": "2026-10-23T00:36:04.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-23T00:36:04.000Z",
+          "stop": "2026-10-23T01:26:43.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-23T01:26:43.000Z",
+          "stop": "2026-10-23T02:17:20.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-23T02:17:20.000Z",
+          "stop": "2026-10-23T03:07:51.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-23T03:07:51.000Z",
+          "stop": "2026-10-23T03:58:20.000Z"
+        },
+        {
+          "title": "La Vengeance de Veronica",
+          "start": "2026-10-23T03:58:20.000Z",
+          "stop": "2026-10-23T04:52:21.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-23T04:52:21.000Z",
+          "stop": "2026-10-23T05:47:04.000Z"
+        },
+        {
+          "title": "Teresa",
+          "start": "2026-10-23T05:47:04.000Z",
+          "stop": "2026-10-23T06:41:27.000Z"
+        },
+        {
+          "title": "Sortilège",
+          "start": "2026-10-23T06:41:27.000Z",
+          "stop": "2026-10-23T07:30:14.000Z"
+        },
+        {
+          "title": "Sortilège",
+          "start": "2026-10-23T07:30:14.000Z",
+          "stop": "2026-10-23T08:21:08.000Z"
+        },
+        {
+          "title": "Sortilège",
+          "start": "2026-10-23T08:21:08.000Z",
+          "stop": "2026-10-23T09:10:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "GenerationsTV.fr",
+      "number": 1401047,
+      "name": "Generations TV",
+      "logo": "https://i.imgur.com/NgBrDMe.png",
+      "url": "https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8",
+      "categories": [],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Gong.fr",
+      "number": 1401048,
+      "name": "Gong",
+      "logo": "https://i.imgur.com/lA9UFMG.png",
+      "url": "https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8",
+      "categories": [
+        "animation"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Gulli.fr",
+      "number": 1401049,
+      "name": "Gulli",
+      "logo": "https://i.imgur.com/kqYssbW.png",
+      "url": "http://99.27.51.147:8080/Gulli/index.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "HANDICAPTV.fr",
+      "number": 1401050,
+      "name": "HANDICAP TV",
+      "logo": "https://i.imgur.com/vXbAeD0.png",
+      "url": "https://srv.webtvmanager.fr:3697/stream/play.m3u8",
+      "categories": [
+        "lifestyle"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "IntoCrime.fr",
+      "number": 1401051,
+      "name": "Into Crime",
+      "logo": "https://i.imgur.com/43at4M2.png",
+      "url": "https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8",
+      "categories": [
+        "documentary"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Criminal Activities",
+          "start": "2026-10-22T09:23:50.000Z",
+          "stop": "2026-10-22T11:10:34.000Z"
+        },
+        {
+          "title": "Wicked Attraction",
+          "start": "2026-10-22T11:10:34.000Z",
+          "stop": "2026-10-22T12:06:18.000Z"
+        },
+        {
+          "title": "Wicked Attraction",
+          "start": "2026-10-22T12:06:18.000Z",
+          "stop": "2026-10-22T13:01:46.000Z"
+        },
+        {
+          "title": "Témoignages d'Expert",
+          "start": "2026-10-22T13:01:46.000Z",
+          "stop": "2026-10-22T13:34:51.000Z"
+        },
+        {
+          "title": "Témoignages d'Expert",
+          "start": "2026-10-22T13:34:51.000Z",
+          "stop": "2026-10-22T14:09:10.000Z"
+        },
+        {
+          "title": "Narcopolis",
+          "start": "2026-10-22T14:09:10.000Z",
+          "stop": "2026-10-22T16:02:43.000Z"
+        },
+        {
+          "title": "The Elite",
+          "start": "2026-10-22T16:02:43.000Z",
+          "stop": "2026-10-22T17:59:43.000Z"
+        },
+        {
+          "title": "Wicked Attraction",
+          "start": "2026-10-22T17:59:43.000Z",
+          "stop": "2026-10-22T18:56:21.000Z"
+        },
+        {
+          "title": "Témoignages d'Expert",
+          "start": "2026-10-22T18:56:21.000Z",
+          "stop": "2026-10-22T19:30:49.000Z"
+        },
+        {
+          "title": "Témoignages d'Expert",
+          "start": "2026-10-22T19:30:49.000Z",
+          "stop": "2026-10-22T20:05:12.000Z"
+        },
+        {
+          "title": "Wicked Attraction",
+          "start": "2026-10-22T20:05:12.000Z",
+          "stop": "2026-10-22T21:01:50.000Z"
+        },
+        {
+          "title": "Témoignages d'Expert",
+          "start": "2026-10-22T21:01:50.000Z",
+          "stop": "2026-10-22T21:36:10.000Z"
+        },
+        {
+          "title": "Rendez-vous interdits",
+          "start": "2026-10-22T21:36:10.000Z",
+          "stop": "2026-10-22T23:16:09.000Z"
+        },
+        {
+          "title": "Bizarre Murders",
+          "start": "2026-10-22T23:16:09.000Z",
+          "stop": "2026-10-22T23:46:05.000Z"
+        },
+        {
+          "title": "Bizarre Murders",
+          "start": "2026-10-22T23:46:05.000Z",
+          "stop": "2026-10-23T00:13:15.000Z"
+        },
+        {
+          "title": "Portrait de Criminel",
+          "start": "2026-10-23T00:13:15.000Z",
+          "stop": "2026-10-23T01:04:05.000Z"
+        },
+        {
+          "title": "Bizarre Murders",
+          "start": "2026-10-23T01:04:05.000Z",
+          "stop": "2026-10-23T01:31:24.000Z"
+        },
+        {
+          "title": "Bizarre Murders",
+          "start": "2026-10-23T01:31:24.000Z",
+          "stop": "2026-10-23T01:57:05.000Z"
+        },
+        {
+          "title": "Bizarre Murders",
+          "start": "2026-10-23T01:57:05.000Z",
+          "stop": "2026-10-23T02:28:16.000Z"
+        },
+        {
+          "title": "Bizarre Murders",
+          "start": "2026-10-23T02:28:16.000Z",
+          "stop": "2026-10-23T02:56:29.000Z"
+        },
+        {
+          "title": "Portrait de Criminel",
+          "start": "2026-10-23T02:56:29.000Z",
+          "stop": "2026-10-23T03:47:30.000Z"
+        },
+        {
+          "title": "Portrait de Criminel",
+          "start": "2026-10-23T03:47:30.000Z",
+          "stop": "2026-10-23T04:36:07.000Z"
+        },
+        {
+          "title": "Wicked Attraction",
+          "start": "2026-10-23T04:36:07.000Z",
+          "stop": "2026-10-23T05:31:35.000Z"
+        },
+        {
+          "title": "Wicked Attraction",
+          "start": "2026-10-23T05:31:35.000Z",
+          "stop": "2026-10-23T06:28:13.000Z"
+        },
+        {
+          "title": "Témoignages d'Expert",
+          "start": "2026-10-23T06:28:13.000Z",
+          "stop": "2026-10-23T07:02:39.000Z"
+        },
+        {
+          "title": "Témoignages d'Expert",
+          "start": "2026-10-23T07:02:39.000Z",
+          "stop": "2026-10-23T07:36:59.000Z"
+        },
+        {
+          "title": "Criminal Activities",
+          "start": "2026-10-23T07:36:59.000Z",
+          "stop": "2026-10-23T09:23:36.000Z"
+        }
+      ]
+    },
+    {
+      "id": "KozoomTV.fr",
+      "number": 1401052,
+      "name": "Kozoom TV",
+      "logo": "https://i.imgur.com/M1Ee79b.png",
+      "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "LeFigaroTVIledeFrance.fr",
+      "number": 1401053,
+      "name": "Le Figaro TV Ile-de-France",
+      "logo": "https://i.imgur.com/a8RuRUQ.png",
+      "url": "https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "M6.fr",
+      "number": 1401055,
+      "name": "M6",
+      "logo": "https://i.imgur.com/7GVp3fW.png",
+      "url": "http://99.27.51.147:8080/M6/index.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "M6Music.fr",
+      "number": 1401056,
+      "name": "M6 Music",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MDL.fr",
+      "number": 1401058,
+      "name": "MDL",
+      "logo": "https://i.imgur.com/REN30bx.png",
+      "url": "http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MTV.fr",
+      "number": 1401061,
+      "name": "MTV",
+      "logo": null,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MyZenTV.fr",
+      "number": 1401063,
+      "name": "MyZen TV",
+      "logo": "https://i.imgur.com/fIi8o0C.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8",
+      "categories": [
+        "relax"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Nickelodeon.fr",
+      "number": 1401064,
+      "name": "Nickelodeon",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "NickelodeonJunior.fr",
+      "number": 1401065,
+      "name": "Nickelodeon Junior",
+      "logo": null,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "P2MTV.fr",
+      "number": 1401069,
+      "name": "P2M TV",
+      "logo": "https://i.imgur.com/TrecSeG.png",
+      "url": "https://vdo2.pro-fhi.net:3207/stream/play.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaCinema.fr",
+      "number": 1401070,
+      "name": "Persiana Cinema",
+      "logo": "https://i.imgur.com/hgIro9r.png",
+      "url": "https://cinehls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaComedy.fr",
+      "number": 1401071,
+      "name": "Persiana Comedy",
+      "logo": "https://i.imgur.com/DBZ3Pi5.png",
+      "url": "https://comedyhls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "comedy"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaDocs.fr",
+      "number": 1401072,
+      "name": "Persiana Docs",
+      "logo": null,
+      "url": "https://scihls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "documentary"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaFamily.fr",
+      "number": 1401073,
+      "name": "Persiana Family",
+      "logo": "https://i.imgur.com/lMZsuWi.png",
+      "url": "https://familyhls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaFight.fr",
+      "number": 1401074,
+      "name": "Persiana Fight",
+      "logo": null,
+      "url": "https://fighthls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaFolk.fr",
+      "number": 1401075,
+      "name": "Persiana Folk",
+      "logo": null,
+      "url": "https://sonhls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaIranian.fr",
+      "number": 1401076,
+      "name": "Persiana Iranian",
+      "logo": "https://i.imgur.com/vqrrpBi.png",
+      "url": "https://irhls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaJunior.fr",
+      "number": 1401077,
+      "name": "Persiana Junior",
+      "logo": "https://i.imgur.com/zeKHZYG.png",
+      "url": "https://junhls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaKorea.fr",
+      "number": 1401078,
+      "name": "Persiana Korea",
+      "logo": "https://i.imgur.com/si2ZnIA.png",
+      "url": "https://korhls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaMedical.fr",
+      "number": 1401079,
+      "name": "Persiana Medical",
+      "logo": null,
+      "url": "https://phd2hls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "education"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaNostalgia.fr",
+      "number": 1401080,
+      "name": "Persiana Nostalgia",
+      "logo": "https://i.imgur.com/SWO9CKA.png",
+      "url": "https://noshls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "music",
+        "classic"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaPlus.fr",
+      "number": 1401081,
+      "name": "Persiana Plus",
+      "logo": "https://i.imgur.com/0xttibX.png",
+      "url": "https://euhls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaSeries.fr",
+      "number": 1401082,
+      "name": "Persiana Series",
+      "logo": null,
+      "url": "https://onehls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaTurkiye.fr",
+      "number": 1401083,
+      "name": "Persiana Turkiye",
+      "logo": null,
+      "url": "https://turkhls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PuissanceTV.fr",
+      "number": 1401084,
+      "name": "Puissance TV",
+      "logo": "https://pbs.twimg.com/profile_images/1274572654016675842/A6v8Qo_X_400x400.jpg",
+      "url": "https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T05:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "L'Info",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:15:00.000Z"
+        },
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T17:15:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "L'Info",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T17:45:00.000Z"
+        },
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T17:45:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "L'Info",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:15:00.000Z"
+        },
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T18:15:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "L'Info",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T18:45:00.000Z"
+        },
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T18:45:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "L'Info",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:15:00.000Z"
+        },
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T19:15:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "L'Info",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "L'Info",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:15:00.000Z"
+        },
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T20:15:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "L'Info",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T20:45:00.000Z"
+        },
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T20:45:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "L'Info",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:15:00.000Z"
+        },
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T21:15:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "L'Info",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T21:45:00.000Z"
+        },
+        {
+          "title": "Vivons l'info",
+          "start": "2026-10-22T21:45:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Programmes de la nuit",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-23T05:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "RMCStory.fr",
+      "number": 1401086,
+      "name": "RMC Story",
+      "logo": null,
+      "url": "https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ScreamIN.fr",
+      "number": 1401087,
+      "name": "ScreamIN",
+      "logo": "https://i.imgur.com/tGmKbil.png",
+      "url": "https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SonyOneBlacklist.fr",
+      "number": 1401088,
+      "name": "Sony One Blacklist",
+      "logo": "https://i.imgur.com/uJC8rXr.png",
+      "url": "https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T08:55:51.000Z",
+          "stop": "2026-10-22T09:47:19.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T09:47:19.000Z",
+          "stop": "2026-10-22T10:39:28.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T10:39:28.000Z",
+          "stop": "2026-10-22T11:31:58.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T11:31:58.000Z",
+          "stop": "2026-10-22T12:23:14.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T12:23:14.000Z",
+          "stop": "2026-10-22T13:14:48.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T13:14:48.000Z",
+          "stop": "2026-10-22T14:07:09.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T14:07:09.000Z",
+          "stop": "2026-10-22T14:58:59.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T14:58:59.000Z",
+          "stop": "2026-10-22T15:50:38.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T15:50:38.000Z",
+          "stop": "2026-10-22T16:42:06.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T16:42:06.000Z",
+          "stop": "2026-10-22T17:34:15.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T17:34:15.000Z",
+          "stop": "2026-10-22T18:26:45.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T18:26:45.000Z",
+          "stop": "2026-10-22T19:18:01.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T19:18:01.000Z",
+          "stop": "2026-10-22T20:09:35.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T20:09:35.000Z",
+          "stop": "2026-10-22T21:01:56.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T21:01:56.000Z",
+          "stop": "2026-10-22T21:53:46.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T21:53:46.000Z",
+          "stop": "2026-10-22T22:45:25.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T22:45:25.000Z",
+          "stop": "2026-10-22T23:36:53.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-22T23:36:53.000Z",
+          "stop": "2026-10-23T00:29:02.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-23T00:29:02.000Z",
+          "stop": "2026-10-23T01:21:32.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-23T01:21:32.000Z",
+          "stop": "2026-10-23T02:12:48.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-23T02:12:48.000Z",
+          "stop": "2026-10-23T03:04:22.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-23T03:04:22.000Z",
+          "stop": "2026-10-23T03:56:43.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-23T03:56:43.000Z",
+          "stop": "2026-10-23T04:48:03.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-23T04:48:03.000Z",
+          "stop": "2026-10-23T05:39:28.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-23T05:39:28.000Z",
+          "stop": "2026-10-23T06:31:35.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-23T06:31:35.000Z",
+          "stop": "2026-10-23T07:22:47.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-23T07:22:47.000Z",
+          "stop": "2026-10-23T08:14:17.000Z"
+        },
+        {
+          "title": "The Blacklist",
+          "start": "2026-10-23T08:14:17.000Z",
+          "stop": "2026-10-23T09:05:01.000Z"
+        }
+      ]
+    },
+    {
+      "id": "SonyOneFavoris.fr",
+      "number": 1401089,
+      "name": "Sony One Favoris",
+      "logo": "https://i.imgur.com/RO4AM4b.png",
+      "url": "https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T09:16:34.000Z",
+          "stop": "2026-10-22T10:13:48.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T10:13:48.000Z",
+          "stop": "2026-10-22T11:11:39.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T11:11:39.000Z",
+          "stop": "2026-10-22T12:09:02.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T12:09:02.000Z",
+          "stop": "2026-10-22T13:06:13.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T13:06:13.000Z",
+          "stop": "2026-10-22T14:04:03.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T14:04:03.000Z",
+          "stop": "2026-10-22T15:01:48.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T15:01:48.000Z",
+          "stop": "2026-10-22T15:59:39.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T15:59:39.000Z",
+          "stop": "2026-10-22T16:57:15.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T16:57:15.000Z",
+          "stop": "2026-10-22T17:54:29.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T17:54:29.000Z",
+          "stop": "2026-10-22T18:52:20.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T18:52:20.000Z",
+          "stop": "2026-10-22T19:49:43.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T19:49:43.000Z",
+          "stop": "2026-10-22T20:46:54.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T20:46:54.000Z",
+          "stop": "2026-10-22T21:44:44.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T21:44:44.000Z",
+          "stop": "2026-10-22T22:42:29.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T22:42:29.000Z",
+          "stop": "2026-10-22T23:40:20.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-22T23:40:20.000Z",
+          "stop": "2026-10-23T00:37:56.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-23T00:37:56.000Z",
+          "stop": "2026-10-23T01:35:10.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-23T01:35:10.000Z",
+          "stop": "2026-10-23T02:33:01.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-23T02:33:01.000Z",
+          "stop": "2026-10-23T03:30:24.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-23T03:30:24.000Z",
+          "stop": "2026-10-23T04:27:35.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-23T04:27:35.000Z",
+          "stop": "2026-10-23T05:25:26.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-23T05:25:26.000Z",
+          "stop": "2026-10-23T06:23:06.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-23T06:23:06.000Z",
+          "stop": "2026-10-23T07:21:32.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-23T07:21:32.000Z",
+          "stop": "2026-10-23T08:19:11.000Z"
+        },
+        {
+          "title": "Charlie's Angels",
+          "start": "2026-10-23T08:19:11.000Z",
+          "stop": "2026-10-23T09:16:43.000Z"
+        }
+      ]
+    },
+    {
+      "id": "SonyOneHitsAction.fr",
+      "number": 1401090,
+      "name": "Sony One Hits Action",
+      "logo": "https://i.imgur.com/pXsZEsR.png",
+      "url": "https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Tigre Et Dragon",
+          "start": "2026-10-22T09:37:26.000Z",
+          "stop": "2026-10-22T11:57:12.000Z"
+        },
+        {
+          "title": "Karate Kid: Le moment de vérité",
+          "start": "2026-10-22T11:57:12.000Z",
+          "stop": "2026-10-22T14:23:03.000Z"
+        },
+        {
+          "title": "Godzilla",
+          "start": "2026-10-22T14:23:03.000Z",
+          "stop": "2026-10-22T17:01:23.000Z"
+        },
+        {
+          "title": "The Patriot",
+          "start": "2026-10-22T17:01:23.000Z",
+          "stop": "2026-10-22T20:05:41.000Z"
+        },
+        {
+          "title": "L’Exorciste : Au commencement",
+          "start": "2026-10-22T20:05:41.000Z",
+          "stop": "2026-10-22T22:18:27.000Z"
+        },
+        {
+          "title": "Profession Tueur 2",
+          "start": "2026-10-22T22:18:27.000Z",
+          "stop": "2026-10-23T00:14:57.000Z"
+        },
+        {
+          "title": "7 Secondes",
+          "start": "2026-10-23T00:14:57.000Z",
+          "stop": "2026-10-23T02:10:29.000Z"
+        },
+        {
+          "title": "L’Affaire Roman J.",
+          "start": "2026-10-23T02:10:29.000Z",
+          "stop": "2026-10-23T02:25:59.000Z"
+        },
+        {
+          "title": "Vol D'enfer",
+          "start": "2026-10-23T02:25:59.000Z",
+          "stop": "2026-10-23T04:21:34.000Z"
+        },
+        {
+          "title": "Wind Chill",
+          "start": "2026-10-23T04:21:34.000Z",
+          "stop": "2026-10-23T06:11:21.000Z"
+        },
+        {
+          "title": "Souviens Toi L'ete Dernier",
+          "start": "2026-10-23T06:11:21.000Z",
+          "stop": "2026-10-23T08:11:43.000Z"
+        },
+        {
+          "title": "Souviens-toi... l'été dernier 2",
+          "start": "2026-10-23T08:11:43.000Z",
+          "stop": "2026-10-23T10:11:44.000Z"
+        }
+      ]
+    },
+    {
+      "id": "SonyOneHitsComedie.fr",
+      "number": 1401091,
+      "name": "Sony One Hits Comedie",
+      "logo": "https://i.imgur.com/8sHuxxS.png",
+      "url": "https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Comment Savoir",
+          "start": "2026-10-22T09:41:35.000Z",
+          "stop": "2026-10-22T12:01:16.000Z"
+        },
+        {
+          "title": "Le Temoin Amoureux",
+          "start": "2026-10-22T12:01:16.000Z",
+          "stop": "2026-10-22T14:01:53.000Z"
+        },
+        {
+          "title": "Animal L'animal",
+          "start": "2026-10-22T14:01:53.000Z",
+          "stop": "2026-10-22T15:44:39.000Z"
+        },
+        {
+          "title": "Major League: Back To The Minors",
+          "start": "2026-10-22T15:44:39.000Z",
+          "stop": "2026-10-22T17:43:10.000Z"
+        },
+        {
+          "title": "Les Indians 2",
+          "start": "2026-10-22T17:43:10.000Z",
+          "stop": "2026-10-22T19:46:49.000Z"
+        },
+        {
+          "title": "Ma Meilleure Ennemie",
+          "start": "2026-10-22T19:46:49.000Z",
+          "stop": "2026-10-22T22:11:23.000Z"
+        },
+        {
+          "title": "The Diary of A Teenage Girl",
+          "start": "2026-10-22T22:11:23.000Z",
+          "stop": "2026-10-23T00:10:37.000Z"
+        },
+        {
+          "title": "Still Crazy",
+          "start": "2026-10-23T00:10:37.000Z",
+          "stop": "2026-10-23T02:03:08.000Z"
+        },
+        {
+          "title": "Faut S'faire La Malle",
+          "start": "2026-10-23T02:03:08.000Z",
+          "stop": "2026-10-23T04:11:10.000Z"
+        },
+        {
+          "title": "Premiers Pas Dans La Mafia",
+          "start": "2026-10-23T04:11:10.000Z",
+          "stop": "2026-10-23T06:10:49.000Z"
+        },
+        {
+          "title": "Profession : Génie",
+          "start": "2026-10-23T06:10:49.000Z",
+          "stop": "2026-10-23T08:13:39.000Z"
+        },
+        {
+          "title": "Jack and Jill",
+          "start": "2026-10-23T08:13:39.000Z",
+          "stop": "2026-10-23T10:04:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "T18.fr",
+      "number": 1401094,
+      "name": "T18",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TraceBrazuca.fr",
+      "number": 1401098,
+      "name": "Trace Brazuca",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG",
+      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TraceLatina.fr",
+      "number": 1401103,
+      "name": "Trace Latina",
+      "logo": "https://i.imgur.com/CUVAi4u.png",
+      "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinait-samsungit/playlist.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TraceSportStars.fr",
+      "number": 1401108,
+      "name": "Trace Sport Stars",
+      "logo": "https://i.imgur.com/FabFP5A.png",
+      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Heroines. Maternity",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Foul Play. F1 Decider",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Football Nation. Australia",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "The Front Row. Pit Stops",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Chill. Surfing, Wakeboarding and Kitesurfing",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Sports Woman. Venus Williams",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Flashpoint. Leicester City/Willi Mays",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Foul Play. The Big Heat",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Flashpoint. Moore/Woods/Gehrig",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Football's Greatest Stage. The Bomber",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Top 11. France",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "Football's Greatest Stage. Diego Maradona",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Foul Play. Hand of God",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Football Nation. CONCACAF",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "The Front Row. Designing a Car for Formula One",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Chill. Freddy Krueger and Ski Jumping",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Sports Woman. Challengers",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Foul Play. Liston-Clay Ali-Liston",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Sports Woman. Domination",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Heroines. Play Like a Girl",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "The Iconic. Formula 1",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Foul Play. F1 Decider",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "The Front Row. Ferrari: The Heart of F1",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "Foul Play. Williams V. Osaka, Graf V. Hingis",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "Football Nation. Qatar",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "The Front Row. What Makes Great Driver",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Chill. Junior Kiteboarding Championships",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T22:30:00.000Z"
+        },
+        {
+          "title": "Sports Woman. Surf's Up",
+          "start": "2026-10-22T22:30:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "Foul Play. Liston-Clay Ali-Liston",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:30:00.000Z"
+        },
+        {
+          "title": "Sports Woman. Domination",
+          "start": "2026-10-22T23:30:00.000Z",
+          "stop": "2026-10-23T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TraceUrban.fr",
+      "number": 1401110,
+      "name": "Trace Urban",
+      "logo": "https://i.imgur.com/DLIbUMx.png",
+      "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TV3V.fr",
+      "number": 1401112,
+      "name": "TV3V",
+      "logo": "https://i.ibb.co/X2yd0zL/logo-tv3v.jpg",
+      "url": "https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TV5MondeAfrica.fr",
+      "number": 1401113,
+      "name": "TV5Monde Africa",
+      "logo": "https://i.imgur.com/0N64Ddn.png",
+      "url": "http://5.9.121.178/tv5monde/index.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "CHEF PAYS S2025",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "TOUT LE MONDE VEUT PRENDRE SA PLACE S2025",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "TÉLÉMATIN S2026",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "BÊTES DE FILM S1 E3",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "FAUCHÉES S1 E7",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "LE JOURNAL DE FRANCE 2 S2025",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "OUTREMER.L'INFO S2025",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "LES SECRETS DE L'AMOUR S1 E27",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "NO BLABLA S1 E5",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "UN SI GRAND SOLEIL S8 E1851",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "SLAM S2026",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "PAPILLES S2 E9",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "LE POINT S2026 E3",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "LA RENCONTRE, FRANCOPHONIE ET AMBASSADEURS S1 E15",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "64' ACTU S2025",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "ALLONS-Y FRANCO ! S2025",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "L'INVITÉ S2026",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "LES SECRETS DE L'AMOUR S1 E28",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "NO BLABLA S1 E6",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "LE JOURNAL DE LA RTS S2025",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "LE JOURNAL DE FRANCE 2 S2026",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "LIGUE 1 MCDONALD'S - AVANT-MATCHS S2026 E8",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "LE JOURNAL AFRIQUE S2025",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "ROBIN DES BOIS, LA VÉRITABLE HISTOIRE",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "LES PERLES S1 E9",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "LES PERLES S1 E10",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "LES PERLES S1 E11",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        },
+        {
+          "title": "LES PERLES S1 E12",
+          "start": "2026-10-22T23:00:00.000Z",
+          "stop": "2026-10-22T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TV5MONDEChefs.fr",
+      "number": 1401115,
+      "name": "TV5MONDE Chefs",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/9adadebc-556e-4510-a632-ee532eb5863b/LOGO_PLEX_CHEFS_1500X1000_WHITE.png",
+      "url": "https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8",
+      "categories": [
+        "lifestyle",
+        "cooking"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TV5MondeEurope.fr",
+      "number": 1401116,
+      "name": "TV5Monde Europe",
+      "logo": "https://i.imgur.com/rPAbMSu.png",
+      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Slam",
+          "start": "2026-10-22T09:16:00.000Z",
+          "stop": "2026-10-22T09:50:00.000Z"
+        },
+        {
+          "title": "Ça Commence aujourd’hui",
+          "start": "2026-10-22T09:50:00.000Z",
+          "stop": "2026-10-22T10:50:00.000Z"
+        },
+        {
+          "title": "Outremer.l’info",
+          "start": "2026-10-22T10:50:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Chronicles of the Sun",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:26:00.000Z"
+        },
+        {
+          "title": "Vestiaires",
+          "start": "2026-10-22T11:26:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Le Journal de la RTBF",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T11:59:00.000Z"
+        },
+        {
+          "title": "Fauchées",
+          "start": "2026-10-22T11:59:00.000Z",
+          "stop": "2026-10-22T12:05:00.000Z"
+        },
+        {
+          "title": "Pacific Criminal",
+          "start": "2026-10-22T12:05:00.000Z",
+          "stop": "2026-10-22T12:54:00.000Z"
+        },
+        {
+          "title": "Pacific Criminal",
+          "start": "2026-10-22T12:54:00.000Z",
+          "stop": "2026-10-22T13:47:00.000Z"
+        },
+        {
+          "title": "Les saisons de Pique-Assiette",
+          "start": "2026-10-22T13:47:00.000Z",
+          "stop": "2026-10-22T14:15:00.000Z"
+        },
+        {
+          "title": "Littoral",
+          "start": "2026-10-22T14:15:00.000Z",
+          "stop": "2026-10-22T14:45:00.000Z"
+        },
+        {
+          "title": "Mise au point",
+          "start": "2026-10-22T14:45:00.000Z",
+          "stop": "2026-10-22T15:38:00.000Z"
+        },
+        {
+          "title": "#chicenVF",
+          "start": "2026-10-22T15:38:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "64’ Actu",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:26:00.000Z"
+        },
+        {
+          "title": "Météo",
+          "start": "2026-10-22T16:26:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "64’ Débat",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T16:53:00.000Z"
+        },
+        {
+          "title": "L’invité",
+          "start": "2026-10-22T16:53:00.000Z",
+          "stop": "2026-10-22T17:05:00.000Z"
+        },
+        {
+          "title": "Hold on to Your Seat!",
+          "start": "2026-10-22T17:05:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Le journal de la RTS",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Le journal de France 2",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T19:05:00.000Z"
+        },
+        {
+          "title": "Les nouveaux influenceurs, quand le savoir devient viral",
+          "start": "2026-10-22T19:05:00.000Z",
+          "stop": "2026-10-22T19:57:00.000Z"
+        },
+        {
+          "title": "Faites Entrer la Nature",
+          "start": "2026-10-22T19:57:00.000Z",
+          "stop": "2026-10-22T20:54:00.000Z"
+        },
+        {
+          "title": "L’actu",
+          "start": "2026-10-22T20:54:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "De vrais Suisses",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T22:16:00.000Z"
+        },
+        {
+          "title": "L’actu",
+          "start": "2026-10-22T22:16:00.000Z",
+          "stop": "2026-10-22T22:48:00.000Z"
+        },
+        {
+          "title": "Six Degrés",
+          "start": "2026-10-22T22:48:00.000Z",
+          "stop": "2026-10-22T23:09:00.000Z"
+        },
+        {
+          "title": "Six Degrés",
+          "start": "2026-10-22T23:09:00.000Z",
+          "stop": "2026-10-22T23:30:00.000Z"
+        },
+        {
+          "title": "Six Degrés",
+          "start": "2026-10-22T23:30:00.000Z",
+          "stop": "2026-10-22T23:51:00.000Z"
+        },
+        {
+          "title": "Six Degrés",
+          "start": "2026-10-22T23:51:00.000Z",
+          "stop": "2026-10-23T00:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TV5MondeFranceBelgiumSwitzerlandMonaco.fr",
+      "number": 1401117,
+      "name": "TV5Monde France Belgium Switzerland Monaco",
+      "logo": "https://i.imgur.com/WmRbudc.png",
+      "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TV5MondeStyle.fr",
+      "number": 1401118,
+      "name": "TV5Monde Style",
+      "logo": "https://i.imgur.com/cwC7Q2V.png",
+      "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8",
+      "categories": [
+        "lifestyle"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Passe-Moi Les Jumelles S11E1 -From Lab To Field",
+          "start": "2026-10-22T09:18:00.000Z",
+          "stop": "2026-10-22T09:45:00.000Z"
+        },
+        {
+          "title": "Chic En Vf S8E3 -Museum Of Angouleme/Jeanne Vicerial",
+          "start": "2026-10-22T09:45:00.000Z",
+          "stop": "2026-10-22T10:01:00.000Z"
+        },
+        {
+          "title": "La Cuisine D'isabelle ET Ricardo S1E15 -Green Chicken Curry And Thai Iced Tea",
+          "start": "2026-10-22T10:01:00.000Z",
+          "stop": "2026-10-22T10:23:00.000Z"
+        },
+        {
+          "title": "La Cuisine D'isabelle ET Ricardo S1E16 -Ricotta Pancakes And Chocolate Granola",
+          "start": "2026-10-22T10:23:00.000Z",
+          "stop": "2026-10-22T10:44:00.000Z"
+        },
+        {
+          "title": "Tendance XXI S9E29 -L'eclaireur/Anicet Jewellery",
+          "start": "2026-10-22T10:44:00.000Z",
+          "stop": "2026-10-22T11:10:00.000Z"
+        },
+        {
+          "title": "Donner L'gout S1E10 -Mexico In Sainte-Marie-De-Beauce",
+          "start": "2026-10-22T11:10:00.000Z",
+          "stop": "2026-10-22T11:36:00.000Z"
+        },
+        {
+          "title": "L'echappee Belge:2026 E5 -Vendee",
+          "start": "2026-10-22T11:36:00.000Z",
+          "stop": "2026-10-22T12:03:00.000Z"
+        },
+        {
+          "title": "Meteo A La Carte:2025-2026 E220",
+          "start": "2026-10-22T12:03:00.000Z",
+          "stop": "2026-10-22T13:24:00.000Z"
+        },
+        {
+          "title": "Passe-Moi Les Jumelles S11E3 -Anouk, A Home Heart",
+          "start": "2026-10-22T13:24:00.000Z",
+          "stop": "2026-10-22T13:50:00.000Z"
+        },
+        {
+          "title": "Vf S10E38 -Nicolas Beaumann, Chef At Maison Rostang",
+          "start": "2026-10-22T13:50:00.000Z",
+          "stop": "2026-10-22T13:59:00.000Z"
+        },
+        {
+          "title": "La Cuisine D'isabelle ET Ricardo S1E15 -Green Chicken Curry And Thai Iced Tea",
+          "start": "2026-10-22T13:59:00.000Z",
+          "stop": "2026-10-22T14:21:00.000Z"
+        },
+        {
+          "title": "La Cuisine D'isabelle ET Ricardo S1E16 -Ricotta Pancakes And Chocolate Granola",
+          "start": "2026-10-22T14:21:00.000Z",
+          "stop": "2026-10-22T14:42:00.000Z"
+        },
+        {
+          "title": "Generation F S1E19 -Leona Rose (Paris)/Johanna Dumet (Berlin)",
+          "start": "2026-10-22T14:42:00.000Z",
+          "stop": "2026-10-22T15:09:00.000Z"
+        },
+        {
+          "title": "Le Gout Des Rencontres En Nouvelle-Aquitaine:2024 E78 -Creative School Cafeteria At The Saintes Horticultural High School",
+          "start": "2026-10-22T15:09:00.000Z",
+          "stop": "2026-10-22T15:34:00.000Z"
+        },
+        {
+          "title": "Chroniques Mediterraneennes Nature:2021-2022 E7 -Upper Ubaye",
+          "start": "2026-10-22T15:34:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Meteo A La Carte:2025-2026 E220",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T17:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TV7Colmar.fr",
+      "number": 1401119,
+      "name": "TV7 Colmar",
+      "logo": "https://i.imgur.com/kSdGi43.png",
+      "url": "https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ViaMatele.fr",
+      "number": 1401120,
+      "name": "ViaMatele",
+      "logo": "https://i.imgur.com/XVCV9rj.png",
+      "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "VosgesTV.fr",
+      "number": 1401121,
+      "name": "Vosges TV",
+      "logo": "https://i.imgur.com/7y7ancc.png",
+      "url": "https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8",
+      "categories": [],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "W9.fr",
+      "number": 1401122,
+      "name": "W9",
+      "logo": "https://i.imgur.com/reYeMuE.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RTFrance.fr",
+      "number": 1401260,
+      "name": "RT France",
+      "logo": null,
+      "url": "https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "viaTelePaese.fr",
+      "number": 1401261,
+      "name": "viaTelePaese",
+      "logo": "https://i.imgur.com/TLZsAKK.png",
+      "url": "https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "A vostra televisiò regiunale",
+          "start": "2026-10-22T07:00:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "A vostra televisiò regiunale",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "A vostra televisiò regiunale",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "A vostra televisiò regiunale",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "A vostra televisiò regiunale",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "A vostra televisiò regiunale",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-23T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "QwestTV.fr",
+      "number": 1401265,
+      "name": "Qwest TV",
+      "logo": "https://i.imgur.com/DjgNNHK.png",
+      "url": "https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Diverse, Beautiful Music by Qwest TV",
+          "start": "2026-10-22T06:44:00.000Z",
+          "stop": "2026-10-22T09:35:00.000Z"
+        },
+        {
+          "title": "Where Great Music Meets by Qwest TV",
+          "start": "2026-10-22T09:35:00.000Z",
+          "stop": "2026-10-22T12:27:00.000Z"
+        },
+        {
+          "title": "From Be Bop to Hip Hop by Qwest TV",
+          "start": "2026-10-22T12:27:00.000Z",
+          "stop": "2026-10-22T15:14:00.000Z"
+        },
+        {
+          "title": "Itâ€™s Showtime! by Qwest TV",
+          "start": "2026-10-22T15:14:00.000Z",
+          "stop": "2026-10-22T16:59:50.000Z"
+        },
+        {
+          "title": "Itâ€™s Showtime! by Qwest TV",
+          "start": "2026-10-22T16:59:50.000Z",
+          "stop": "2026-10-22T16:59:59.000Z"
+        }
+      ]
+    },
+    {
+      "id": "QwestTVJazzBeyond.fr",
+      "number": 1401266,
+      "name": "Qwest TV Jazz & Beyond",
+      "logo": "https://i.imgur.com/89yWH5L.png",
+      "url": "https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Canal32.fr",
+      "number": 1401268,
+      "name": "Canal 32",
+      "logo": "https://i.imgur.com/lAsE6kN.png",
+      "url": "https://canal32-lineaire.b-cdn.net/master.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Coup de jeune",
+          "start": "2026-10-22T09:00:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Attitude montagne",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "Journal flash",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T10:05:00.000Z"
+        },
+        {
+          "title": "Météo + Qualité de l'air",
+          "start": "2026-10-22T10:05:00.000Z",
+          "stop": "2026-10-22T10:10:00.000Z"
+        },
+        {
+          "title": "Club Estac",
+          "start": "2026-10-22T10:10:00.000Z",
+          "stop": "2026-10-22T10:40:00.000Z"
+        },
+        {
+          "title": "Infos Troyes / L'objet d'une histoire / C'est mon quartier",
+          "start": "2026-10-22T10:40:00.000Z",
+          "stop": "2026-10-22T10:43:00.000Z"
+        },
+        {
+          "title": "Il était une fois dans l'Aube",
+          "start": "2026-10-22T10:43:00.000Z",
+          "stop": "2026-10-22T10:50:00.000Z"
+        },
+        {
+          "title": "Journal flash",
+          "start": "2026-10-22T10:50:00.000Z",
+          "stop": "2026-10-22T11:10:00.000Z"
+        },
+        {
+          "title": "Météo + Qualité de l'air",
+          "start": "2026-10-22T11:10:00.000Z",
+          "stop": "2026-10-22T11:13:00.000Z"
+        },
+        {
+          "title": "C'est de la balle",
+          "start": "2026-10-22T11:13:00.000Z",
+          "stop": "2026-10-22T11:14:00.000Z"
+        },
+        {
+          "title": "Infos Ciné",
+          "start": "2026-10-22T11:14:00.000Z",
+          "stop": "2026-10-22T11:15:00.000Z"
+        },
+        {
+          "title": "Chez nos voisins",
+          "start": "2026-10-22T11:15:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "Journal flash",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T11:35:00.000Z"
+        },
+        {
+          "title": "Météo + Qualité de l'air",
+          "start": "2026-10-22T11:35:00.000Z",
+          "stop": "2026-10-22T11:40:00.000Z"
+        },
+        {
+          "title": "La minute de l'immobilier",
+          "start": "2026-10-22T11:40:00.000Z",
+          "stop": "2026-10-22T11:43:00.000Z"
+        },
+        {
+          "title": "Mon meilleur match",
+          "start": "2026-10-22T11:43:00.000Z",
+          "stop": "2026-10-22T12:00:00.000Z"
+        },
+        {
+          "title": "Magazine Télé-achat",
+          "start": "2026-10-22T12:00:00.000Z",
+          "stop": "2026-10-22T13:00:00.000Z"
+        },
+        {
+          "title": "Journal flash",
+          "start": "2026-10-22T13:00:00.000Z",
+          "stop": "2026-10-22T13:05:00.000Z"
+        },
+        {
+          "title": "Mon meilleur match",
+          "start": "2026-10-22T13:05:00.000Z",
+          "stop": "2026-10-22T13:19:00.000Z"
+        },
+        {
+          "title": "Chez nos voisins",
+          "start": "2026-10-22T13:19:00.000Z",
+          "stop": "2026-10-22T13:20:00.000Z"
+        },
+        {
+          "title": "Il était une fois dans l'Aube",
+          "start": "2026-10-22T13:20:00.000Z",
+          "stop": "2026-10-22T13:22:00.000Z"
+        },
+        {
+          "title": "Le grand quizz",
+          "start": "2026-10-22T13:22:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "Coup de jeune",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Journal flash",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Journal flash",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T15:04:00.000Z"
+        },
+        {
+          "title": "Emission spéciale",
+          "start": "2026-10-22T15:04:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Infos Ciné",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Club Estac",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:30:00.000Z"
+        },
+        {
+          "title": "Journal flash",
+          "start": "2026-10-22T16:30:00.000Z",
+          "stop": "2026-10-22T16:35:00.000Z"
+        },
+        {
+          "title": "Météo + Qualité de l'air",
+          "start": "2026-10-22T16:35:00.000Z",
+          "stop": "2026-10-22T16:37:00.000Z"
+        },
+        {
+          "title": "Chez nos voisins",
+          "start": "2026-10-22T16:37:00.000Z",
+          "stop": "2026-10-22T16:40:00.000Z"
+        },
+        {
+          "title": "Passion bénévoles",
+          "start": "2026-10-22T16:40:00.000Z",
+          "stop": "2026-10-22T16:43:00.000Z"
+        },
+        {
+          "title": "Réussites : le portrait",
+          "start": "2026-10-22T16:43:00.000Z",
+          "stop": "2026-10-22T16:46:00.000Z"
+        },
+        {
+          "title": "Emission en alternance",
+          "start": "2026-10-22T16:46:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Les dossiers du jeudi",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Journal Télévisé",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T17:45:00.000Z"
+        },
+        {
+          "title": "Météo + Qualité de l'air",
+          "start": "2026-10-22T17:45:00.000Z",
+          "stop": "2026-10-22T17:52:00.000Z"
+        },
+        {
+          "title": "Emission spéciale",
+          "start": "2026-10-22T17:52:00.000Z",
+          "stop": "2026-10-22T17:55:00.000Z"
+        },
+        {
+          "title": "Infos Troyes / L'objet d'une histoire / C'est mon quartier",
+          "start": "2026-10-22T17:55:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "Infos Ciné",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:13:00.000Z"
+        },
+        {
+          "title": "Info rétro",
+          "start": "2026-10-22T18:13:00.000Z",
+          "stop": "2026-10-22T18:16:00.000Z"
+        },
+        {
+          "title": "L'art de faire",
+          "start": "2026-10-22T18:16:00.000Z",
+          "stop": "2026-10-22T18:19:00.000Z"
+        },
+        {
+          "title": "Il était une fois dans l'Aube",
+          "start": "2026-10-22T18:19:00.000Z",
+          "stop": "2026-10-22T18:22:00.000Z"
+        },
+        {
+          "title": "La minute de l'immobilier",
+          "start": "2026-10-22T18:22:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Journal Télévisé",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T18:40:00.000Z"
+        },
+        {
+          "title": "Météo + Qualité de l'air",
+          "start": "2026-10-22T18:40:00.000Z",
+          "stop": "2026-10-22T19:00:00.000Z"
+        },
+        {
+          "title": "Club Estac",
+          "start": "2026-10-22T19:00:00.000Z",
+          "stop": "2026-10-22T19:30:00.000Z"
+        },
+        {
+          "title": "Journal Télévisé",
+          "start": "2026-10-22T19:30:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "Météo + Qualité de l'air",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T19:52:00.000Z"
+        },
+        {
+          "title": "Le grand quizz",
+          "start": "2026-10-22T19:52:00.000Z",
+          "stop": "2026-10-22T19:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "France3.fr",
+      "number": 1401269,
+      "name": "France 3",
+      "logo": null,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RMCDecouverte.fr",
+      "number": 1401273,
+      "name": "RMC Decouverte",
+      "logo": null,
+      "url": "https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RMCLife.fr",
+      "number": 1401274,
+      "name": "RMC Life",
+      "logo": null,
+      "url": "https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8",
+      "categories": [
+        "entertainment",
+        "interactive"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Teva.fr",
+      "number": 1401277,
+      "name": "Teva",
+      "logo": "https://i.imgur.com/kDW0hN5.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CNEWSPRIME.fr",
+      "number": 1401280,
+      "name": "CNEWS PRIME",
+      "logo": "https://www.cnews.fr/themes/cnews/img/cnews-prime.png",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "LCI.fr",
+      "number": 1401281,
+      "name": "LCI",
+      "logo": "https://i.imgur.com/DED8EXs.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TF1.fr",
+      "number": 1401282,
+      "name": "TF1",
+      "logo": "https://i.imgur.com/QxHt9NC.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TMC.fr",
+      "number": 1401283,
+      "name": "TMC",
+      "logo": null,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ParisPremiere.fr",
+      "number": 1401284,
+      "name": "Paris Premiere",
+      "logo": "https://i.imgur.com/ily4bEm.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "France4.fr",
+      "number": 1401290,
+      "name": "France 4",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AB1.fr",
+      "number": 1401293,
+      "name": "AB1",
+      "logo": "https://i.imgur.com/9C7UsOe.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Sous le soleil - Saison 6",
+          "start": "2026-10-22T08:48:00.000Z",
+          "stop": "2026-10-22T09:51:00.000Z"
+        },
+        {
+          "title": "Sous le soleil - Saison 7",
+          "start": "2026-10-22T09:51:00.000Z",
+          "stop": "2026-10-22T10:55:00.000Z"
+        },
+        {
+          "title": "Sous le soleil - Saison 7",
+          "start": "2026-10-22T10:55:00.000Z",
+          "stop": "2026-10-22T11:53:00.000Z"
+        },
+        {
+          "title": "Sous le soleil - Saison 7",
+          "start": "2026-10-22T11:53:00.000Z",
+          "stop": "2026-10-22T12:55:00.000Z"
+        },
+        {
+          "title": "La fête à la maison - Saison 4",
+          "start": "2026-10-22T12:55:00.000Z",
+          "stop": "2026-10-22T13:17:00.000Z"
+        },
+        {
+          "title": "La fête à la maison - Saison 4",
+          "start": "2026-10-22T13:17:00.000Z",
+          "stop": "2026-10-22T13:44:00.000Z"
+        },
+        {
+          "title": "La fête à la maison - Saison 4",
+          "start": "2026-10-22T13:44:00.000Z",
+          "stop": "2026-10-22T14:12:00.000Z"
+        },
+        {
+          "title": "La fête à la maison - Saison 4",
+          "start": "2026-10-22T14:12:00.000Z",
+          "stop": "2026-10-22T14:39:00.000Z"
+        },
+        {
+          "title": "Urgences - Saison 4",
+          "start": "2026-10-22T14:39:00.000Z",
+          "stop": "2026-10-22T15:29:00.000Z"
+        },
+        {
+          "title": "Urgences - Saison 4",
+          "start": "2026-10-22T15:29:00.000Z",
+          "stop": "2026-10-22T16:18:00.000Z"
+        },
+        {
+          "title": "Urgences - Saison 4",
+          "start": "2026-10-22T16:18:00.000Z",
+          "stop": "2026-10-22T17:08:00.000Z"
+        },
+        {
+          "title": "Urgences - Saison 5",
+          "start": "2026-10-22T17:08:00.000Z",
+          "stop": "2026-10-22T17:59:00.000Z"
+        },
+        {
+          "title": "Urgences - Saison 5",
+          "start": "2026-10-22T17:59:00.000Z",
+          "stop": "2026-10-22T18:56:00.000Z"
+        },
+        {
+          "title": "Stargate SG-1 - Saison 9",
+          "start": "2026-10-22T18:56:00.000Z",
+          "stop": "2026-10-22T19:45:00.000Z"
+        },
+        {
+          "title": "Stargate SG-1 - Saison 9",
+          "start": "2026-10-22T19:45:00.000Z",
+          "stop": "2026-10-22T20:35:00.000Z"
+        },
+        {
+          "title": "Stargate SG-1 - Saison 9",
+          "start": "2026-10-22T20:35:00.000Z",
+          "stop": "2026-10-22T21:24:00.000Z"
+        },
+        {
+          "title": "Stargate SG-1 - Saison 9",
+          "start": "2026-10-22T21:24:00.000Z",
+          "stop": "2026-10-22T22:20:00.000Z"
+        },
+        {
+          "title": "Cut - Saison 3",
+          "start": "2026-10-22T22:20:00.000Z",
+          "stop": "2026-10-22T22:48:00.000Z"
+        },
+        {
+          "title": "Cut - Saison 3",
+          "start": "2026-10-22T22:48:00.000Z",
+          "stop": "2026-10-22T23:14:00.000Z"
+        },
+        {
+          "title": "Cut - Saison 3",
+          "start": "2026-10-22T23:14:00.000Z",
+          "stop": "2026-10-22T23:41:00.000Z"
+        },
+        {
+          "title": "Cut - Saison 3",
+          "start": "2026-10-22T23:41:00.000Z",
+          "stop": "2026-10-23T00:09:00.000Z"
+        },
+        {
+          "title": "Cut - Saison 3",
+          "start": "2026-10-23T00:09:00.000Z",
+          "stop": "2026-10-23T00:35:00.000Z"
+        },
+        {
+          "title": "Cut - Saison 3",
+          "start": "2026-10-23T00:35:00.000Z",
+          "stop": "2026-10-23T01:10:00.000Z"
+        },
+        {
+          "title": "Les vacances de l'amour - Saison 1",
+          "start": "2026-10-23T01:10:00.000Z",
+          "stop": "2026-10-23T02:00:00.000Z"
+        },
+        {
+          "title": "Les vacances de l'amour - Saison 1",
+          "start": "2026-10-23T02:00:00.000Z",
+          "stop": "2026-10-23T02:50:00.000Z"
+        },
+        {
+          "title": "Les vacances de l'amour - Saison 1",
+          "start": "2026-10-23T02:50:00.000Z",
+          "stop": "2026-10-23T03:45:00.000Z"
+        },
+        {
+          "title": "Les années fac - Saison 1",
+          "start": "2026-10-23T03:45:00.000Z",
+          "stop": "2026-10-23T04:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "SerieClub.fr",
+      "number": 1401295,
+      "name": "Serie Club",
+      "logo": "https://i.imgur.com/V8wRRg5.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TFX.fr",
+      "number": 1401296,
+      "name": "TFX",
+      "logo": "https://i.imgur.com/d91GcVf.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "6ter.fr",
+      "number": 1401298,
+      "name": "6ter",
+      "logo": "https://i.imgur.com/2nd5Cox.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Une saison au zoo - Saison 14",
+          "start": "2026-10-22T09:20:00.000Z",
+          "stop": "2026-10-22T09:50:00.000Z"
+        },
+        {
+          "title": "Une saison au zoo - Saison 14",
+          "start": "2026-10-22T09:50:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "La petite maison dans la prairie - Saison 1",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T11:30:00.000Z"
+        },
+        {
+          "title": "La petite maison dans la prairie - Saison 1",
+          "start": "2026-10-22T11:30:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "La petite maison dans la prairie - Saison 1",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T13:30:00.000Z"
+        },
+        {
+          "title": "La petite maison dans la prairie - Saison 1",
+          "start": "2026-10-22T13:30:00.000Z",
+          "stop": "2026-10-22T14:30:00.000Z"
+        },
+        {
+          "title": "9-1-1 - Saison 6",
+          "start": "2026-10-22T14:30:00.000Z",
+          "stop": "2026-10-22T15:20:00.000Z"
+        },
+        {
+          "title": "9-1-1 - Saison 6",
+          "start": "2026-10-22T15:20:00.000Z",
+          "stop": "2026-10-22T16:10:00.000Z"
+        },
+        {
+          "title": "9-1-1 - Saison 6",
+          "start": "2026-10-22T16:10:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "9-1-1 - Saison 6",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T18:00:00.000Z"
+        },
+        {
+          "title": "9-1-1 - Saison 6",
+          "start": "2026-10-22T18:00:00.000Z",
+          "stop": "2026-10-22T18:50:00.000Z"
+        },
+        {
+          "title": "Un trésor dans votre maison",
+          "start": "2026-10-22T18:50:00.000Z",
+          "stop": "2026-10-22T19:10:00.000Z"
+        },
+        {
+          "title": "The Rookie : le flic de Los Angeles - Saison 3",
+          "start": "2026-10-22T19:10:00.000Z",
+          "stop": "2026-10-22T19:50:00.000Z"
+        },
+        {
+          "title": "The Rookie : le flic de Los Angeles - Saison 3",
+          "start": "2026-10-22T19:50:00.000Z",
+          "stop": "2026-10-22T20:40:00.000Z"
+        },
+        {
+          "title": "The Rookie : le flic de Los Angeles - Saison 3",
+          "start": "2026-10-22T20:40:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "The Rookie : le flic de Los Angeles - Saison 3",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T22:20:00.000Z"
+        },
+        {
+          "title": "The Rookie : le flic de Los Angeles - Saison 3",
+          "start": "2026-10-22T22:20:00.000Z",
+          "stop": "2026-10-22T23:10:00.000Z"
+        },
+        {
+          "title": "The Rookie : le flic de Los Angeles - Saison 3",
+          "start": "2026-10-22T23:10:00.000Z",
+          "stop": "2026-10-22T23:50:00.000Z"
+        },
+        {
+          "title": "Programmes de la nuit",
+          "start": "2026-10-22T23:50:00.000Z",
+          "stop": "2026-10-23T00:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "arte.fr",
+      "number": 1401299,
+      "name": "arte",
+      "logo": "https://i.imgur.com/ecXMjNl.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Inde : Le monde merveilleux des grenouilles",
+          "start": "2026-10-22T09:25:00.000Z",
+          "stop": "2026-10-22T10:10:00.000Z"
+        },
+        {
+          "title": "Hantés !",
+          "start": "2026-10-22T10:10:00.000Z",
+          "stop": "2026-10-22T11:00:00.000Z"
+        },
+        {
+          "title": "Sauver les cafés de village",
+          "start": "2026-10-22T11:00:00.000Z",
+          "stop": "2026-10-22T11:35:00.000Z"
+        },
+        {
+          "title": "Le Pont de la rivière Kwaï",
+          "start": "2026-10-22T11:35:00.000Z",
+          "stop": "2026-10-22T14:10:00.000Z"
+        },
+        {
+          "title": "Nomade des mers, les escales de l'innovation - Saison 2",
+          "start": "2026-10-22T14:10:00.000Z",
+          "stop": "2026-10-22T14:35:00.000Z"
+        },
+        {
+          "title": "Hantés !",
+          "start": "2026-10-22T14:35:00.000Z",
+          "stop": "2026-10-22T15:20:00.000Z"
+        },
+        {
+          "title": "Invitation au voyage",
+          "start": "2026-10-22T15:20:00.000Z",
+          "stop": "2026-10-22T16:10:00.000Z"
+        },
+        {
+          "title": "Invitation au voyage",
+          "start": "2026-10-22T16:10:00.000Z",
+          "stop": "2026-10-22T16:50:00.000Z"
+        },
+        {
+          "title": "Voyage en cuisine",
+          "start": "2026-10-22T16:50:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Le dessous des images",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T17:45:00.000Z"
+        },
+        {
+          "title": "Arte journal",
+          "start": "2026-10-22T17:45:00.000Z",
+          "stop": "2026-10-22T18:05:00.000Z"
+        },
+        {
+          "title": "28 minutes",
+          "start": "2026-10-22T18:05:00.000Z",
+          "stop": "2026-10-22T18:50:00.000Z"
+        },
+        {
+          "title": "Le dessous des cartes : l'essentiel",
+          "start": "2026-10-22T18:50:00.000Z",
+          "stop": "2026-10-22T18:55:00.000Z"
+        },
+        {
+          "title": "Portobello - Saison 1",
+          "start": "2026-10-22T18:55:00.000Z",
+          "stop": "2026-10-22T19:50:00.000Z"
+        },
+        {
+          "title": "Portobello - Saison 1",
+          "start": "2026-10-22T19:50:00.000Z",
+          "stop": "2026-10-22T20:45:00.000Z"
+        },
+        {
+          "title": "Portobello - Saison 1",
+          "start": "2026-10-22T20:45:00.000Z",
+          "stop": "2026-10-22T21:45:00.000Z"
+        },
+        {
+          "title": "Poison",
+          "start": "2026-10-22T21:45:00.000Z",
+          "stop": "2026-10-22T23:10:00.000Z"
+        },
+        {
+          "title": "Désirée Nosbusch : Rêves et désillusions d'une actrice",
+          "start": "2026-10-22T23:10:00.000Z",
+          "stop": "2026-10-23T00:05:00.000Z"
+        },
+        {
+          "title": "La saison du Verseau - Saison 1",
+          "start": "2026-10-23T00:05:00.000Z",
+          "stop": "2026-10-23T00:50:00.000Z"
+        },
+        {
+          "title": "Le monde des croyances",
+          "start": "2026-10-23T00:50:00.000Z",
+          "stop": "2026-10-23T01:40:00.000Z"
+        },
+        {
+          "title": "Nomade des mers, les escales de l'innovation - Saison 1",
+          "start": "2026-10-23T01:40:00.000Z",
+          "stop": "2026-10-23T02:10:00.000Z"
+        },
+        {
+          "title": "Alerte aux méduses",
+          "start": "2026-10-23T02:10:00.000Z",
+          "stop": "2026-10-23T02:40:00.000Z"
+        },
+        {
+          "title": "Fin des programmes",
+          "start": "2026-10-23T02:40:00.000Z",
+          "stop": "2026-10-23T03:10:00.000Z"
+        },
+        {
+          "title": "Le rêve du Nouveau Monde",
+          "start": "2026-10-23T03:10:00.000Z",
+          "stop": "2026-10-23T04:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Automotolachaine.fr",
+      "number": 1401302,
+      "name": "Automoto la chaine",
+      "logo": "https://i.imgur.com/ebf2uc7.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8",
+      "categories": [
+        "auto"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SciFi.fr",
+      "number": 1401315,
+      "name": "SciFi",
+      "logo": null,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EvandisGospelTV.fr",
+      "number": 1401317,
+      "name": "Evandis Gospel TV",
+      "logo": "https://i.imgur.com/v8TiqhH.png",
+      "url": "https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVMulhouse.fr",
+      "number": 1401321,
+      "name": "TV Mulhouse",
+      "logo": "https://academie.kasumay.international/ico/radiomulhouse.png",
+      "url": "https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaVibe.fr",
+      "number": 1401361,
+      "name": "Persiana Vibe",
+      "logo": null,
+      "url": "https://raphls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PersianaTravel.fr",
+      "number": 1401364,
+      "name": "Persiana Travel",
+      "logo": null,
+      "url": "https://ptravelhls.persiana.live/hls/stream.m3u8",
+      "categories": [
+        "documentary"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TV5MondeInfo.fr",
+      "number": 1401366,
+      "name": "TV5Monde Info",
+      "logo": "https://i.imgur.com/AJx5Fy2.png",
+      "url": "http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L4/b21193ce/2ee2c40a.isml/.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Europe1TV.fr",
+      "number": 1401376,
+      "name": "Europe 1 TV",
+      "logo": "https://i.ibb.co/rGqB5FcH/Europe1-TV.png",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Franceinfo.fr",
+      "number": 1401377,
+      "name": "Franceinfo",
+      "logo": "https://i.imgur.com/eITXz6A.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "LCP.fr",
+      "number": 1401378,
+      "name": "LCP",
+      "logo": "https://i.imgur.com/k7UImOJ.png",
+      "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8",
+      "categories": [
+        "legislative"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Nicktoons.fr",
+      "number": 1401379,
+      "name": "Nicktoons",
+      "logo": null,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Bienvenue chez les Casagrandes",
+          "start": "2026-10-22T09:05:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Bienvenue chez les Loud",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T09:50:00.000Z"
+        },
+        {
+          "title": "Bienvenue chez les Loud",
+          "start": "2026-10-22T09:50:00.000Z",
+          "stop": "2026-10-22T10:15:00.000Z"
+        },
+        {
+          "title": "Bienvenue chez les Loud",
+          "start": "2026-10-22T10:15:00.000Z",
+          "stop": "2026-10-22T10:25:00.000Z"
+        },
+        {
+          "title": "Wylde Pak",
+          "start": "2026-10-22T10:25:00.000Z",
+          "stop": "2026-10-22T10:45:00.000Z"
+        },
+        {
+          "title": "Bob l'éponge",
+          "start": "2026-10-22T10:45:00.000Z",
+          "stop": "2026-10-22T11:10:00.000Z"
+        },
+        {
+          "title": "Patrick Super Star",
+          "start": "2026-10-22T11:10:00.000Z",
+          "stop": "2026-10-22T11:35:00.000Z"
+        },
+        {
+          "title": "Les pingouins de Madagascar",
+          "start": "2026-10-22T11:35:00.000Z",
+          "stop": "2026-10-22T12:10:00.000Z"
+        },
+        {
+          "title": "Les pingouins de Madagascar",
+          "start": "2026-10-22T12:10:00.000Z",
+          "stop": "2026-10-22T12:30:00.000Z"
+        },
+        {
+          "title": "Pinky Malinky",
+          "start": "2026-10-22T12:30:00.000Z",
+          "stop": "2026-10-22T12:55:00.000Z"
+        },
+        {
+          "title": "Pinky Malinky",
+          "start": "2026-10-22T12:55:00.000Z",
+          "stop": "2026-10-22T13:05:00.000Z"
+        },
+        {
+          "title": "Patrick Super Star",
+          "start": "2026-10-22T13:05:00.000Z",
+          "stop": "2026-10-22T13:25:00.000Z"
+        },
+        {
+          "title": "Bob l'éponge",
+          "start": "2026-10-22T13:25:00.000Z",
+          "stop": "2026-10-22T13:50:00.000Z"
+        },
+        {
+          "title": "Bob l'éponge",
+          "start": "2026-10-22T13:50:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "Pierre, Feuille, Ciseaux",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T14:20:00.000Z"
+        },
+        {
+          "title": "Pierre, Feuille, Ciseaux",
+          "start": "2026-10-22T14:20:00.000Z",
+          "stop": "2026-10-22T14:35:00.000Z"
+        },
+        {
+          "title": "Bienvenue chez les Loud",
+          "start": "2026-10-22T14:35:00.000Z",
+          "stop": "2026-10-22T14:55:00.000Z"
+        },
+        {
+          "title": "Bienvenue chez les Loud",
+          "start": "2026-10-22T14:55:00.000Z",
+          "stop": "2026-10-22T15:15:00.000Z"
+        },
+        {
+          "title": "Wylde Pak",
+          "start": "2026-10-22T15:15:00.000Z",
+          "stop": "2026-10-22T15:40:00.000Z"
+        },
+        {
+          "title": "Patrick Super Star",
+          "start": "2026-10-22T15:40:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Bob l'éponge",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:10:00.000Z"
+        },
+        {
+          "title": "Bob l'éponge",
+          "start": "2026-10-22T16:10:00.000Z",
+          "stop": "2026-10-22T16:25:00.000Z"
+        },
+        {
+          "title": "Bob l'éponge",
+          "start": "2026-10-22T16:25:00.000Z",
+          "stop": "2026-10-22T16:45:00.000Z"
+        },
+        {
+          "title": "Bob l'éponge",
+          "start": "2026-10-22T16:45:00.000Z",
+          "stop": "2026-10-22T17:00:00.000Z"
+        },
+        {
+          "title": "Pinky Malinky",
+          "start": "2026-10-22T17:00:00.000Z",
+          "stop": "2026-10-22T17:20:00.000Z"
+        },
+        {
+          "title": "Pinky Malinky",
+          "start": "2026-10-22T17:20:00.000Z",
+          "stop": "2026-10-22T17:30:00.000Z"
+        },
+        {
+          "title": "Bienvenue chez les Loud",
+          "start": "2026-10-22T17:30:00.000Z",
+          "stop": "2026-10-22T17:55:00.000Z"
+        },
+        {
+          "title": "Bienvenue chez les Loud",
+          "start": "2026-10-22T17:55:00.000Z",
+          "stop": "2026-10-22T18:05:00.000Z"
+        },
+        {
+          "title": "The Loud House",
+          "start": "2026-10-22T18:05:00.000Z",
+          "stop": "2026-10-22T18:30:00.000Z"
+        },
+        {
+          "title": "Wylde Pak",
+          "start": "2026-10-22T18:30:00.000Z",
+          "stop": "2026-10-22T18:50:00.000Z"
+        },
+        {
+          "title": "Wylde Pak",
+          "start": "2026-10-22T18:50:00.000Z",
+          "stop": "2026-10-22T19:10:00.000Z"
+        },
+        {
+          "title": "Pinky Malinky",
+          "start": "2026-10-22T19:10:00.000Z",
+          "stop": "2026-10-22T19:35:00.000Z"
+        },
+        {
+          "title": "Pinky Malinky",
+          "start": "2026-10-22T19:35:00.000Z",
+          "stop": "2026-10-22T19:55:00.000Z"
+        },
+        {
+          "title": "Kung Fu Panda : l'incroyable légende",
+          "start": "2026-10-22T19:55:00.000Z",
+          "stop": "2026-10-22T20:20:00.000Z"
+        },
+        {
+          "title": "Avatar, le dernier maître de l'air",
+          "start": "2026-10-22T20:20:00.000Z",
+          "stop": "2026-10-22T20:45:00.000Z"
+        },
+        {
+          "title": "Bob l'éponge",
+          "start": "2026-10-22T20:45:00.000Z",
+          "stop": "2026-10-22T21:05:00.000Z"
+        },
+        {
+          "title": "Bob l'éponge",
+          "start": "2026-10-22T21:05:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "Tales of the Teenage Mutant Ninja Turtles : Légendes des Tortues Ninja",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T21:50:00.000Z"
+        },
+        {
+          "title": "Tales of the Teenage Mutant Ninja Turtles",
+          "start": "2026-10-22T21:50:00.000Z",
+          "stop": "2026-10-22T22:10:00.000Z"
+        },
+        {
+          "title": "Transformers: EarthSpark",
+          "start": "2026-10-22T22:10:00.000Z",
+          "stop": "2026-10-22T22:30:00.000Z"
+        },
+        {
+          "title": "Monster High",
+          "start": "2026-10-22T22:30:00.000Z",
+          "stop": "2026-10-22T22:50:00.000Z"
+        },
+        {
+          "title": "Best & Bester",
+          "start": "2026-10-22T22:50:00.000Z",
+          "stop": "2026-10-22T23:15:00.000Z"
+        },
+        {
+          "title": "Best & Bester",
+          "start": "2026-10-22T23:15:00.000Z",
+          "stop": "2026-10-22T23:35:00.000Z"
+        },
+        {
+          "title": "Best & Bester",
+          "start": "2026-10-22T23:35:00.000Z",
+          "stop": "2026-10-22T23:55:00.000Z"
+        },
+        {
+          "title": "Max and the Midknights",
+          "start": "2026-10-22T23:55:00.000Z",
+          "stop": "2026-10-23T00:15:00.000Z"
+        },
+        {
+          "title": "Dora l'exploratrice",
+          "start": "2026-10-23T00:15:00.000Z",
+          "stop": "2026-10-23T00:40:00.000Z"
+        },
+        {
+          "title": "Les aventures de Kid Danger",
+          "start": "2026-10-23T00:40:00.000Z",
+          "stop": "2026-10-23T01:00:00.000Z"
+        },
+        {
+          "title": "Avatar: The Legend of Aang",
+          "start": "2026-10-23T01:00:00.000Z",
+          "stop": "2026-10-23T01:20:00.000Z"
+        },
+        {
+          "title": "Bob l'éponge",
+          "start": "2026-10-23T01:20:00.000Z",
+          "stop": "2026-10-23T01:45:00.000Z"
+        },
+        {
+          "title": "Bob l'éponge",
+          "start": "2026-10-23T01:45:00.000Z",
+          "stop": "2026-10-23T01:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "Eurosport1.fr",
+      "number": 1401380,
+      "name": "Eurosport 1",
+      "logo": "https://i.imgur.com/olQJgm7.png",
+      "url": "http://213.91.179.28:8000/play/a05y",
+      "categories": [
+        "sports"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Eurosport2.fr",
+      "number": 1401381,
+      "name": "Eurosport 2",
+      "logo": "https://i.imgur.com/f56dHgR.png",
+      "url": "http://213.91.179.28:8000/play/a04b",
+      "categories": [
+        "sports"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "LEquipe.fr",
+      "number": 1401384,
+      "name": "L'Equipe",
+      "logo": "https://i.imgur.com/t35zhM9.png",
+      "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "NOVO19.fr",
+      "number": 1401387,
+      "name": "NOVO19",
+      "logo": null,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Les visages du crime en région",
+          "start": "2026-10-22T08:10:00.000Z",
+          "stop": "2026-10-22T09:54:00.000Z"
+        },
+        {
+          "title": "Les visages du crime en région",
+          "start": "2026-10-22T09:54:00.000Z",
+          "stop": "2026-10-22T11:45:00.000Z"
+        },
+        {
+          "title": "Les visages du crime en région",
+          "start": "2026-10-22T11:45:00.000Z",
+          "stop": "2026-10-22T13:25:00.000Z"
+        },
+        {
+          "title": "Les visages du crime en région",
+          "start": "2026-10-22T13:25:00.000Z",
+          "stop": "2026-10-22T15:05:00.000Z"
+        },
+        {
+          "title": "FBI : Portés disparus",
+          "start": "2026-10-22T15:05:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "FBI : Portés disparus",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:54:00.000Z"
+        },
+        {
+          "title": "FBI : Portés disparus",
+          "start": "2026-10-22T16:54:00.000Z",
+          "stop": "2026-10-22T17:49:00.000Z"
+        },
+        {
+          "title": "FBI : Portés disparus",
+          "start": "2026-10-22T17:49:00.000Z",
+          "stop": "2026-10-22T18:45:00.000Z"
+        },
+        {
+          "title": "On a de l'info",
+          "start": "2026-10-22T18:45:00.000Z",
+          "stop": "2026-10-22T19:10:00.000Z"
+        },
+        {
+          "title": "Mission: Impossible",
+          "start": "2026-10-22T19:10:00.000Z",
+          "stop": "2026-10-22T21:15:00.000Z"
+        },
+        {
+          "title": "Braveheart",
+          "start": "2026-10-22T21:15:00.000Z",
+          "stop": "2026-10-23T00:15:00.000Z"
+        },
+        {
+          "title": "On a de l'info",
+          "start": "2026-10-23T00:15:00.000Z",
+          "stop": "2026-10-23T00:34:00.000Z"
+        },
+        {
+          "title": "Programmes de nuit",
+          "start": "2026-10-23T00:34:00.000Z",
+          "stop": "2026-10-23T04:40:00.000Z"
+        },
+        {
+          "title": "Cabane : un rêve à construire",
+          "start": "2026-10-23T04:40:00.000Z",
+          "stop": "2026-10-23T05:35:00.000Z"
+        },
+        {
+          "title": "Les visages du crime",
+          "start": "2026-10-23T05:35:00.000Z",
+          "stop": "2026-10-23T06:39:00.000Z"
+        },
+        {
+          "title": "Les visages du crime en région",
+          "start": "2026-10-23T06:39:00.000Z",
+          "stop": "2026-10-23T08:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "TF1SeriesFilms.fr",
+      "number": 1401388,
+      "name": "TF1 Series Films",
+      "logo": "https://i.imgur.com/4CJIDKQ.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TebeoTV.fr",
+      "number": 1401390,
+      "name": "Tebeo TV",
+      "logo": "https://i.imgur.com/WdZWBEd.png",
+      "url": "https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "576i",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Boomerang.fr",
+      "number": 1401399,
+      "name": "Boomerang",
+      "logo": null,
+      "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
+      "categories": [
+        "kids"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ComedyCentral.fr",
+      "number": 1401400,
+      "name": "Comedy Central",
+      "logo": null,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8",
+      "categories": [
+        "comedy"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Animaux.fr",
+      "number": 1401402,
+      "name": "Animaux",
+      "logo": "https://i.imgur.com/FM9FVAG.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8",
+      "categories": [
+        "education"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Animaux stars",
+          "start": "2026-10-22T09:10:00.000Z",
+          "stop": "2026-10-22T09:40:00.000Z"
+        },
+        {
+          "title": "Super vétérinaire - Saison 16",
+          "start": "2026-10-22T09:40:00.000Z",
+          "stop": "2026-10-22T10:30:00.000Z"
+        },
+        {
+          "title": "Le royaume sauvage d'Ibérie - Saison 1",
+          "start": "2026-10-22T10:30:00.000Z",
+          "stop": "2026-10-22T10:55:00.000Z"
+        },
+        {
+          "title": "Le royaume sauvage d'Ibérie - Saison 1",
+          "start": "2026-10-22T10:55:00.000Z",
+          "stop": "2026-10-22T11:25:00.000Z"
+        },
+        {
+          "title": "Au secours de la faune africaine - Saison 1",
+          "start": "2026-10-22T11:25:00.000Z",
+          "stop": "2026-10-22T12:20:00.000Z"
+        },
+        {
+          "title": "Lizzie Daly, les profondeurs d'Amérique du Nord - Saison 1",
+          "start": "2026-10-22T12:20:00.000Z",
+          "stop": "2026-10-22T13:10:00.000Z"
+        },
+        {
+          "title": "Lizzie Daly, les profondeurs d'Amérique du Nord - Saison 1",
+          "start": "2026-10-22T13:10:00.000Z",
+          "stop": "2026-10-22T14:00:00.000Z"
+        },
+        {
+          "title": "La marche des éléphants",
+          "start": "2026-10-22T14:00:00.000Z",
+          "stop": "2026-10-22T15:00:00.000Z"
+        },
+        {
+          "title": "Super vétérinaire - Saison 18",
+          "start": "2026-10-22T15:00:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "Le royaume sauvage d'Ibérie - Saison 1",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T16:25:00.000Z"
+        },
+        {
+          "title": "Le royaume sauvage d'Ibérie - Saison 1",
+          "start": "2026-10-22T16:25:00.000Z",
+          "stop": "2026-10-22T16:50:00.000Z"
+        },
+        {
+          "title": "Au secours de la faune africaine - Saison 2",
+          "start": "2026-10-22T16:50:00.000Z",
+          "stop": "2026-10-22T17:40:00.000Z"
+        },
+        {
+          "title": "Alpha, la quête du pouvoir - Saison 1",
+          "start": "2026-10-22T17:40:00.000Z",
+          "stop": "2026-10-22T18:05:00.000Z"
+        },
+        {
+          "title": "Alpha, la quête du pouvoir - Saison 1",
+          "start": "2026-10-22T18:05:00.000Z",
+          "stop": "2026-10-22T18:35:00.000Z"
+        },
+        {
+          "title": "Bébés éléphants, l'espoir de Reteti - Saison 1",
+          "start": "2026-10-22T18:35:00.000Z",
+          "stop": "2026-10-22T19:25:00.000Z"
+        },
+        {
+          "title": "Frères lions - Saison 1",
+          "start": "2026-10-22T19:25:00.000Z",
+          "stop": "2026-10-22T20:20:00.000Z"
+        },
+        {
+          "title": "Un homme, des lions - Saison 1",
+          "start": "2026-10-22T20:20:00.000Z",
+          "stop": "2026-10-22T21:15:00.000Z"
+        },
+        {
+          "title": "Heureux comme un chat",
+          "start": "2026-10-22T21:15:00.000Z",
+          "stop": "2026-10-22T22:10:00.000Z"
+        },
+        {
+          "title": "Une ferme sauvage",
+          "start": "2026-10-22T22:10:00.000Z",
+          "stop": "2026-10-22T23:05:00.000Z"
+        },
+        {
+          "title": "Cinquante nuances de requins",
+          "start": "2026-10-22T23:05:00.000Z",
+          "stop": "2026-10-22T23:50:00.000Z"
+        },
+        {
+          "title": "700 requins dans la nuit",
+          "start": "2026-10-22T23:50:00.000Z",
+          "stop": "2026-10-23T00:45:00.000Z"
+        },
+        {
+          "title": "La vie secrète des chats - Saison 3",
+          "start": "2026-10-23T00:45:00.000Z",
+          "stop": "2026-10-23T01:40:00.000Z"
+        },
+        {
+          "title": "A la lisière, Lorane et le lynx boréal",
+          "start": "2026-10-23T01:40:00.000Z",
+          "stop": "2026-10-23T03:00:00.000Z"
+        },
+        {
+          "title": "S.O.S. bêtes sauvages",
+          "start": "2026-10-23T03:00:00.000Z",
+          "stop": "2026-10-23T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ChassePeche.fr",
+      "number": 1401403,
+      "name": "Chasse & Peche",
+      "logo": "https://i.imgur.com/ZIS2ZQ1.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8",
+      "categories": [
+        "outdoor"
+      ],
+      "quality": "540p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CrimeDistrict.fr",
+      "number": 1401404,
+      "name": "Crime District",
+      "logo": "https://i.imgur.com/WQJ6Lbk.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": "540p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "HistoireTV.fr",
+      "number": 1401405,
+      "name": "Histoire TV",
+      "logo": "https://i.imgur.com/hxuJXll.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8",
+      "categories": [
+        "documentary"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Mangas.fr",
+      "number": 1401406,
+      "name": "Mangas",
+      "logo": "https://i.imgur.com/wmmEOza.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8",
+      "categories": [
+        "animation"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Melody.fr",
+      "number": 1401407,
+      "name": "Melody",
+      "logo": "https://i.imgur.com/9GVyQ6x.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ScienceVieTV.fr",
+      "number": 1401408,
+      "name": "Science & Vie TV",
+      "logo": "https://i.imgur.com/9ELsSMI.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8",
+      "categories": [
+        "science"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ToutelHistoire.fr",
+      "number": 1401409,
+      "name": "Toute l'Histoire",
+      "logo": "https://i.imgur.com/xRfyQYn.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "UshuaiaTV.fr",
+      "number": 1401410,
+      "name": "Ushuaia TV",
+      "logo": "https://i.imgur.com/WjjlqbP.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AirConnectTV.fr",
+      "number": 1401415,
+      "name": "Air Connect TV",
+      "logo": "https://airconnectradio.com/img/ac-grand-rouge.png",
+      "url": "https://tv.airconnectradio.com/live.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "576p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Sud1ere.fr",
+      "number": 1401417,
+      "name": "Sud1ere",
+      "logo": "https://i.imgur.com/kBlGH1K.png",
+      "url": "https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MGGTV.fr",
+      "number": 1401420,
+      "name": "MGG TV",
+      "logo": "https://i.imgur.com/TFXXcIB.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AnimationVideoPhotoWebTV.fr",
+      "number": 1401425,
+      "name": "AnimationVideoPhoto WebTV",
+      "logo": "https://direct.animationvideophoto.fr/logo/logo-webtv.png",
+      "url": "https://direct.animationvideophoto.fr/avptv/auto/index.m3u8",
+      "categories": [
+        "culture",
+        "movies",
+        "music",
+        "entertainment"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "BIPTV.fr",
+      "number": 1401436,
+      "name": "BIP TV",
+      "logo": "https://i.imgur.com/YQjm4U5.png",
+      "url": "https://hls-biptv.archistream.live/hls/master.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ZikaTV.fr",
+      "number": 1401437,
+      "name": "ZikaTV",
+      "logo": "https://tv.zikamansle.fr/antenne/habillage-v2/logo.svg",
+      "url": "https://tv.zikamansle.fr/flux-direct/live.m3u8",
+      "categories": [
+        "general",
+        "entertainment",
+        "music"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Zenith.fr",
+      "number": 1401438,
+      "name": "Zenith",
+      "logo": "https://znth.tv/images/logo.png",
+      "url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
+      "categories": [
+        "entertainment",
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

@@ -1,0 +1,680 @@
+{
+  "code": "SE",
+  "name": "Sweden",
+  "channels": [
+    {
+      "id": "ATGLive.se",
+      "number": 9001000,
+      "name": "ATG Live",
+      "logo": "https://i.imgur.com/bPWFXkL.png",
+      "url": "https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8",
+      "categories": [
+        "sports"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Tips inför V4",
+          "start": "2026-10-22T09:10:00.000Z",
+          "stop": "2026-10-22T09:30:00.000Z"
+        },
+        {
+          "title": "Tips inför V4",
+          "start": "2026-10-22T09:30:00.000Z",
+          "stop": "2026-10-22T09:45:00.000Z"
+        },
+        {
+          "title": "Tips inför V4",
+          "start": "2026-10-22T09:45:00.000Z",
+          "stop": "2026-10-22T10:00:00.000Z"
+        },
+        {
+          "title": "V4 Live",
+          "start": "2026-10-22T10:00:00.000Z",
+          "stop": "2026-10-22T15:10:00.000Z"
+        },
+        {
+          "title": "Tips inför V64",
+          "start": "2026-10-22T15:10:00.000Z",
+          "stop": "2026-10-22T15:30:00.000Z"
+        },
+        {
+          "title": "Dagens Sport",
+          "start": "2026-10-22T15:30:00.000Z",
+          "stop": "2026-10-22T15:45:00.000Z"
+        },
+        {
+          "title": "Magasin Big 9",
+          "start": "2026-10-22T15:45:00.000Z",
+          "stop": "2026-10-22T16:00:00.000Z"
+        },
+        {
+          "title": "V64 Live",
+          "start": "2026-10-22T16:00:00.000Z",
+          "stop": "2026-10-22T20:00:00.000Z"
+        },
+        {
+          "title": "Sändningsuppehåll",
+          "start": "2026-10-22T20:00:00.000Z",
+          "stop": "2026-10-22T20:30:00.000Z"
+        },
+        {
+          "title": "Vägen till V85",
+          "start": "2026-10-22T20:30:00.000Z",
+          "stop": "2026-10-22T20:45:00.000Z"
+        },
+        {
+          "title": "Magasin Big 9",
+          "start": "2026-10-22T20:45:00.000Z",
+          "stop": "2026-10-22T21:00:00.000Z"
+        },
+        {
+          "title": "V64 Svepet",
+          "start": "2026-10-22T21:00:00.000Z",
+          "stop": "2026-10-22T21:30:00.000Z"
+        },
+        {
+          "title": "Sändningsuppehåll",
+          "start": "2026-10-22T21:30:00.000Z",
+          "stop": "2026-10-22T22:00:00.000Z"
+        },
+        {
+          "title": "Sändningsuppehåll",
+          "start": "2026-10-22T22:00:00.000Z",
+          "stop": "2026-10-23T04:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "DiTV.se",
+      "number": 9001001,
+      "name": "Di TV",
+      "logo": "https://i.imgur.com/zApTDWn.png",
+      "url": "https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ExpressenTV.se",
+      "number": 9001002,
+      "name": "Expressen TV",
+      "logo": "https://i.imgur.com/ai0BIci.png",
+      "url": "https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "KomalaTV.se",
+      "number": 9001003,
+      "name": "Komala TV",
+      "logo": "https://i.imgur.com/D6KBLB8.png",
+      "url": "https://komhls.wns.live/hls/stream.m3u8",
+      "categories": [
+        "culture"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MiracleChannel.se",
+      "number": 9001004,
+      "name": "Miracle Channel",
+      "logo": "https://i.imgur.com/rc68GZJ.png",
+      "url": "https://live.miracleonline.org/hls/miracle1.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "PlutoTVAlienInvasion.se",
+      "number": 9001006,
+      "name": "Pluto TV Alien Invasion",
+      "logo": "https://images.pluto.tv/channels/650999b86a841400083bd1ab/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-650999b86a841400083bd1ab.m3u8",
+      "categories": [
+        "documentary"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": [
+        {
+          "title": "Hopkinsville: The Alien Goblins",
+          "start": "2026-10-22T08:35:04.000Z",
+          "stop": "2026-10-22T09:46:48.000Z"
+        },
+        {
+          "title": "Roswell: The Untold Truth",
+          "start": "2026-10-22T09:46:48.000Z",
+          "stop": "2026-10-22T11:04:49.000Z"
+        },
+        {
+          "title": "Ancient Engineers: Aliens On Earth",
+          "start": "2026-10-22T11:04:49.000Z",
+          "stop": "2026-10-22T12:15:22.000Z"
+        },
+        {
+          "title": "UFO Hunters: Lost UFO Files",
+          "start": "2026-10-22T12:15:22.000Z",
+          "stop": "2026-10-22T13:10:59.000Z"
+        },
+        {
+          "title": "UFO Hunters: Alien Fallout",
+          "start": "2026-10-22T13:10:59.000Z",
+          "stop": "2026-10-22T14:06:35.000Z"
+        },
+        {
+          "title": "UFO Hunters: UFO Storm",
+          "start": "2026-10-22T14:06:35.000Z",
+          "stop": "2026-10-22T15:02:13.000Z"
+        },
+        {
+          "title": "The Hills' Abduction: The Zeta Reticuli Incident",
+          "start": "2026-10-22T15:02:13.000Z",
+          "stop": "2026-10-22T16:39:04.000Z"
+        },
+        {
+          "title": "UFO Hunters: The Italian Ufologists",
+          "start": "2026-10-22T16:39:04.000Z",
+          "stop": "2026-10-22T17:54:57.000Z"
+        },
+        {
+          "title": "Alien Mass Sightings: The Undeniable Truth",
+          "start": "2026-10-22T17:54:57.000Z",
+          "stop": "2026-10-22T19:06:23.000Z"
+        },
+        {
+          "title": "UFO Hunters: Giant UFOs",
+          "start": "2026-10-22T19:06:23.000Z",
+          "stop": "2026-10-22T20:02:00.000Z"
+        },
+        {
+          "title": "UFO Hunters: Aliens at the Airport",
+          "start": "2026-10-22T20:02:00.000Z",
+          "stop": "2026-10-22T20:57:36.000Z"
+        },
+        {
+          "title": "UFO Hunters: Alien Crashes",
+          "start": "2026-10-22T20:57:36.000Z",
+          "stop": "2026-10-22T21:53:13.000Z"
+        },
+        {
+          "title": "Aliens Against Nuclear War: Edgar Mitchell",
+          "start": "2026-10-22T21:53:13.000Z",
+          "stop": "2026-10-22T23:02:55.000Z"
+        }
+      ]
+    },
+    {
+      "id": "7thHeaven.se",
+      "number": 9001260,
+      "name": "7th Heaven",
+      "logo": "https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AreYouTheOne.se",
+      "number": 9001263,
+      "name": "Are You The One?",
+      "logo": "https://i.imgur.com/cIt8UWE.png",
+      "url": "https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "AuctionHunters.se",
+      "number": 9001264,
+      "name": "Auction Hunters",
+      "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "BeavisandButtHead.se",
+      "number": 9001267,
+      "name": "Beavis and Butt-Head",
+      "logo": "https://images.pluto.tv/channels/6486e8984cfc2c0008b6844e/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6486e8984cfc2c0008b6844e.m3u8",
+      "categories": [
+        "comedy"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "BuyingBlindDenmark.se",
+      "number": 9001285,
+      "name": "Buying Blind Denmark",
+      "logo": "https://images.pluto.tv/channels/63c6a7544faf1c0007b496d7/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-63c6a7544faf1c0007b496d7.m3u8",
+      "categories": [
+        "cooking",
+        "lifestyle"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CampKulinaris.se",
+      "number": 9001286,
+      "name": "Camp Kulinaris",
+      "logo": "https://images.pluto.tv/channels/61c1dce2fb9ae40007d0ac15/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-61c1dce2fb9ae40007d0ac15.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CarolineintheCity.se",
+      "number": 9001288,
+      "name": "Caroline in the City",
+      "logo": "https://images.pluto.tv/channels/66a7aa44cd0d31000843942b/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-66a7aa44cd0d31000843942b.m3u8",
+      "categories": [
+        "comedy"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ChappellesShow.se",
+      "number": 9001289,
+      "name": "Chappelle's Show",
+      "logo": "https://images.pluto.tv/channels/65e976ad0d456100082d9b74/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-65e977a618036500082ec972.m3u8",
+      "categories": [
+        "comedy"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Charterfeber.se",
+      "number": 9001290,
+      "name": "Charterfeber",
+      "logo": "https://images.pluto.tv/channels/61c1dda0fe470d00080f85b8/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-61c1dda0fe470d00080f85b8.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "DengulesofamedAllanSindberg.se",
+      "number": 9001298,
+      "name": "Den gule sofa med Allan Sindberg",
+      "logo": "https://images.pluto.tv/channels/66b22714d512590008c3d573/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-66b22714d512590008c3d573.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "FBoyIsland.se",
+      "number": 9001308,
+      "name": "FBoy Island",
+      "logo": "https://images.pluto.tv/channels/6790d6c7bc03978b9bfbfd44/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6790d6c7bc03978b9bfbfd44.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "FrusnaVagar.se",
+      "number": 9001313,
+      "name": "Frusna Vagar",
+      "logo": "https://images.pluto.tv/channels/61c19099bf8c520007a93cff/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "GustavLinsepaudebane.se",
+      "number": 9001315,
+      "name": "Gustav & Linse pa udebane",
+      "logo": "https://images.pluto.tv/channels/69c290eeed1b1f1acb446dd8/colorLogoPNG_1778675778733.png",
+      "url": "https://jmp2.uk/plu-69c290eeed1b1f1acb446dd8.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Hogspanning.se",
+      "number": 9001317,
+      "name": "Hogspanning",
+      "logo": "https://images.pluto.tv/channels/6537abf42cf1310008441686/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6537abf42cf1310008441686.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "JerseyShoreFamilyVacation.se",
+      "number": 9001322,
+      "name": "Jersey Shore Family Vacation",
+      "logo": "https://images.pluto.tv/channels/6728c831c7626f0008b28127/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6728c831c7626f0008b28127.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "JudgeJudy.se",
+      "number": 9001323,
+      "name": "Judge Judy",
+      "logo": "https://images.pluto.tv/channels/6380c36389eccc000858c50f/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6380c36389eccc000858c50f.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "KeyPeele.se",
+      "number": 9001324,
+      "name": "Key & Peele",
+      "logo": "https://images.pluto.tv/channels/65cba715dc10a40008034917/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-65cba715dc10a40008034917.m3u8",
+      "categories": [
+        "comedy"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "LangtfraBryggen.se",
+      "number": 9001327,
+      "name": "Langt fra Bryggen",
+      "logo": "https://images.pluto.tv/channels/654a3fe6986ad20008a42add/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-654a3fe6986ad20008a42add.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ManwithaPlan.se",
+      "number": 9001335,
+      "name": "Man with a Plan",
+      "logo": "https://images.pluto.tv/channels/678f88bb272ded16b1558c5e/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-678f88bb272ded16b1558c5e.m3u8",
+      "categories": [
+        "comedy"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MasterChefDanmarksstorstemadtalenter.se",
+      "number": 9001336,
+      "name": "MasterChef Danmarks storste madtalenter",
+      "logo": "https://images.pluto.tv/channels/61c19edbf535220007075c4e/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-61c19edbf535220007075c4e.m3u8",
+      "categories": [
+        "cooking",
+        "lifestyle"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Paradise.se",
+      "number": 9001359,
+      "name": "Paradise",
+      "logo": "https://images.pluto.tv/channels/629e095e511d4b00070c9f44/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-629e095e511d4b00070c9f44.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ParadiseHotel.se",
+      "number": 9001360,
+      "name": "Paradise Hotel",
+      "logo": "https://images.pluto.tv/channels/61c19af83fae0a00078c8918/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-61c19af83fae0a00078c8918.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ParadiseHotelUnderlagnerne.se",
+      "number": 9001361,
+      "name": "Paradise Hotel: Under lagnerne",
+      "logo": "https://images.pluto.tv/channels/662b71658dd8160008fc3abf/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-662b71658dd8160008fc3abf.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "r8DioTV.se",
+      "number": 9001363,
+      "name": "r8Dio TV",
+      "logo": "https://images.pluto.tv/channels/698ddf5a8c21a5f2d64c14a8/colorLogoPNG_1774610552478.png",
+      "url": "https://jmp2.uk/plu-698ddf5a8c21a5f2d64c14a8.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RidiculousnessNyaavsnitt.se",
+      "number": 9001365,
+      "name": "Ridiculousness: Nya avsnitt",
+      "logo": "https://images.pluto.tv/channels/68dfa1e7fae18f8db6218703/colorLogoPNG_1762543429004.png",
+      "url": "https://jmp2.uk/plu-68dfa1e7fae18f8db6218703.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RidiculousnessNyeafsnit.se",
+      "number": 9001366,
+      "name": "Ridiculousness: Nye afsnit",
+      "logo": "https://images.pluto.tv/channels/68dfa160cc3c6cd90404d798/colorLogoPNG_1762543256959.png",
+      "url": "https://jmp2.uk/plu-68dfa160cc3c6cd90404d798.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RidiculousnessNyeepisoder.se",
+      "number": 9001367,
+      "name": "Ridiculousness: Nye episoder",
+      "logo": "https://images.pluto.tv/channels/68dfa1a7fae18f8db6218222/colorLogoPNG_1762510989212.png",
+      "url": "https://jmp2.uk/plu-68dfa1a7fae18f8db6218222.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SabrinatheTeenageWitch.se",
+      "number": 9001369,
+      "name": "Sabrina the Teenage Witch",
+      "logo": "https://images.pluto.tv/channels/6512ecf63a0d700008db506a/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6512ecf63a0d700008db506a.m3u8",
+      "categories": [
+        "comedy"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Scorpion.se",
+      "number": 9001370,
+      "name": "Scorpion",
+      "logo": "https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-63a1caefc8d285000799e8af.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SkjonnhetsfellenDanmark.se",
+      "number": 9001371,
+      "name": "Skjonnhetsfellen Danmark",
+      "logo": "https://images.pluto.tv/channels/643810f2e8a4aa0008ccf575/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-643810f2e8a4aa0008ccf575.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "SkonhetsfallanDanmark.se",
+      "number": 9001372,
+      "name": "Skonhetsfallan Danmark",
+      "logo": "https://images.pluto.tv/channels/643808dce0789d00084797f6/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-643808dce0789d00084797f6.m3u8",
+      "categories": [
+        "entertainment"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "Skonneombygninger.se",
+      "number": 9001373,
+      "name": "Skonne ombygninger",
+      "logo": "https://images.pluto.tv/channels/61c19d329b8260000744331b/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8",
+      "categories": [
+        "cooking",
+        "lifestyle"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "StarTrekMovies.se",
+      "number": 9001384,
+      "name": "Star Trek Movies",
+      "logo": "https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "StarTrekTheOriginalSeries.se",
+      "number": 9001385,
+      "name": "Star Trek: The Original Series",
+      "logo": "https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoPNG_1765465486347.png",
+      "url": "https://jmp2.uk/plu-693add137e308621c051e733.m3u8",
+      "categories": [
+        "movies",
+        "series"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TruecrimefranViaplay.se",
+      "number": 9001401,
+      "name": "True crime fran Viaplay",
+      "logo": "https://images.pluto.tv/channels/645cb7857cb4b1000859c57c/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-645cb7857cb4b1000859c57c.m3u8",
+      "categories": [
+        "series"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

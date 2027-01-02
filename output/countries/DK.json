@@ -1,0 +1,67 @@
+{
+  "code": "DK",
+  "name": "Denmark",
+  "channels": [
+    {
+      "id": "DRTV.dk",
+      "number": 12101000,
+      "name": "DRTV",
+      "logo": "https://i.ibb.co/c6n2vbW/512px-DR-TV-logo-svg.png",
+      "url": "https://drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TV2Bornholm.dk",
+      "number": 12101002,
+      "name": "TV 2/Bornholm",
+      "logo": "https://i.imgur.com/cEOpXU6.png",
+      "url": "https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVfromtheDanishParliament.dk",
+      "number": 12101003,
+      "name": "TV from the Danish Parliament",
+      "logo": "https://i.imgur.com/RqQDUzX.png",
+      "url": "https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8",
+      "categories": [
+        "legislative"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVMarineret.dk",
+      "number": 12101004,
+      "name": "TVMarineret",
+      "logo": "https://i.imgur.com/r1Caske.jpg",
+      "url": "http://sdream.info:8080/hls/livestream/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TV2Fyn.dk",
+      "number": 12101310,
+      "name": "TV 2 Fyn",
+      "logo": "https://i.imgur.com/4L6AIMH.png",
+      "url": "https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd",
+      "categories": [],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

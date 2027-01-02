@@ -1,0 +1,58 @@
+{
+  "code": "NO",
+  "name": "Norway",
+  "channels": [
+    {
+      "id": "TVModum.no",
+      "number": 13101001,
+      "name": "TVModum",
+      "logo": "https://i.imgur.com/kljua5X.png",
+      "url": "https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "TVOstfold.no",
+      "number": 13101002,
+      "name": "TV Ostfold",
+      "logo": "https://i.ibb.co/HHxGQGD/TVO-kanalbanner-page-0002-1-removebg-preview-300x94.png",
+      "url": "https://streamnorge.com:8088/hls/tvo.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "CanalMotor.no",
+      "number": 13101190,
+      "name": "Canal Motor",
+      "logo": "https://i.imgur.com/nCAt3QN.png",
+      "url": "https://digicom.hls.iptvdc.com/canalmotor/index.m3u8",
+      "categories": [
+        "auto"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "NRK1.no",
+      "number": 13101234,
+      "name": "NRK1",
+      "logo": "https://i.imgur.com/9tj8ds7.png",
+      "url": "http://185.19.191.171:8090/NRK1/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

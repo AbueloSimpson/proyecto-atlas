@@ -1,0 +1,109 @@
+{
+  "code": "BD",
+  "name": "Bangladesh",
+  "channels": [
+    {
+      "id": "BoishakhiTV.bd",
+      "number": 9101002,
+      "name": "Boishakhi TV",
+      "logo": "https://i.imgur.com/gxL05Y4.png",
+      "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "EkusheyTV.bd",
+      "number": 9101006,
+      "name": "Ekushey TV",
+      "logo": "https://i.imgur.com/lRpkGHj.png",
+      "url": "https://ekusheyserver.com/etvlivesn.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "480p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MadaniChannelBangla.bd",
+      "number": 9101010,
+      "name": "Madani Channel Bangla",
+      "logo": "https://i.imgur.com/vIJTVia.png",
+      "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
+      "categories": [
+        "religious"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MovieBangla.bd",
+      "number": 9101012,
+      "name": "Movie Bangla",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681",
+      "url": "http://alvetv.com/moviebanglatv/8080/index.m3u8",
+      "categories": [
+        "movies"
+      ],
+      "quality": null,
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "News21BanglaTV.bd",
+      "number": 9101022,
+      "name": "News 21 Bangla TV",
+      "logo": "https://i.imgur.com/ijuJfmd.png",
+      "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "RajdhaniTV.bd",
+      "number": 9101028,
+      "name": "Rajdhani TV",
+      "logo": "https://i.imgur.com/MBm2gPz.jpeg",
+      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
+      "categories": [
+        "general"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "MatribhumiTV.bd",
+      "number": 9101030,
+      "name": "Matribhumi TV",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg",
+      "url": "http://live.playmax.live/matribhumi/index.m3u8",
+      "categories": [],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "M3UWorld4K.bd",
+      "number": 9101032,
+      "name": "M3U World 4K",
+      "logo": "https://i.imgur.com/9V6lrgV.png",
+      "url": "https://m3uworld4k.paid4k.workers.dev/index.m3u8",
+      "categories": [
+        "documentary",
+        "relax"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}

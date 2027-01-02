@@ -1,0 +1,32 @@
+{
+  "code": "GU",
+  "name": "Guam",
+  "channels": [
+    {
+      "id": "Star101FM.gu",
+      "number": 16001000,
+      "name": "Star 101 FM",
+      "logo": "https://star101.gu/images/fb_icon.jpg",
+      "url": "https://live2.tensila.com/knut-v-1.choice/hls/master.m3u8",
+      "categories": [
+        "music"
+      ],
+      "quality": "720p",
+      "provider": "iptv-org",
+      "epg": []
+    },
+    {
+      "id": "ThePOINT.gu",
+      "number": 16001001,
+      "name": "ThePOINT",
+      "logo": "https://i.imgur.com/68I7TWw.png",
+      "url": "https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8",
+      "categories": [
+        "news"
+      ],
+      "quality": "1080p",
+      "provider": "iptv-org",
+      "epg": []
+    }
+  ]
+}
